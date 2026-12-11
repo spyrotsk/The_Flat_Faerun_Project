@@ -26,7 +26,7 @@
 
 ---
 
-## Region 2: The Hyperborean Rings (Asgardia)
+## Region 2: Asgard and the Four Gates of the Ice Wall
 *Megafauna and Mythical Beings.*
 
 ### **Terror Mammoth**
@@ -57,18 +57,20 @@
     *   *Lightning Breath*: 60-foot line, 8d8 lightning damage (DC 17 DEX save for half).
     *   *Wing Beat*: All creatures within 15 feet take 2d8 thunder damage and fall prone.
 
-### **Ice Wall Golem Sentinel (Sentinel's Gate)**
-*Huge construct, lawful neutral*
-*   **Armor Class**: 18 (Ice and Brass Plates)
-*   **Hit Points**: 165 (14d12 + 70)
-*   **Speed**: 30 ft.
+### **Sentinel (Giant Penguin of the Sentinel's Gate)**
+*Large beast, unaligned*
+*   **Armor Class**: 14 (Natural Armor)
+*   **Hit Points**: 76 (9d10 + 27)
+*   **Speed**: 20 ft., swim 50 ft.
+*   **STR** 18 (+4), **DEX** 10 (0), **CON** 16 (+3), **INT** 3 (-4), **WIS** 14 (+2), **CHA** 5 (-3)
 *   **Traits**:
-    *   *Golem Command Bypass*: If a creature presents an official *Amulet of Golem Control (Iron)* or succeeds on a DC 18 Intelligence (Arcana) check as an action within 60 feet, the Sentinel becomes docile and will not attack unless provoked.
-    *   *Immutable Form*: Immune to any spell or effect that would alter its form.
+    *   *Standing Watch*: While motionless, a Sentinel is indistinguishable from a statue of ice and has advantage on Perception checks. Sentinels stand 2.5 metres tall, at regular intervals along the ponds.
+    *   *Coordinated Defence*: When a creature within 60 feet disrupts the line (attacks, runs, or crosses it without the Senti ritual), every Sentinel within 120 feet acts on initiative count 20 and has advantage on its first attack against that creature.
+    *   *Ritual Bypass*: A creature that succeeds on a DC 18 Wisdom (Animal Handling) or Charisma (Performance) check to mimic the Sentinels, or that is under *Animal Friendship* or *Calm Emotions*, is ignored until it attacks.
 *   **Actions**:
-    *   *Multiattack*: The Sentinel makes two Slam attacks.
-    *   *Slam*: +10 to hit, 3d10+6 bludgeoning damage.
-    *   *Freezing Gaze (Recharge 5-6)*: One target within 60 feet must make a DC 16 Constitution saving throw. On a failed save, the target takes 6d8 cold damage and is paralyzed (frozen) for 1 minute. The target can repeat the save at the end of each of its turns.
+    *   *Multiattack*: One Beak and one Flipper.
+    *   *Beak*: +7 to hit, 2d10+4 piercing damage.
+    *   *Flipper*: +7 to hit, 2d6+4 bludgeoning damage; a Medium or smaller target must succeed on a DC 15 Strength save or be knocked prone into the water.
 
 ### **Frost Worm Queen (Serpent's Gate)**
 *Gargantuan monstrosity, unaligned*
@@ -82,30 +84,36 @@
     *   *Bite*: +11 to hit, 3d12+7 piercing damage + 2d8 cold damage.
     *   *Freezing Breath (Recharge 6)*: 60-foot cone, 10d8 cold damage (DC 17 Constitution save for half).
 
-### **Sub-Glacial Aquatic Leviathan (Leviathan's Gate)**
-*Gargantuan monstrosity, neutral evil*
-*   **Armor Class**: 17 (Natural Armor)
+### **Leviathan (Leviathan's Gate)**
+*Gargantuan beast, unaligned*
+*   **Armor Class**: 17 (Armoured Hide)
 *   **Hit Points**: 220 (16d20 + 52)
 *   **Speed**: Swim 80 ft.
 *   **Traits**:
-    *   *Sonic Sensitivity*: If subjected to thunder/sonic damage (like *Shatter* or *Thunderwave* spells) or the blast of an official *Horn of Blasting*, the Leviathan takes 1d10 extra psychic damage and must succeed on a DC 16 Wisdom save or be frightened of the source for 1 minute.
-    *   *Amphibious*: Can breathe air and water.
+    *   *Living Island*: An armoured whale carrying a miniature ecosystem on its body. It can smash through sea ice up to 10 feet thick as part of its movement.
+    *   *Sonic Sensitivity*: If subjected to thunder damage (like *Shatter* or *Thunderwave*) or the blast of a *Horn of Blasting*, the Leviathan takes 1d10 extra psychic damage and must succeed on a DC 16 Wisdom save or be frightened of the source for 1 minute.
+    *   *Hold Breath*: Can stay underwater for 2 hours.
+    *   *The Jewel*: Deep in its flesh lies a glowing organ (see *Leviathan's Jewel*). When the Leviathan dies, the Jewel explodes unless extracted within 1 minute with a DC 18 Wisdom (Medicine) check: 6d10 force damage in a 30-foot radius (DC 16 Dexterity save for half).
 *   **Actions**:
     *   *Bite*: +12 to hit, 4d10+8 piercing damage. Target is grappled (escape DC 18) if it is a Large or smaller creature.
-    *   *Tail Slam*: +12 to hit, 3d12+8 bludgeoning damage.
-    *   *Abyssal Swallow*: The Leviathan swallows a Large or smaller creature grappled by it. A swallowed creature is blinded and restrained, has total cover against attacks, and takes 4d6 acid + 4d6 cold damage at the start of each of the Leviathan's turns.
+    *   *Tail Slam*: +12 to hit, 3d12+8 bludgeoning damage, or double damage against ships and structures.
+    *   *Swallow*: The Leviathan swallows a Large or smaller creature grappled by it. A swallowed creature is blinded and restrained, has total cover, and takes 4d6 acid damage at the start of each of the Leviathan's turns.
 
-### **Phantasmal Rime-Tooth Specter (Tiger's Gate)**
-*Large undead (fiend), chaotic evil*
+### **Tigre del Glaciar (Tiger's Gate)**
+*Large beast, unaligned*
 *   **Armor Class**: 15 (Natural Armor)
 *   **Hit Points**: 90 (12d10 + 24)
-*   **Speed**: 50 ft.
+*   **Speed**: 50 ft., swim 30 ft., burrow 20 ft. (ice and snow only)
+*   **STR** 20 (+5), **DEX** 16 (+3), **CON** 14 (+2), **INT** 3 (-4), **WIS** 14 (+2), **CHA** 6 (-2)
 *   **Traits**:
-    *   *Gale Camouflage*: While local hurricane-force winds blow, the Specter is invisible. An explorer who calms the winds (using spells like *Control Winds* or *Gust of Wind*) or uses items like a *Gem of Seeing* or *Lantern of Revealing* strips the Specter of its invisibility and reduces its AC to 12.
-    *   *Phasic Claws*: The Specter's claw attacks ignore physical armor (shields and armors grant no AC bonus against its claws).
+    *   *Ice Burial*: As a bonus action the tiger buries itself in ice or snow and is *invisible* until it attacks. *See Invisibility*, *Faerie Fire*, a *Gem of Seeing* or a *Lantern of Revealing* reveals it.
+    *   *Skipping Leap*: It can leap out of water up to 30 feet horizontally as part of its movement.
+    *   *Bullet-Shrugging Hide*: Resistance to piercing damage from firearms.
+    *   *Ambush Predator*: Advantage on attacks against creatures that haven't acted yet in the combat.
 *   **Actions**:
-    *   *Phasic Claw*: +7 to hit, 2d8+4 cold damage + 2d6 necrotic damage.
-    *   *Howl of the Blizzard (1/Day)*: All non-undead creatures within 30 feet must succeed on a DC 14 Wisdom saving throw or take 3d6 psychic damage and be frightened for 1 minute.
+    *   *Multiattack*: One Bite and two Claws.
+    *   *Bite*: +8 to hit, 2d10+5 piercing damage.
+    *   *Claw*: +8 to hit, 1d8+5 slashing damage.
 
 ---
 
@@ -291,15 +299,16 @@
 
 ---
 
-## Region 11: The Black Sun (Thule)
+## Region 11: The Black Sun (Neuenschwabenland)
 *Occultists and Dark Science.*
 
-### **Thule Sorcerer**
-*Medium humanoid, chaotic evil*
+### **Black Sun Occultist (Neuenschwabenland)**
+*Medium humanoid (human), chaotic evil*
 *   **Armor Class**: 12 (15 with Mage Armor)
 *   **Hit Points**: 40 (9d8)
 *   **Traits**:
     *   *Vril Manipulation*: Can reroll 1s on spell damage dice.
+    *   *Gatekeeper's Pass*: Moves freely among the Sentinels of the Sentinel's Gate.
 *   **Actions**:
     *   *Black Bolt*: Ranged spell attack +7 to hit, 4d10 necrotic damage.
     *   *Summon Shadow*: Summons one Void Shadow (see Region 4) once per day.
@@ -332,14 +341,18 @@
 ## Region 13: Marginalia and Anomalies
 *Strange things found at the map edges.*
 
-### **Blemmyae (Headless Men)**
-*Medium humanoid, neutral*
-*   **Armor Class**: 14 (Hide Armor)
-*   **Hit Points**: 55 (6d10 + 20)
+### **Blemmye Bruta (Xenonesia)**
+*Large humanoid (blemmye), lawful neutral*
+*   **Armor Class**: 15 (Bone Plate)
+*   **Hit Points**: 68 (8d10 + 24)
+*   **Speed**: 30 ft.
 *   **Traits**:
-    *   *Scary Face*: Face is on the chest. Upon first sight, DC 12 WIS save or be frightened.
+    *   *Headless*: Cannot be decapitated; immune to effects that require a head (vorpal decapitation, the *Brain-Eater* of a mind flayer). A bone plate protects its vital organs.
+    *   *Face on the Chest*: The first time a creature sees a Blemmye it must succeed on a DC 12 Wisdom save or be frightened until the end of its next turn. Blemmye find this rude.
+    *   *Tireless Labourer*: Advantage on saves against exhaustion.
 *   **Actions**:
-    *   *Greataxe*: +6 to hit, 1d12+3 slashing damage.
+    *   *Greataxe*: +6 to hit, 1d12+4 slashing damage.
+*   **Lore**: Blemmye were made by the alien Sfath. The smaller **Exalta** (use a *Commoner* or *Scout*) run households; the large, hermaphroditic **Bruta** are warriors and child-bearers. Most Blemmye are peaceful.
 
 ### **Panotti (Ear Men)**
 *Small humanoid, chaotic neutral*
@@ -351,48 +364,57 @@
 *   **Actions**:
     *   *Dagger*: +4 to hit, 1d4+2 piercing damage.
 
-### **Cynocephalus (Dog Man)**
-*Medium humanoid, lawful evil*
-*   **Armor Class**: 15 (Chain Shirt)
-*   **Hit Points**: 45 (6d8 + 18)
+### **Cynocephalus of the Pescadores (Pitatia)**
+*Medium beast, unaligned*
+*   **Armor Class**: 13
+*   **Hit Points**: 27 (5d8 + 5)
+*   **Speed**: 30 ft., climb 30 ft.
 *   **Traits**:
-    *   *Keen Smell*: Advantage on WIS (Perception) based on smell.
+    *   *Mimic*: A large bipedal lemur that copies human habits: it wears stolen clothes, builds poor copies of houses, and can make noises that sound like Portuguese words. It can join simple building tasks.
+    *   *Keen Smell*: Advantage on Wisdom (Perception) checks based on smell.
 *   **Actions**:
     *   *Bite*: +5 to hit, 1d6+3 piercing damage.
-    *   *Spear*: +5 to hit, 1d6+3 piercing damage.
+    *   *Thrown Stone*: Range 20/60 ft., +5 to hit, 1d4+3 bludgeoning damage.
 
 ---
 
-## Region 14: The Hidden Kingdoms (Little People)
-*Fey tricksters and cave dwellers.*
+## Region 14: The Duende Peoples (Aten)
+*The little peoples of Aten (Story Bible, Chapter 16). All Duendes are Small or Medium humanoids (duende).*
 
-### **Leprechaun (Illusionist)**
-*Small fey, chaotic neutral*
-*   **Armor Class**: 15 (Luck)
-*   **Hit Points**: 25 (6d6 + 4)
+### **Leprechaun Hoarder**
+*Small humanoid (duende), chaotic neutral*
+*   **Armor Class**: 14
+*   **Hit Points**: 27 (6d6 + 6)
+*   **Speed**: 30 ft.
 *   **Traits**:
-    *   *Irish Luck*: Can force an enemy to reroll a successful attack (3/day).
-    *   *Rainbow Step*: 30-foot teleport as a bonus action.
+    *   *Gold Sense*: Knows the direction of any gold within 120 feet.
+    *   *Giant Rat Companion*: Is usually accompanied by a giant rat (use *Giant Rat* with 14 hp) that obeys its commands.
+    *   *Luck of the Isolated*: Can force an enemy to reroll a successful attack (3/day).
 *   **Actions**:
-    *   *Shillelagh*: +5 to hit, 1d8+2 bludgeoning damage (magic).
-    *   *Fools' Gold*: Casts "Major Image".
+    *   *Shillelagh*: +5 to hit, 1d8+2 bludgeoning damage.
+    *   *Fools' Gold*: Casts *Major Image* (1/day). In this campaign, Leprechaun gold taken without a contract turns into leaves.
 
-### **Orc-Brownie (Hybrid)**
-*Small humanoid, chaotic evil*
-*   **Armor Class**: 13 (Leather)
-*   **Hit Points**: 15 (3d6 + 5)
+### **Orc-Brownie Bird-Rider**
+*Medium humanoid (duende), neutral*
+*   **Armor Class**: 13 (Hide)
+*   **Hit Points**: 33 (6d8 + 6)
+*   **Speed**: 40 ft. (60 ft. mounted)
 *   **Traits**:
-    *   *Aggressive Cleaning*: Advantage on attacks against "messy" targets.
+    *   *Fastest of Duendekind*: Can take the Dash action as a bonus action.
+    *   *Bird Mount*: Nomadic "Orcs" ride large domesticated flightless birds (use *Axe Beak*); settled "Brownies" farm the river valleys.
 *   **Actions**:
-    *   *Cleaver*: +4 to hit, 1d6+2 slashing damage.
+    *   *Bamboo Whip*: Reach 10 ft., +5 to hit, 1d6+3 slashing damage.
+    *   *Javelin*: Range 30/120 ft., +5 to hit, 1d6+3 piercing damage.
 
-### **Deep Gnome (Tinkerer)**
-*Small humanoid, neutral*
-*   **Armor Class**: 16 (Chain Shirt + Shield)
-*   **Hit Points**: 30 (5d6 + 10)
+### **Gnome Miner-Tinkerer**
+*Small humanoid (duende), neutral*
+*   **Armor Class**: 14 (Leather Apron)
+*   **Hit Points**: 22 (5d6 + 5)
+*   **Traits**:
+    *   *Earth Mound Dweller*: Darkvision 60 ft.; advantage on checks to find tunnels, veins and hidden doors.
 *   **Actions**:
     *   *Wrench*: +4 to hit, 1d6+2 bludgeoning damage.
-    *   *Flash Grenade**: 10-foot radius, DC 13 CON save or blinded.
+    *   *Flash Grenade*: 10-foot radius, DC 13 CON save or blinded.
 
 ### **Hobgoblin Mercenary**
 *Medium humanoid, lawful evil*
@@ -405,33 +427,36 @@
 
 ---
 
-## Region 15: Ring Peoples (NPCs)
-*Native humanoids of the outer lands.*
+## Region 15: Peoples of Quiriva & Cibola (NPCs)
+*Lizard-breeders of the Lucrative Lands (Story Bible, Chapter 50).*
 
-### **Noshyvollo Nomad**
-*Large humanoid, neutral good*
-*   **Armor Class**: 14 (Thick Hides)
-*   **Hit Points**: 50 (5d10 + 20)
+### **Noshyvollo Lizard-Breeder**
+*Medium humanoid (human), neutral good*
+*   **Armor Class**: 12 (Lizard-hide)
+*   **Hit Points**: 33 (6d8 + 6)
 *   **Traits**:
-    *   *Cold Resistance*: Immune to extreme cold effects.
+    *   *Lizard Handler*: Advantage on Wisdom (Animal Handling) checks with reptiles; is accompanied by a trained lizard (use *Giant Lizard*).
 *   **Actions**:
-    *   *Heavy Spear*: +6 to hit, 2d6+4 piercing damage.
-    *   *Stone Song*: All allies within 30 feet get +2 to AC for 1 minute (1/day).
+    *   *Spear*: +4 to hit, 1d6+2 piercing damage.
+    *   *Singing Stone*: All allies within 30 feet get +2 to AC for 1 minute (1/day).
 
-### **Quiriva Sailor**
-*Medium humanoid, chaotic good*
-*   **Armor Class**: 13 (Coral Armor)
-*   **Hit Points**: 30 (4d8 + 8)
+### **Zhenkilashi Corsair**
+*Medium humanoid (human), chaotic neutral*
+*   **Armor Class**: 14 (Lizard-scale Jerkin)
+*   **Hit Points**: 38 (7d8 + 7)
 *   **Actions**:
-    *   *Harpoon*: +5 to hit, 1d6+2 piercing damage. Range 20/60. Target is grappled if hit.
+    *   *Multiattack*: Two Dao attacks.
+    *   *Dao*: +5 to hit, 1d8+3 slashing damage.
+    *   *Harpoon*: +5 to hit, 1d6+3 piercing damage. Range 20/60. Target is grappled if hit.
 
-### **Cibolan Golden Guard**
-*Medium humanoid, lawful neutral*
-*   **Armor Class**: 18 (Gold Plate Armor)
-*   **Hit Points**: 45 (6d8 + 12)
+### **Tigaraglan Lizard Guard**
+*Medium humanoid (human), lawful neutral*
+*   **Armor Class**: 16 (Bred-scale Armour)
+*   **Hit Points**: 52 (8d8 + 16)
 *   **Actions**:
-    *   *Golden Khopesh*: +6 to hit, 1d8+3 slashing damage.
-    *   *Blinding Reflection*: Reaction. If attacked in bright light, attacker has disadvantage.
+    *   *Glaive*: +6 to hit, 1d10+3 slashing damage.
+    *   *Tattoo-Lizard Dart*: Ranged +6 to hit (30/90), 1d4+3 piercing damage; the target is marked with ink and cannot benefit from invisibility for 1 hour.
+    *   *Blinding Reflection*: Reaction. If attacked in bright light, the attacker has disadvantage (their luxury-lizard scales flash).
 
 ---
 
@@ -659,3 +684,410 @@
 *   **Actions**:
     *   **Singularity**: Creates a point of attraction. All creatures within 30 feet must succeed on a DC 16 STR save or be pulled to the center and take 4d8 crushing damage.
     *   **Dark Strike**: +9 to hit, 3d10 necrotic damage.
+
+---
+
+# Part II: Bestiary of Atlas (The Second Globe)
+*Creatures for the Atlas Cycle (Story Bible, Chapters 30–41). On Atlas, apply the **Paradigm Zones** rules of Chapter 31.*
+
+---
+
+## Region 28: Zerzura (God's Hallucination)
+*Fauna soaked in visions.*
+
+### **Gewirrbeastie**
+*Large beast, unaligned*
+*   **Armor Class**: 12 (Natural Armor)
+*   **Hit Points**: 52 (7d10 + 14)
+*   **Speed**: 50 ft.
+*   **STR** 18 (+4), **DEX** 12 (+1), **CON** 14 (+2), **INT** 2 (-4), **WIS** 12 (+1), **CHA** 6 (-2)
+*   **Traits**:
+    *   *Herd Panic*: If another Gewirrbeastie within 30 feet takes damage, this one can move up to half its speed as a reaction.
+*   **Actions**:
+    *   *Hooves*: +6 to hit, 2d6+4 bludgeoning damage.
+    *   *Visionary Mucus (Recharge 5-6)*: 15-foot cone. Each creature must succeed on a DC 13 Wisdom saving throw or be affected by *Confusion* until the end of its next turn. A creature that fails by 5 or more also sees invisible creatures for 1 minute.
+
+### **Pilzlander Grenadier (Neo-Prussian)**
+*Medium humanoid (human), lawful neutral*
+*   **Armor Class**: 15 (Breastplate)
+*   **Hit Points**: 58 (9d8 + 18)
+*   **Speed**: 30 ft.
+*   **STR** 14 (+2), **DEX** 14 (+2), **CON** 14 (+2), **INT** 11 (0), **WIS** 14 (+2), **CHA** 10 (0)
+*   **Traits**:
+    *   *Pollen-Sight*: Sees invisible creatures and ethereal beings within 30 feet. Immune to the *Confusion* of the Gewirrbeastie.
+    *   *Drill Discipline*: Advantage on saves against being frightened while an allied Grenadier is within 10 feet.
+*   **Actions**:
+    *   *Multiattack*: Two bayonet attacks, or one musket shot.
+    *   *Bayonet*: +5 to hit, 1d8+2 piercing damage.
+    *   *Zündnadel Musket*: Range 80/240 ft., +5 to hit, 2d8+2 piercing damage. Reload (1 bonus action).
+    *   *Spore Grenade (1/day)*: Thrown 60 ft., 10-foot radius. DC 13 Constitution save or *poisoned* and *Pollen-Touched* for 1 minute.
+
+---
+
+## Region 29: Aten (The Grand Orchestra)
+*Living sound and its jammers.*
+
+### **Goblin Corsair of Aten (Duende Scout)**
+*Small humanoid (duende), chaotic neutral*
+*   **Armor Class**: 13
+*   **Hit Points**: 18 (4d6 + 4)
+*   **Speed**: 30 ft., climb 30 ft.
+*   **STR** 8 (-1), **DEX** 16 (+3), **CON** 12 (+1), **INT** 10 (0), **WIS** 16 (+3), **CHA** 14 (+2)
+*   **Traits**:
+    *   *Hears the Score*: Cannot be surprised while in Aten. Knows the direction of every creature making noise within 300 feet.
+    *   *Hide in the Music*: Can take the Hide action as a bonus action while in a noisy area.
+*   **Actions**:
+    *   *Blowgun*: Range 25/100 ft., +5 to hit, 1 piercing damage plus DC 11 Constitution save or *poisoned* (sleepy) for 1 minute.
+    *   *Counter-Melody (1/day)*: Casts *Silence* or *Thunderwave* (DC 12).
+
+### **Chorus Swarm**
+*Large swarm of Tiny beasts, unaligned*
+*   **Armor Class**: 12
+*   **Hit Points**: 45 (10d10 - 10)
+*   **Speed**: 10 ft., fly 40 ft.
+*   **Damage Resistances**: Bludgeoning, piercing, slashing
+*   **Damage Vulnerabilities**: Thunder
+*   **Traits**:
+    *   *Harmonized*: The swarm sings in time with its surroundings. Creatures inside it have disadvantage on Concentration saves.
+*   **Actions**:
+    *   *Shrieking Crescendo*: Each creature within 10 feet makes a DC 13 Constitution save, taking 4d6 thunder damage and becoming *deafened* for 1 minute on a failure, or half damage on a success.
+
+### **Damping Spire Warden**
+*Large construct, lawful neutral*
+*   **Armor Class**: 17 (Lead-Lined Plates)
+*   **Hit Points**: 119 (14d10 + 42)
+*   **Speed**: 30 ft.
+*   **STR** 20 (+5), **DEX** 8 (-1), **CON** 16 (+3), **INT** 6 (-2), **WIS** 12 (+1), **CHA** 1 (-5)
+*   **Damage Immunities**: Thunder, poison, psychic
+*   **Traits**:
+    *   *Zone of Silence*: No sound can be created within 20 feet of the Warden (as the *Silence* spell). It is a Keeper machine and reports anything it sees to the Observers.
+*   **Actions**:
+    *   *Multiattack*: Two Slams.
+    *   *Slam*: +8 to hit, 2d8+5 bludgeoning damage.
+    *   *Null Pulse (Recharge 5-6)*: 30-foot radius. DC 15 Constitution save or 6d8 force damage and the target cannot cast spells with verbal components until the end of its next turn.
+
+---
+
+## Region 30: Shangri-La (The Vogelvolk)
+*The five dinosaur-descended peoples. Use these as allies as often as foes.*
+
+### **Choban Horde Rider**
+*Medium humanoid (vogelvolk), neutral*
+*   **Armor Class**: 15 (Thick Scales, Hide)
+*   **Hit Points**: 65 (10d8 + 20)
+*   **Speed**: 40 ft.
+*   **STR** 17 (+3), **DEX** 13 (+1), **CON** 15 (+2), **INT** 10 (0), **WIS** 13 (+1), **CHA** 12 (+1)
+*   **Traits**:
+    *   *Dome Skull*: When the rider moves at least 20 feet straight toward a target and hits it with a Headbutt on the same turn, the target must succeed on a DC 14 Strength save or be knocked prone.
+    *   *Mountain-Born*: Ignores difficult terrain caused by slopes, snow or rubble.
+*   **Actions**:
+    *   *Multiattack*: One Headbutt and one Spear attack.
+    *   *Headbutt*: +5 to hit, 1d10+3 bludgeoning damage.
+    *   *Spear*: +5 to hit, 1d8+3 piercing damage, or range 20/60 ft.
+
+### **Balikchi Diver**
+*Medium humanoid (vogelvolk), neutral good*
+*   **Armor Class**: 13
+*   **Hit Points**: 33 (6d8 + 6)
+*   **Speed**: 30 ft., swim 50 ft.
+*   **Traits**:
+    *   *Hold Breath*: Can hold its breath for 1 hour.
+    *   *Pearl Diver*: Advantage on Perception checks underwater.
+*   **Actions**:
+    *   *Harpoon*: +5 to hit, 1d8+3 piercing damage. The target is grappled (escape DC 13) if Large or smaller.
+
+### **Mayara Cave-Seeker**
+*Small humanoid (vogelvolk), lawful neutral*
+*   **Armor Class**: 14 (Leather Apron)
+*   **Hit Points**: 22 (5d6 + 5)
+*   **Speed**: 25 ft., climb 25 ft.
+*   **Senses**: Darkvision 120 ft., tremorsense 30 ft.
+*   **Traits**:
+    *   *Mistaken for a Child*: The first time a creature that is not a Vogel sees it, that creature must succeed on a DC 12 Wisdom (Insight) check or treat the Mayara as harmless until it attacks.
+*   **Actions**:
+    *   *Pick*: +4 to hit, 1d6+2 piercing damage.
+    *   *Flash Stone (1/day)*: A glowing gem bursts. DC 12 Constitution save or *blinded* until the end of the target's next turn.
+
+### **Buzavchi Lightkeeper**
+*Medium humanoid (vogelvolk), lawful good*
+*   **Armor Class**: 14 (Natural Armor)
+*   **Hit Points**: 78 (12d8 + 24)
+*   **Speed**: 30 ft.
+*   **STR** 12 (+1), **DEX** 12 (+1), **CON** 14 (+2), **INT** 15 (+2), **WIS** 18 (+4), **CHA** 14 (+2)
+*   **Traits**:
+    *   *Old Light*: Carries a Keeper relic that sheds bright light 30 feet. Aberrations and Observers in that light have disadvantage on attack rolls.
+    *   *Spellcasting*: Wisdom-based (DC 15). At will: *light*, *guidance*; 3/day: *cure wounds*, *daylight*, *protection from evil and good*; 1/day: *banishment*.
+*   **Actions**:
+    *   *Torch-Staff*: +4 to hit, 1d6+1 bludgeoning plus 2d6 radiant damage.
+
+---
+
+## Region 31: Pitatia and Min and Mnevis
+*Builders and deceivers.*
+
+### **Maze-Swine**
+*Medium beast, unaligned*
+*   **Armor Class**: 11
+*   **Hit Points**: 26 (4d8 + 8)
+*   **Speed**: 40 ft.
+*   **Traits**:
+    *   *Architect*: In 8 hours a sounder of Maze-Swine raises walls of packed mud and figs. A creature lost in a swine maze must succeed on a DC 15 Intelligence (Investigation) or Wisdom (Survival) check each hour or remain lost.
+    *   *Charge*: If it moves 20 feet straight and hits with Tusk, +2d6 piercing damage.
+*   **Actions**:
+    *   *Tusk*: +4 to hit, 1d6+2 slashing damage.
+
+### **Mnevian Mimic-Grove**
+*Huge plant, neutral evil*
+*   **Armor Class**: 14 (Natural Armor)
+*   **Hit Points**: 136 (13d12 + 52)
+*   **Speed**: 10 ft.
+*   **Condition Immunities**: Blinded, deafened, exhaustion
+*   **Traits**:
+    *   *False Appearance*: While motionless it is indistinguishable from an ordinary grove of trees, or from a camp, a farmhouse, or whatever the observer most wishes to see.
+    *   *Shifting Distance*: Ranged attacks against it beyond 30 feet have disadvantage.
+*   **Actions**:
+    *   *Multiattack*: Three Vine attacks.
+    *   *Vine*: Reach 15 ft., +8 to hit, 2d8+4 bludgeoning damage, grappled (escape DC 16).
+    *   *Lure (Recharge 6)*: One creature within 60 feet that can see it makes a DC 15 Wisdom save or is *charmed* and moves toward it on its turn.
+
+### **Ysianesian Unseen Stalker**
+*Medium monstrosity, unaligned*
+*   **Armor Class**: 14
+*   **Hit Points**: 45 (7d8 + 14)
+*   **Speed**: 40 ft., climb 30 ft.
+*   **Traits**:
+    *   *Natural Invisibility*: The stalker is permanently *invisible*. *Faerie Fire*, *See Invisibility* or a *Lantern of Revealing* reveal it normally.
+    *   *Pounce*: If it moves 20 feet toward a creature and hits with Claws, the target must succeed on a DC 13 Strength save or be knocked prone.
+*   **Actions**:
+    *   *Claws*: +5 to hit, 2d6+3 slashing damage.
+
+---
+
+## Region 32: Thoth and Antillia
+*The wandering continent and the parasite that hunts it.*
+
+### **Antillian Parasite Host**
+*Large monstrosity, neutral evil*
+*   **Armor Class**: 13 (Natural Armor)
+*   **Hit Points**: 85 (10d10 + 30)
+*   **Speed**: 40 ft.
+*   **Damage Resistances**: Poison
+*   **Condition Immunities**: Charmed, frightened
+*   **Traits**:
+    *   *Hive Body*: The host was once an ordinary animal. When it drops to 0 hit points, a *Swarm of Parasites* (use *Swarm of Insects*, poison damage) bursts out.
+    *   *Sense Flesh*: Blindsight 30 ft. against warm-blooded creatures.
+*   **Actions**:
+    *   *Multiattack*: Two Lashes.
+    *   *Lash*: Reach 10 ft., +6 to hit, 2d8+3 piercing damage. On a hit the target makes a DC 14 Constitution save; on a failure it is *infested*. An infested creature takes 2d6 poison damage at the start of each long rest and cannot regain hit points from resting. *Lesser Restoration* or a DC 15 Wisdom (Medicine) check made with a healer's kit (and fire) removes the infestation.
+
+---
+
+## Region 33: Ideologies and Anomalies
+*Things that walk between the two globes.*
+
+### **The Everyman (Avatar of the Age-Spirit)**
+*Huge aberration, lawful evil*
+*   **Armor Class**: 17
+*   **Hit Points**: 230 (20d12 + 100)
+*   **Speed**: 30 ft., fly 40 ft. (hover)
+*   **STR** 20 (+5), **DEX** 12 (+1), **CON** 20 (+5), **INT** 22 (+6), **WIS** 18 (+4), **CHA** 24 (+7)
+*   **Saving Throws**: Int +11, Wis +9, Cha +12
+*   **Damage Immunities**: Psychic
+*   **Senses**: Truesight 120 ft.
+*   **Challenge**: 17
+*   **Traits**:
+    *   *Five Faces*: The Everyman has five faces and takes five reactions per round (one per face). It cannot be surprised.
+    *   *Collective Reason*: For each Holvenist within 1 mile who is aware of it, the Everyman gains +1 AC (max +5).
+    *   *Legendary Resistance (3/Day)*.
+*   **Actions**:
+    *   *Multiattack*: Two Talisman Strikes and one use of Voice of the Masses.
+    *   *Talisman Strike*: Reach 10 ft., +11 to hit, 3d10+5 force damage.
+    *   *Voice of the Masses*: One creature within 60 feet makes a DC 20 Wisdom save or is *charmed* for 1 hour and treats the Everyman's commands as its own will.
+    *   *Golden Land Vision (Recharge 5-6)*: 60-foot cone. DC 20 Wisdom save or 8d10 psychic damage and *stunned* until the end of the target's next turn; half damage on a success.
+*   **Legendary Actions (3/round)**: *Glance* (one face makes a Talisman Strike); *Recruit* (Voice of the Masses, costs 2); *Dialectic* (the Everyman swaps places with a charmed creature within 60 feet).
+
+### **Zhuado (Geminia)**
+*Large monstrosity, lawful good*
+*   **Armor Class**: 12 (Natural Armor)
+*   **Hit Points**: 52 (7d10 + 14)
+*   **Speed**: 30 ft.
+*   **STR** 16 (+3), **DEX** 6 (-2), **CON** 14 (+2), **INT** 12 (+1), **WIS** 16 (+3), **CHA** 14 (+2)
+*   **Traits**:
+    *   *Pacifist*: A Zhuado never attacks first and never harms another Zhuado. It can still shove, grapple and protect.
+    *   *Bond of Touch*: While touching another friendly creature, the Zhuado and that creature have advantage on Wisdom saves and on checks to help each other.
+    *   *Clumsy Appendages*: Disadvantage on Dexterity checks that require fine manipulation, unless helped by a friend.
+    *   *Nuanced Speech*: Understands creatures it can see; its language is mostly body language. A creature that spends a day with a Zhuado can communicate with it with a DC 13 Wisdom (Insight) check.
+*   **Actions**:
+    *   *Shove Aside*: +5 to hit, the target is pushed 10 feet and knocked prone (no damage).
+    *   *Gentle Hold*: The Zhuado grapples a creature (escape DC 13) to stop it from fighting.
+
+
+---
+
+# Part III: Bestiary of the Atlas Gazetteer
+*Creatures for Story Bible Chapters 42–56.*
+
+---
+
+## Region 34: Shadows of the Old World
+
+### **Moaiman (Rapa Nuian Warlord)**
+*Large humanoid (moaiman), lawful evil*
+*   **Armor Class**: 18 (Petrified Skin)
+*   **Hit Points**: 136 (13d10 + 65)
+*   **Speed**: 30 ft., swim 30 ft.
+*   **STR** 22 (+6), **DEX** 10 (0), **CON** 20 (+5), **INT** 12 (+1), **WIS** 14 (+2), **CHA** 16 (+3)
+*   **Damage Resistances**: Bludgeoning, piercing and slashing from nonmagical attacks
+*   **Traits**:
+    *   *Risen from Stone*: Grey-skinned and hulking, a Moaiman is a petrified ancestor resurrected by ritual. If reduced to 0 hit points it turns back to stone; a new ritual can raise it again.
+    *   *Land from the Sea*: Each resurrected Moaiman makes new land rise from the sea (in this campaign, a few acres per year).
+*   **Actions**:
+    *   *Multiattack*: Two Obsidian Club attacks.
+    *   *Obsidian Club*: +10 to hit, 2d10+6 bludgeoning damage.
+    *   *Voice of the Black Moon (Recharge 5-6)*: Each creature within 30 feet makes a DC 15 Wisdom save or is frightened for 1 minute.
+
+### **Rapa Nuian Attack Dolphin**
+*Large beast, unaligned*
+*   **Armor Class**: 13
+*   **Hit Points**: 45 (6d10 + 12)
+*   **Speed**: Swim 70 ft.
+*   **Traits**:
+    *   *Boarder*: Can leap up to 15 feet out of the water onto a ship's deck as part of its movement.
+    *   *Echolocation*: Blindsight 60 ft. underwater.
+*   **Actions**:
+    *   *Bite*: +6 to hit, 2d8+4 piercing damage. "Bigger, smarter and more sadistic than any natural variety."
+    *   *Ram*: +6 to hit, 2d6+4 bludgeoning damage; a Medium or smaller target is knocked overboard (DC 14 Strength save).
+
+## Region 35: Xenonesia, Dishipossu and Geminia
+
+### **Xenonesian Raider Seal (Alpha Male)**
+*Large beast, unaligned*
+*   **Armor Class**: 13 (Natural Armor)
+*   **Hit Points**: 59 (7d10 + 21)
+*   **Speed**: 20 ft., swim 50 ft.
+*   **Traits**:
+    *   *Xenonesian Ferocity*: Advantage on attack rolls against a creature that has something it wants (food, a mate, a beach).
+    *   *Colony War*: Raider seals travel in groups; on a beach there are always 2d6 more.
+*   **Actions**:
+    *   *Bite*: +6 to hit, 2d8+4 piercing damage.
+    *   *Body Slam*: +6 to hit, 2d6+4 bludgeoning damage; target knocked prone (DC 14 Strength save).
+
+### **Barbaric Blemmye**
+*Large humanoid (blemmye), chaotic evil*
+*   **Armor Class**: 15 (Natural Armor)
+*   **Hit Points**: 95 (10d10 + 40)
+*   **Speed**: 40 ft.
+*   **STR** 21 (+5), **DEX** 12 (+1), **CON** 18 (+4), **INT** 5 (-3), **WIS** 10 (0), **CHA** 6 (-2)
+*   **Traits**:
+    *   *Headless*: As the Blemmye Bruta.
+    *   *Bred for War*: A short-lived variety born from the desperate breeding of the Bruta of Dofyroza against the Japanese. Immune to frightened; advantage on Strength checks.
+*   **Actions**:
+    *   *Multiattack*: Two Slams.
+    *   *Slam*: +8 to hit, 2d8+5 bludgeoning damage.
+    *   *Rampage*: When it reduces a creature to 0 hit points, it can move half its speed and make one Slam as a bonus action.
+
+## Region 36: The Wild Isles (Apisia, Antillia, Thule, Avalons)
+
+### **Supremosaurus (Apisia)**
+*Gargantuan beast, unaligned*
+*   **Armor Class**: 15 (Natural Armor)
+*   **Hit Points**: 184 (16d20 + 16)
+*   **Speed**: 40 ft.
+*   **Traits**:
+    *   *Herd Champion*: Males fight fierce battles in the mating season; the victor gores open the neck of the loser with its sharpened horn.
+*   **Actions**:
+    *   *Horn*: Reach 20 ft., +11 to hit, 4d10+7 piercing damage.
+    *   *Stomp*: +11 to hit, 3d10+7 bludgeoning damage against a prone or smaller creature.
+    *   *Tail Sweep (Recharge 5-6)*: All creatures in a 30-foot arc behind it make a DC 18 Dexterity save or take 4d8 bludgeoning damage and are knocked prone.
+
+### **Gyungechus (Antillia)**
+*Large beast, unaligned*
+*   **Armor Class**: 13 (Natural Armor)
+*   **Hit Points**: 52 (7d10 + 14)
+*   **Speed**: 20 ft., swim 30 ft.
+*   **Traits**:
+    *   *Worm Lure*: Parasitic worm-like forms burrowed into its face and back act as lures; it has advantage on Stealth checks in water.
+    *   *Parasite Carrier*: A creature bitten must succeed on a DC 13 Constitution save or become infested (see the *Antillian Parasite Host*).
+*   **Actions**:
+    *   *Bite*: +6 to hit, 2d10+4 piercing damage; the target is grappled (escape DC 14).
+
+### **Thulean Grey Bear**
+*Large beast, unaligned*
+*   **Armor Class**: 12 (Natural Armor)
+*   **Hit Points**: 68 (8d10 + 24)
+*   **Speed**: 40 ft., swim 30 ft.
+*   **Traits**:
+    *   *Mist Hunter*: Has advantage on Perception checks in fog and heavy obscurement, and attacks with advantage against creatures it can hear but not see.
+    *   *Tameable*: The Ainu of Minamiguchi tame them as hunting partners (DC 18 Animal Handling over a month).
+*   **Actions**:
+    *   *Multiattack*: One Bite and one Claw.
+    *   *Bite*: +7 to hit, 1d10+5 piercing damage.
+    *   *Claw*: +7 to hit, 2d8+5 slashing damage.
+    *   *Scream (1/day)*: The alarming scream of the Thulean mists. Creatures within 60 feet make a DC 13 Wisdom save or are frightened for 1 minute.
+
+### **Bogb'bo Midge-Herder (Avalons)**
+*Medium humanoid (neanderthal), neutral*
+*   **Armor Class**: 13 (Painted Hide)
+*   **Hit Points**: 45 (6d8 + 18)
+*   **Speed**: 30 ft.
+*   **Traits**:
+    *   *Blessed Midge*: A swarm of sacred midges follows the herder. Once per day it can warn of danger: the herder cannot be surprised.
+    *   *Painted Warrior*: Bogb'bo warriors paint their bodies and go into battle naked to intimidate their foes; advantage on Charisma (Intimidation) checks.
+*   **Actions**:
+    *   *Multiattack*: Two Spear attacks.
+    *   *Spear*: +5 to hit, 1d8+3 piercing damage, or range 20/60.
+    *   *Midge Cloud (1/day)*: A 15-foot cube of midges for 1 minute; creatures inside are blinded.
+
+### **Avalonian Knight**
+*Medium humanoid (human), lawful good*
+*   **Armor Class**: 18 (Plate)
+*   **Hit Points**: 52 (8d8 + 16)
+*   **Traits**:
+    *   *Old Oath*: Long resistant to Hy-Brasilian gunpowder weapons, Avalonian knights fight with swords; advantage on saves against being frightened.
+*   **Actions**:
+    *   *Multiattack*: Two Longsword attacks.
+    *   *Longsword*: +5 to hit, 1d8+3 slashing damage.
+    *   *Leadership (1/day)*: For 1 minute, allies within 30 feet add 1d4 to attack rolls and saves.
+
+### **Eizvelugi (Arthornia)**
+*Huge beast, unaligned*
+*   **Armor Class**: 14 (Natural Armor)
+*   **Hit Points**: 105 (10d12 + 40)
+*   **Speed**: 30 ft., swim 40 ft.
+*   **Traits**:
+    *   *Herbivore*: A towering penguin of the liverwort jungles; it attacks only when threatened.
+*   **Actions**:
+    *   *Blade Flipper*: Reach 10 ft., +8 to hit, 2d10+5 slashing damage; it cuts through foliage and through those who chase it.
+
+## Region 37: Monsters of Two Worlds
+
+### **Chupacabra**
+*Small monstrosity, chaotic evil*
+*   **Armor Class**: 14
+*   **Hit Points**: 27 (6d6 + 6)
+*   **Speed**: 30 ft., fly 40 ft.
+*   **Traits**:
+    *   *Duende Hunter*: Imported by Spain from Atlas to hunt escaped Duendes. Advantage on attacks against Small creatures.
+    *   *Mutating Bite*: A humanoid bitten must succeed on a DC 12 Constitution save; after three failures it begins to mutate into a chupacabra-like form (cured by *Greater Restoration*).
+*   **Actions**:
+    *   *Bite*: +6 to hit, 1d6+4 piercing damage plus 1d6 necrotic damage; the chupacabra regains hit points equal to the necrotic damage.
+
+### **Ningen (Terra Form / Aqua Form)**
+*Large aberration, unaligned*
+*   **Armor Class**: 13
+*   **Hit Points**: 60 (8d10 + 16)
+*   **Speed**: 30 ft. (terra form) or swim 60 ft. (aqua form)
+*   **Damage Immunities**: Cold
+*   **Traits**:
+    *   *Two Forms*: As an action the Ningen switches between a pale legged land form and a fish-tailed sea form. Nobody knows what they want.
+    *   *Ice Blending*: Invisible on the Ice Wall while motionless.
+*   **Actions**:
+    *   *Grasp*: +6 to hit, 2d8+3 cold damage; the target is grappled (escape DC 14) and dragged 10 feet toward the nearest water or ice crevasse.
+
+### **Tattoo Lizard (Quiriva & Cibola)**
+*Tiny beast, unaligned*
+*   **Armor Class**: 13
+*   **Hit Points**: 3 (1d4 + 1)
+*   **Speed**: 30 ft., climb 30 ft.
+*   **Actions**:
+    *   *Ink Claw*: +5 to hit, 1 piercing damage; the target is marked with permanent coloured ink. A domesticated breed used for tattooing across the archipelago.
