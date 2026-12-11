@@ -26,7 +26,7 @@
 
 ---
 
-## Regione 2: Gli Anelli Iperborei (Asgardia)
+## Regione 2: Asgard e i Quattro Cancelli del Muro di Ghiaccio
 *Megafauna e Esseri Mitici.*
 
 ### **Mammut del Terrore**
@@ -57,21 +57,23 @@
     *   *Soffio di Fulmine*: Linea di 18 metri, 8d8 danni da fulmine (Dimezza con TS DES CD 17).
     *   *Battito d'Ali*: Tutte le creature entro 4,5 metri subiscono 2d8 danni da tuono e cadono prone.
 
-### **Golem Sentinella del Muro di Ghiaccio (Sentinel's Gate)**
-*Costrutto enorme, legale neutrale*
-*   **Classe Armatura**: 18 (Piastre di Bronzo e Ghiaccio)
-*   **Punti Ferita**: 165 (14d12 + 70)
-*   **Velocità**: 9 m
+### **Sentinella (Pinguino Gigante del Sentinel's Gate)**
+*Bestia grande, senza allineamento*
+*   **Classe Armatura**: 14 (Armatura Naturale)
+*   **Punti Ferita**: 76 (9d10 + 27)
+*   **Velocità**: 6 m, nuotare 15 m
+*   **FOR** 18 (+4), **DES** 10 (0), **COS** 16 (+3), **INT** 3 (-4), **SAG** 14 (+2), **CAR** 5 (-3)
 *   **Tratti**:
-    *   *Aggiramento del Comando*: Se una creatura entro 18 metri presenta un ufficiale *Amuletto del Controllo dei Golem (Ferro)* o supera una prova di Intelligenza (Arcano) con CD 18 come azione, il Golem diventa docile e non attacca a meno che non venga provocato.
-    *   *Forma Immutabile*: Immune a qualsiasi incantesimo o effetto che alteri la sua forma.
+    *   *Di Guardia*: Finché resta immobile, una Sentinella è indistinguibile da una statua di ghiaccio e ha vantaggio alle prove di Percezione. Le Sentinelle sono alte 2,5 metri e stanno a intervalli regolari lungo gli stagni.
+    *   *Difesa Coordinata*: Quando una creatura entro 18 metri spezza la fila (attacca, corre o la attraversa senza il rituale Senti), ogni Sentinella entro 36 metri agisce a iniziativa 20 e ha vantaggio al primo attacco contro quella creatura.
+    *   *Rituale di Passaggio*: Una creatura che supera una prova di Saggezza (Addestrare Animali) o Carisma (Intrattenere) CD 18 per imitare le Sentinelle, o che è sotto *Amicizia con gli Animali* o *Calmare Emozioni*, viene ignorata finché non attacca.
 *   **Azioni**:
-    *   *Multiattacco*: Il Golem effettua due attacchi di Schianto.
-    *   *Schianto*: +10 al tiro per colpire, 3d10+6 danni contundenti.
-    *   *Sguardo Congelante (Ricarica 5-6)*: Un bersaglio entro 18 metri deve effettuare un tiro salvezza su Costituzione con CD 16. Se lo fallisce, subisce 6d8 danni da freddo ed è paralizzato (congelato) per 1 minuto. Il bersaglio può ripetere il tiro salvezza alla fine di ogni suo turno.
+    *   *Multiattacco*: Un Becco e una Pinna.
+    *   *Becco*: +7 al tiro per colpire, 2d10+4 danni perforanti.
+    *   *Pinna*: +7 al tiro per colpire, 2d6+4 danni contundenti; un bersaglio di taglia Media o inferiore deve superare un tiro salvezza su Forza CD 15 o cadere prono in acqua.
 
 ### **Regina dei Vermi dei Ghiacci (Serpent's Gate)**
-*Aberrazione mastodontica, senza allineamento*
+*Mostruosità mastodontica, senza allineamento*
 *   **Classe Armatura**: 16 (Armatura Naturale)
 *   **Punti Ferita**: 195 (15d20 + 38)
 *   **Velocità**: 12 m, scavare 9 m
@@ -82,30 +84,36 @@
     *   *Morso*: +11 al tiro per colpire, 3d12+7 danni perforanti + 2d8 danni da freddo.
     *   *Soffio Congelante (Ricarica 6)*: Cono di 18 metri, 10d8 danni da freddo (dimezza con TS Costituzione CD 17).
 
-### **Leviatano Subglaciale (Leviathan's Gate)**
-*Aberrazione mastodontica, neutrale malvagio*
-*   **Classe Armatura**: 17 (Armatura Naturale)
+### **Leviatano (Leviathan's Gate)**
+*Bestia mastodontica, senza allineamento*
+*   **Classe Armatura**: 17 (Pelle Corazzata)
 *   **Punti Ferita**: 220 (16d20 + 52)
 *   **Velocità**: Nuotare 24 m
 *   **Tratti**:
-    *   *Sensibilità Sonica*: Se sottoposto a danni da tuono (come da incantesimi *Frantumare* o *Onda Tonante*) o al suono di un ufficiale *Corno dell'Esplosione*, il Leviatano subisce 1d10 danni psichici extra e deve superare un TS su Saggezza con CD 16 o essere spaventato dalla sorgente per 1 minuto.
-    *   *Anfibio*: Può respirare sia aria che acqua.
+    *   *Isola Vivente*: Una balena corazzata che porta un ecosistema in miniatura sul corpo. Può sfondare ghiaccio marino spesso fino a 3 metri come parte del movimento.
+    *   *Sensibilità Sonica*: Se subisce danni da tuono (come *Frantumare* o *Onda Tonante*) o lo squillo di un *Corno della Distruzione*, il Leviatano subisce 1d10 danni psichici extra e deve superare un tiro salvezza su Saggezza CD 16 o essere spaventato dalla fonte per 1 minuto.
+    *   *Trattenere il Respiro*: Può restare sott'acqua per 2 ore.
+    *   *Il Gioiello*: Nella sua carne c'è un organo luminoso (vedi *Gioiello del Leviatano*). Quando il Leviatano muore, il Gioiello esplode se non viene estratto entro 1 minuto con una prova di Saggezza (Medicina) CD 18: 6d10 danni da forza in un raggio di 9 metri (tiro salvezza su Destrezza CD 16 per dimezzare).
 *   **Azioni**:
-    *   *Morso*: +12 al tiro per colpire, 4d10+8 danni perforanti. Il bersaglio è afferrato (sfuggire CD 18) se è una creatura di taglia Grande o inferiore.
-    *   *Schianto di Coda*: +12 al tiro per colpire, 3d12+8 danni contundenti.
-    *   *Inghiottimento Abissale*: Il Leviatano inghiotte una creatura di taglia Grande o inferiore che ha afferrato. La creatura inghiottita è accecata e trattenuta, ha copertura totale dagli attacchi esterni e subisce 4d6 danni da acido + 4d6 danni da freddo all'inizio di ogni turno del Leviatano.
+    *   *Morso*: +12 al tiro per colpire, 4d10+8 danni perforanti. Il bersaglio è afferrato (CD 18 per sfuggire) se di taglia Grande o inferiore.
+    *   *Colpo di Coda*: +12 al tiro per colpire, 3d12+8 danni contundenti, o danni doppi contro navi e strutture.
+    *   *Inghiottire*: Il Leviatano inghiotte una creatura di taglia Grande o inferiore che sta afferrando. La creatura inghiottita è accecata e trattenuta, ha copertura totale e subisce 4d6 danni da acido all'inizio di ogni turno del Leviatano.
 
-### **Spettro delle Brine dai Denti a Sciabola (Tiger's Gate)**
-*Non morto grande (immondo), caotico malvagio*
+### **Tigre del Glaciar (Tiger's Gate)**
+*Bestia grande, senza allineamento*
 *   **Classe Armatura**: 15 (Armatura Naturale)
 *   **Punti Ferita**: 90 (12d10 + 24)
-*   **Velocità**: 15 m
+*   **Velocità**: 15 m, nuotare 9 m, scavare 6 m (solo ghiaccio e neve)
+*   **FOR** 20 (+5), **DES** 16 (+3), **COS** 14 (+2), **INT** 3 (-4), **SAG** 14 (+2), **CAR** 6 (-2)
 *   **Tratti**:
-    *   *Camuffamento da Burrasca*: Mentre soffiano i forti venti di uragano locali, lo Spettro è invisibile. Un esploratore che calma i venti (utilizzando incantesimi come *Controllo dei Venti* o *Folata di Vento*) o utilizza oggetti come una *Gemma del Vedere* o una *Lanterna Rivelatrice* annulla l'invisibilità dello Spettro e riduce la sua CA a 12.
-    *   *Artigli Fasici*: Gli attacchi di artiglio dello Spettro ignorano le armature fisiche (gli scudi e le armature fisiche non concedono alcun bonus alla CA contro le sue ferite).
+    *   *Sepolta nel Ghiaccio*: Con un'azione bonus la tigre si seppellisce nel ghiaccio o nella neve ed è *invisibile* finché non attacca. *Vedere l'Invisibilità*, *Fuoco Fatato*, una *Gemma del Vedere* o una *Lanterna Rivelatrice* la rivelano.
+    *   *Balzo a Rimbalzo*: Può balzare fuori dall'acqua fino a 9 metri in orizzontale come parte del movimento.
+    *   *Pelle Antiproiettile*: Resistenza ai danni perforanti delle armi da fuoco.
+    *   *Predatore da Agguato*: Vantaggio agli attacchi contro le creature che non hanno ancora agito nel combattimento.
 *   **Azioni**:
-    *   *Artiglio Fasico*: +7 al tiro per colpire, 2d8+4 danni da freddo + 2d6 danni necrotici.
-    *   *Urlo della Tormenta (1/Giorno)*: Tutte le creature non appartenenti ai non morti entro 9 metri devono superare un tiro salvezza su Saggezza con CD 14 o subire 3d6 danni psichici ed essere spaventate per 1 minuto.
+    *   *Multiattacco*: Un Morso e due Artigli.
+    *   *Morso*: +8 al tiro per colpire, 2d10+5 danni perforanti.
+    *   *Artiglio*: +8 al tiro per colpire, 1d8+5 danni taglienti.
 
 ---
 
@@ -213,7 +221,7 @@
 *Riflessi e Ingannatori.*
 
 ### **Doppelganger Gemini**
-*Abominio medio, caotico neutrale*
+*Mostruosità media, caotico neutrale*
 *   **Classe Armatura**: 14
 *   **Punti Ferita**: 50 (8d8 + 14)
 *   **Tratti**:
@@ -237,7 +245,7 @@
     *   *Lama Vibrante*: +7 al tiro per colpire, 2d8+3 danni taglienti.
 
 ### **Pianta Carnivora Venusiana**
-*Piante grande, senza allineamento*
+*Pianta grande, senza allineamento*
 *   **Classe Armatura**: 13 (Ar. Naturale)
 *   **Punti Ferita**: 70
 *   **Azioni**:
@@ -291,18 +299,19 @@
 
 ---
 
-## Regione 11: Il Sole Nero (Thule)
+## Regione 11: Il Sole Nero (Neuenschwabenland)
 *Occultisti e Scienza Oscura.*
 
-### **Stregone di Thule**
-*Umanoide medio, caotico malvagio*
+### **Occultista del Sole Nero (Neuenschwabenland)**
+*Umanoide medio (umano), caotico malvagio*
 *   **Classe Armatura**: 12 (15 con Armatura Magica)
 *   **Punti Ferita**: 40 (9d8)
 *   **Tratti**:
-    *   *Manipolazione del Vril*: Può ritirare gli 1 sui dadi danno degli incantesimi.
+    *   *Manipolazione del Vril*: Può ritirare gli 1 sui dadi di danno degli incantesimi.
+    *   *Lasciapassare dei Guardiani*: Si muove liberamente tra le Sentinelle del Sentinel's Gate.
 *   **Azioni**:
-    *   *Fulmine Nero*: Attacco magico a distanza +7 al tiro per colpire, 4d10 danni necrotici.
-    *   *Evoca Ombra*: Evoca un'Ombra del Vuoto (vedi Regione 4) una volta al giorno.
+    *   *Dardo Nero*: Attacco con incantesimo a distanza +7 al tiro per colpire, 4d10 danni necrotici.
+    *   *Evocare Ombra*: Evoca un'Ombra del Vuoto (vedi Regione 4) una volta al giorno.
 
 ---
 
@@ -310,7 +319,7 @@
 *Orrori del profondo.*
 
 ### **Kraken Abissale**
-*Abominio mastodontico, caotico malvagio*
+*Mostruosità mastodontica, caotico malvagio*
 *   **Classe Armatura**: 17 (Ar. Naturale)
 *   **Punti Ferita**: 250 (18d20 + 70)
 *   **Azioni**:
@@ -332,14 +341,18 @@
 ## Regione 13: Marginalia e Anomalie
 *Cose strane trovate ai bordi della mappa.*
 
-### **Blemmyae (Uomini senza testa)**
-*Umanoide medio, neutrale*
-*   **Classe Armatura**: 14 (Armatura di Pelle)
-*   **Punti Ferita**: 55 (6d10 + 20)
+### **Blemmye Bruta (Xenonesia)**
+*Umanoide grande (blemmye), legale neutrale*
+*   **Classe Armatura**: 15 (Placca d'Osso)
+*   **Punti Ferita**: 68 (8d10 + 24)
+*   **Velocità**: 9 m
 *   **Tratti**:
-    *   *Volto Spaventoso*: La faccia è sul torace. Alla prima vista, TS SAG CD 12 o spaventato.
+    *   *Senza Testa*: Non può essere decapitato; immune agli effetti che richiedono una testa. Una placca d'osso protegge i suoi organi vitali.
+    *   *Volto sul Petto*: La prima volta che una creatura vede un Blemmye deve superare un tiro salvezza su Saggezza CD 12 o essere spaventata fino alla fine del suo turno successivo. I Blemmye lo trovano maleducato.
+    *   *Lavoratore Instancabile*: Vantaggio ai tiri salvezza contro lo sfinimento.
 *   **Azioni**:
-    *   *Ascia Bipenne*: +6 al tiro per colpire, 1d12+3 danni taglienti.
+    *   *Ascia Bipenne*: +6 al tiro per colpire, 1d12+4 danni taglienti.
+*   **Lore**: I Blemmye sono stati creati dall'alieno Sfath. I più piccoli **Exalta** (usate un *Popolano* o un *Esploratore*) gestiscono la casa; i grandi **Bruta**, ermafroditi, sono guerrieri e gestanti. La maggior parte dei Blemmye è pacifica.
 
 ### **Panotti (Uomini orecchie)**
 *Umanoide piccolo, caotico neutrale*
@@ -351,48 +364,57 @@
 *   **Azioni**:
     *   *Pugnale*: +4 al tiro per colpire, 1d4+2 danni perforanti.
 
-### **Cinocefalo (Uomo cane)**
-*Umanoide medio, legale malvagio*
-*   **Classe Armatura**: 15 (Giaco di Maglia)
-*   **Punti Ferita**: 45 (6d8 + 18)
+### **Cinocefalo dei Pescadores (Pitatia)**
+*Bestia media, senza allineamento*
+*   **Classe Armatura**: 13
+*   **Punti Ferita**: 27 (5d8 + 5)
+*   **Velocità**: 9 m, scalare 9 m
 *   **Tratti**:
-    *   *Olfatto Acuto*: Vantaggio a Percezione basata sull'olfatto.
+    *   *Imitatore*: Un grande lemure bipede che copia le abitudini umane: indossa vestiti rubati, costruisce brutte copie delle case e sa emettere suoni che sembrano parole portoghesi. Può partecipare a semplici lavori di costruzione.
+    *   *Olfatto Acuto*: Vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto.
 *   **Azioni**:
     *   *Morso*: +5 al tiro per colpire, 1d6+3 danni perforanti.
-    *   *Lancia*: +5 al tiro per colpire, 1d6+3 danni perforanti.
+    *   *Sasso Lanciato*: Gittata 6/18 m, +5 al tiro per colpire, 1d4+3 danni contundenti.
 
 ---
 
-## Regione 14: I Regni Nascosti (Piccolo Popolo)
-*Ingannatori fatati e abitanti delle caverne.*
+## Regione 14: I Popoli Duende (Aten)
+*I piccoli popoli di Aten (Story Bible, Capitolo 16). Tutti i Duendes sono umanoidi (duende) di taglia Piccola o Media.*
 
-### **Leprecauno (Illusionista)**
-*Folletto piccolo, caotico neutrale*
-*   **Classe Armatura**: 15 (Fortuna)
-*   **Punti Ferita**: 25 (6d6 + 4)
+### **Leprecauno Accumulatore**
+*Umanoide piccolo (duende), caotico neutrale*
+*   **Classe Armatura**: 14
+*   **Punti Ferita**: 27 (6d6 + 6)
+*   **Velocità**: 9 m
 *   **Tratti**:
-    *   *Fortuna Irlandese*: Può forzare un nemico a ritirare un attacco riuscito (3/giorno).
-    *   *Passo d'Arcobaleno*: Teletrasporto di 9 metri come azione bonus.
+    *   *Fiuto per l'Oro*: Conosce la direzione di qualsiasi oro entro 36 metri.
+    *   *Compagno Ratto Gigante*: Di solito è accompagnato da un ratto gigante (usate *Ratto Gigante* con 14 pf) che obbedisce ai suoi comandi.
+    *   *Fortuna dell'Isolato*: Può costringere un nemico a ritirare un attacco riuscito (3/giorno).
 *   **Azioni**:
-    *   *Shillelagh*: +5 al tiro per colpire, 1d8+2 danni contundenti (magico).
-    *   *Oro degli Sciocchi*: Cast "Immagine Maggiore".
+    *   *Randello Incantato*: +5 al tiro per colpire, 1d8+2 danni contundenti.
+    *   *Oro degli Stolti*: Lancia *Immagine Maggiore* (1/giorno). In questa campagna l'oro dei Leprecauni preso senza contratto si trasforma in foglie.
 
-### **Orc-Brownie (Ibrido)**
-*Umanoide piccolo, caotico malvagio*
-*   **Classe Armatura**: 13 (Cuoio)
-*   **Punti Ferita**: 15 (3d6 + 5)
+### **Orc-Brownie Cavaliere d'Uccelli**
+*Umanoide medio (duende), neutrale*
+*   **Classe Armatura**: 13 (Pelle)
+*   **Punti Ferita**: 33 (6d8 + 6)
+*   **Velocità**: 12 m (18 m in sella)
 *   **Tratti**:
-    *   *Pulizia Aggressiva*: Vantaggio agli attacchi contro bersagli "disordinati".
+    *   *I Più Veloci tra i Duendes*: Può effettuare l'azione Scatto come azione bonus.
+    *   *Cavalcatura Alata*: Gli "Orchi" nomadi cavalcano grandi uccelli inetti al volo addomesticati (usate *Becco d'Ascia*); i "Brownie" sedentari coltivano le valli fluviali.
 *   **Azioni**:
-    *   *Mannaia*: +4 al tiro per colpire, 1d6+2 danni taglienti.
+    *   *Frusta di Bambù*: Portata 3 m, +5 al tiro per colpire, 1d6+3 danni taglienti.
+    *   *Giavellotto*: Gittata 9/36 m, +5 al tiro per colpire, 1d6+3 danni perforanti.
 
-### **Gnomo delle Profondità (Tinkerer)**
-*Umanoide piccolo, neutrale*
-*   **Classe Armatura**: 16 (Giaco di Maglia + Scudo)
-*   **Punti Ferita**: 30 (5d6 + 10)
+### **Gnomo Minatore-Inventore**
+*Umanoide piccolo (duende), neutrale*
+*   **Classe Armatura**: 14 (Grembiule di Cuoio)
+*   **Punti Ferita**: 22 (5d6 + 5)
+*   **Tratti**:
+    *   *Abitante dei Tumuli*: Scurovisione 18 m; vantaggio alle prove per trovare gallerie, vene e porte nascoste.
 *   **Azioni**:
     *   *Chiave Inglese*: +4 al tiro per colpire, 1d6+2 danni contundenti.
-    *   *Granata Lampo*: Raggio 3 metri, TS COS CD 13 o accecato.
+    *   *Granata Accecante*: Raggio di 3 metri, tiro salvezza su Costituzione CD 13 o accecato.
 
 ### **Mercenario Hobgoblin**
 *Umanoide medio, legale malvagio*
@@ -405,33 +427,36 @@
 
 ---
 
-## Regione 15: Popoli degli Anelli (NPC)
-*Umanoidi indigeni delle terre esterne.*
+## Regione 15: Popoli di Quiriva & Cibola (NPC)
+*Allevatori di lucertole delle Terre Lucrose (Story Bible, Capitolo 50).*
 
-### **Nomade Noshyvollo**
-*Umanoide grande, neutrale buono*
-*   **Classe Armatura**: 14 (Pelli Spesse)
-*   **Punti Ferita**: 50 (5d10 + 20)
+### **Allevatore di Lucertole Noshyvollo**
+*Umanoide medio (umano), neutrale buono*
+*   **Classe Armatura**: 12 (Pelle di Lucertola)
+*   **Punti Ferita**: 33 (6d8 + 6)
 *   **Tratti**:
-    *   *Resistenza al Freddo*: Immune agli effetti del freddo estremo.
+    *   *Domatore di Lucertole*: Vantaggio alle prove di Saggezza (Addestrare Animali) con i rettili; è accompagnato da una lucertola addestrata (usate *Lucertola Gigante*).
 *   **Azioni**:
-    *   *Lancia Pesante*: +6 al tiro per colpire, 2d6+4 danni perforanti.
-    *   *Canto della Pietra*: Tutti gli alleati entro 9 metri ottengono +2 alla CA per 1 minuto (1/giorno).
+    *   *Lancia*: +4 al tiro per colpire, 1d6+2 danni perforanti.
+    *   *Pietra Cantante*: Tutti gli alleati entro 9 metri ottengono +2 alla CA per 1 minuto (1/giorno).
 
-### **Marinaio di Quiriva**
-*Umanoide medio, caotico buono*
-*   **Classe Armatura**: 13 (Ar. di Corallo)
-*   **Punti Ferita**: 30 (4d8 + 8)
+### **Corsaro Zhenkilashi**
+*Umanoide medio (umano), caotico neutrale*
+*   **Classe Armatura**: 14 (Giubba di Scaglie di Lucertola)
+*   **Punti Ferita**: 38 (7d8 + 7)
 *   **Azioni**:
-    *   *Arpione*: +5 al tiro per colpire, 1d6+2 danni perforanti. Gittata 6/18. Il bersaglio è afferrato se colpito.
+    *   *Multiattacco*: Due attacchi di Dao.
+    *   *Dao*: +5 al tiro per colpire, 1d8+3 danni taglienti.
+    *   *Arpione*: +5 al tiro per colpire, 1d6+3 danni perforanti. Gittata 6/18 m. Il bersaglio è afferrato se colpito.
 
-### **Guardia d'Oro Cibolan**
-*Umanoide medio, legale neutrale*
-*   **Classe Armatura**: 18 (Ar. a Piastre d'Oro)
-*   **Punti Ferita**: 45 (6d8 + 12)
+### **Guardia delle Lucertole di Tigaragla**
+*Umanoide medio (umano), legale neutrale*
+*   **Classe Armatura**: 16 (Armatura di Scaglie Selezionate)
+*   **Punti Ferita**: 52 (8d8 + 16)
 *   **Azioni**:
-    *   *Khopesh Dorato*: +6 al tiro per colpire, 1d8+3 danni taglienti.
-    *   *Riflesso Accecante*: Reazione. Se attaccato in luce intensa, l'attaccante ha svantaggio.
+    *   *Falcione*: +6 al tiro per colpire, 1d10+3 danni taglienti.
+    *   *Dardo della Lucertola da Tatuaggio*: A distanza +6 al tiro per colpire (9/27 m), 1d4+3 danni perforanti; il bersaglio è marcato con inchiostro e non può beneficiare dell'invisibilità per 1 ora.
+    *   *Riflesso Accecante*: Reazione. Se attaccata in luce intensa, l'attaccante ha svantaggio (le sue scaglie di lucertola di lusso brillano).
 
 ---
 
@@ -492,7 +517,7 @@
     *   *Animare Alberi*: Anima due alberi per combattere al suo fianco.
 
 ### **Predatore Mutato (Lande Irradiate)**
-*Abominio medio, caotico malvagio*
+*Mostruosità media, caotico malvagio*
 *   **Classe Armatura**: 15
 *   **Punti Ferita**: 60
 *   **Tratti**:
@@ -703,8 +728,8 @@
 ## Regione 29: Aten (La Grande Orchestra)
 *Suono vivente e chi lo disturba.*
 
-### **Duende di Aten**
-*Umanoide piccolo (duende), caotico buono*
+### **Corsaro Goblin di Aten (Esploratore Duende)**
+*Umanoide piccolo (duende), caotico neutrale*
 *   **Classe Armatura**: 13
 *   **Punti Ferita**: 18 (4d6 + 4)
 *   **Velocità**: 9 m, scalare 9 m
@@ -882,15 +907,188 @@
     *   *Visione della Terra d'Oro (Ricarica 5-6)*: Cono di 18 metri. Tiro salvezza su Saggezza CD 20 o 8d10 danni psichici e *stordito* fino alla fine del turno successivo del bersaglio; metà danni se lo supera.
 *   **Azioni Leggendarie (3/round)**: *Sguardo* (un volto effettua un Colpo di Talismano); *Arruolare* (Voce delle Masse, costa 2); *Dialettica* (l'Uomo Qualunque scambia posizione con una creatura affascinata entro 18 metri).
 
-### **Residuo Zhuado**
-*Aberrazione media, neutrale*
-*   **Classe Armatura**: 15
-*   **Punti Ferita**: 90 (12d8 + 36)
-*   **Velocità**: 9 m, volare 9 m (fluttuare)
-*   **FOR** 10 (0), **DES** 16 (+3), **COS** 16 (+3), **INT** 20 (+5), **SAG** 18 (+4), **CAR** 12 (+1)
+### **Zhuado (Geminia)**
+*Mostruosità grande, legale buona*
+*   **Classe Armatura**: 12 (Armatura Naturale)
+*   **Punti Ferita**: 52 (7d10 + 14)
+*   **Velocità**: 9 m
+*   **FOR** 16 (+3), **DES** 6 (-2), **COS** 14 (+2), **INT** 12 (+1), **SAG** 16 (+3), **CAR** 14 (+2)
 *   **Tratti**:
-    *   *Vecchia Fisica*: Lo Zhuado segue le leggi del ciclo precedente. Ignora le Zone di Paradigma, e gli incantesimi che lo bersagliano hanno il 25% di probabilità di fallire ("realtà sbagliata").
-    *   *Telepatia*: 36 m. I suoi pensieri arrivano come geometria, non come parole; per comprenderli serve una prova di Intelligenza CD 15.
+    *   *Pacifista*: Uno Zhuado non attacca mai per primo e non ferisce mai un altro Zhuado. Può comunque spingere, afferrare e proteggere.
+    *   *Legame del Tocco*: Finché tocca un'altra creatura amica, lo Zhuado e quella creatura hanno vantaggio ai tiri salvezza su Saggezza e alle prove per aiutarsi a vicenda.
+    *   *Appendici Goffe*: Svantaggio alle prove di Destrezza che richiedono manualità fine, a meno che non lo aiuti un amico.
+    *   *Linguaggio Sfumato*: Comprende le creature che può vedere; la sua lingua è soprattutto linguaggio del corpo. Una creatura che passa un giorno con uno Zhuado può comunicare con lui con una prova di Saggezza (Intuizione) CD 13.
 *   **Azioni**:
-    *   *Tocco Dispiegante*: +6 al tiro per colpire, 3d8 danni da forza.
-    *   *Eco del Reset (1/giorno)*: Lo Zhuado mostra a una creatura entro 9 metri un ricordo dell'ultimo reset. Tiro salvezza su Saggezza CD 16 o il bersaglio è *spaventato* per 1 minuto; se lo supera, apprende un vero segreto dei Custodi (a scelta del DM).
+    *   *Spinta*: +5 al tiro per colpire, il bersaglio viene spinto di 3 metri e cade prono (nessun danno).
+    *   *Presa Gentile*: Lo Zhuado afferra una creatura (CD 13 per sfuggire) per impedirle di combattere.
+
+
+---
+
+# Parte III: Bestiario del Gazzettiere di Atlas
+*Creature per i Capitoli 42–56 della Story Bible.*
+
+---
+
+## Regione 34: Ombre del Vecchio Mondo
+
+### **Moaiman (Signore della Guerra di Rapa Nui)**
+*Umanoide grande (moaiman), legale malvagio*
+*   **Classe Armatura**: 18 (Pelle Pietrificata)
+*   **Punti Ferita**: 136 (13d10 + 65)
+*   **Velocità**: 9 m, nuotare 9 m
+*   **FOR** 22 (+6), **DES** 10 (0), **COS** 20 (+5), **INT** 12 (+1), **SAG** 14 (+2), **CAR** 16 (+3)
+*   **Resistenze ai Danni**: Contundenti, perforanti e taglienti da attacchi non magici
+*   **Tratti**:
+    *   *Risorto dalla Pietra*: Dalla pelle grigia e massiccio, un Moaiman è un antenato pietrificato riportato in vita da un rituale. Se scende a 0 punti ferita torna di pietra; un nuovo rituale può risvegliarlo.
+    *   *Terra dal Mare*: Ogni Moaiman risorto fa emergere nuova terra dal mare (in questa campagna, qualche ettaro l'anno).
+*   **Azioni**:
+    *   *Multiattacco*: Due attacchi di Mazza d'Ossidiana.
+    *   *Mazza d'Ossidiana*: +10 al tiro per colpire, 2d10+6 danni contundenti.
+    *   *Voce della Luna Nera (Ricarica 5-6)*: Ogni creatura entro 9 metri effettua un tiro salvezza su Saggezza CD 15 o è spaventata per 1 minuto.
+
+### **Delfino d'Attacco di Rapa Nui**
+*Bestia grande, senza allineamento*
+*   **Classe Armatura**: 13
+*   **Punti Ferita**: 45 (6d10 + 12)
+*   **Velocità**: Nuotare 21 m
+*   **Tratti**:
+    *   *Arrembaggio*: Può balzare fuori dall'acqua fino a 4,5 metri sul ponte di una nave come parte del movimento.
+    *   *Ecolocalizzazione*: Vista cieca 18 m sott'acqua.
+*   **Azioni**:
+    *   *Morso*: +6 al tiro per colpire, 2d8+4 danni perforanti. "Più grosso, più intelligente e più sadico di qualsiasi varietà naturale."
+    *   *Speronata*: +6 al tiro per colpire, 2d6+4 danni contundenti; un bersaglio di taglia Media o inferiore viene scaraventato fuori bordo (tiro salvezza su Forza CD 14).
+
+## Regione 35: Xenonesia, Dishipossu e Geminia
+
+### **Foca Predone Xenonesiana (Maschio Alfa)**
+*Bestia grande, senza allineamento*
+*   **Classe Armatura**: 13 (Armatura Naturale)
+*   **Punti Ferita**: 59 (7d10 + 21)
+*   **Velocità**: 6 m, nuotare 15 m
+*   **Tratti**:
+    *   *Ferocia Xenonesiana*: Vantaggio ai tiri per colpire contro una creatura che ha qualcosa che vuole (cibo, un compagno, una spiaggia).
+    *   *Guerra di Colonia*: Le foche predone viaggiano in gruppo; su una spiaggia ce ne sono sempre altre 2d6.
+*   **Azioni**:
+    *   *Morso*: +6 al tiro per colpire, 2d8+4 danni perforanti.
+    *   *Schiacciata*: +6 al tiro per colpire, 2d6+4 danni contundenti; il bersaglio cade prono (tiro salvezza su Forza CD 14).
+
+### **Blemmye Barbaro**
+*Umanoide grande (blemmye), caotico malvagio*
+*   **Classe Armatura**: 15 (Armatura Naturale)
+*   **Punti Ferita**: 95 (10d10 + 40)
+*   **Velocità**: 12 m
+*   **FOR** 21 (+5), **DES** 12 (+1), **COS** 18 (+4), **INT** 5 (-3), **SAG** 10 (0), **CAR** 6 (-2)
+*   **Tratti**:
+    *   *Senza Testa*: Come il Blemmye Bruta.
+    *   *Nato per la Guerra*: Una varietà dalla vita breve nata dagli incroci disperati dei Bruta di Dofyroza contro i giapponesi. Immune alla condizione spaventato; vantaggio alle prove di Forza.
+*   **Azioni**:
+    *   *Multiattacco*: Due Schianti.
+    *   *Schianto*: +8 al tiro per colpire, 2d8+5 danni contundenti.
+    *   *Furia*: Quando porta una creatura a 0 punti ferita, può muoversi di metà della sua velocità ed effettuare uno Schianto come azione bonus.
+
+## Regione 36: Le Isole Selvagge (Apisia, Antillia, Thule, Avalon)
+
+### **Supremosauro (Apisia)**
+*Bestia mastodontica, senza allineamento*
+*   **Classe Armatura**: 15 (Armatura Naturale)
+*   **Punti Ferita**: 184 (16d20 + 16)
+*   **Velocità**: 12 m
+*   **Tratti**:
+    *   *Campione del Branco*: I maschi combattono battaglie furiose nella stagione degli amori; il vincitore squarcia il collo dello sconfitto con il suo corno affilato.
+*   **Azioni**:
+    *   *Corno*: Portata 6 m, +11 al tiro per colpire, 4d10+7 danni perforanti.
+    *   *Pestone*: +11 al tiro per colpire, 3d10+7 danni contundenti contro una creatura prona o più piccola.
+    *   *Spazzata di Coda (Ricarica 5-6)*: Tutte le creature in un arco di 9 metri dietro di lui effettuano un tiro salvezza su Destrezza CD 18 o subiscono 4d8 danni contundenti e cadono prone.
+
+### **Gyungechus (Antillia)**
+*Bestia grande, senza allineamento*
+*   **Classe Armatura**: 13 (Armatura Naturale)
+*   **Punti Ferita**: 52 (7d10 + 14)
+*   **Velocità**: 6 m, nuotare 9 m
+*   **Tratti**:
+    *   *Esca di Vermi*: Forme parassitarie simili a vermi scavate nel muso e nel dorso fanno da esca; ha vantaggio alle prove di Furtività in acqua.
+    *   *Portatore del Parassita*: Una creatura morsa deve superare un tiro salvezza su Costituzione CD 13 o essere infestata (vedi l'*Ospite del Parassita Antilliano*).
+*   **Azioni**:
+    *   *Morso*: +6 al tiro per colpire, 2d10+4 danni perforanti; il bersaglio è afferrato (CD 14 per sfuggire).
+
+### **Orso Grigio di Thule**
+*Bestia grande, senza allineamento*
+*   **Classe Armatura**: 12 (Armatura Naturale)
+*   **Punti Ferita**: 68 (8d10 + 24)
+*   **Velocità**: 12 m, nuotare 9 m
+*   **Tratti**:
+    *   *Cacciatore della Nebbia*: Vantaggio alle prove di Percezione nella nebbia e in oscuramento pesante, e attacca con vantaggio le creature che sente ma non vede.
+    *   *Addomesticabile*: Gli Ainu di Minamiguchi li addomesticano come compagni di caccia (Addestrare Animali CD 18 in un mese).
+*   **Azioni**:
+    *   *Multiattacco*: Un Morso e un Artiglio.
+    *   *Morso*: +7 al tiro per colpire, 1d10+5 danni perforanti.
+    *   *Artiglio*: +7 al tiro per colpire, 2d8+5 danni taglienti.
+    *   *Urlo (1/giorno)*: L'urlo allarmante delle nebbie di Thule. Le creature entro 18 metri effettuano un tiro salvezza su Saggezza CD 13 o sono spaventate per 1 minuto.
+
+### **Pastore di Moscerini Bogb'bo (Avalon)**
+*Umanoide medio (neanderthal), neutrale*
+*   **Classe Armatura**: 13 (Pelle Dipinta)
+*   **Punti Ferita**: 45 (6d8 + 18)
+*   **Velocità**: 9 m
+*   **Tratti**:
+    *   *Moscerino Benedetto*: Uno sciame di moscerini sacri segue il pastore. Una volta al giorno può avvisarlo del pericolo: il pastore non può essere sorpreso.
+    *   *Guerriero Dipinto*: I guerrieri Bogb'bo si dipingono il corpo e vanno in battaglia nudi per intimidire i nemici; vantaggio alle prove di Carisma (Intimidire).
+*   **Azioni**:
+    *   *Multiattacco*: Due attacchi di Lancia.
+    *   *Lancia*: +5 al tiro per colpire, 1d8+3 danni perforanti, oppure gittata 6/18 m.
+    *   *Nube di Moscerini (1/giorno)*: Un cubo di 4,5 metri di moscerini per 1 minuto; le creature al suo interno sono accecate.
+
+### **Cavaliere Avaloniano**
+*Umanoide medio (umano), legale buono*
+*   **Classe Armatura**: 18 (Armatura Completa)
+*   **Punti Ferita**: 52 (8d8 + 16)
+*   **Tratti**:
+    *   *Antico Giuramento*: A lungo restii alle armi da fuoco degli Hy-Brasiliani, i cavalieri avaloniani combattono con la spada; vantaggio ai tiri salvezza contro la condizione spaventato.
+*   **Azioni**:
+    *   *Multiattacco*: Due attacchi di Spada Lunga.
+    *   *Spada Lunga*: +5 al tiro per colpire, 1d8+3 danni taglienti.
+    *   *Comando (1/giorno)*: Per 1 minuto, gli alleati entro 9 metri aggiungono 1d4 ai tiri per colpire e ai tiri salvezza.
+
+### **Eizvelugi (Arthornia)**
+*Bestia enorme, senza allineamento*
+*   **Classe Armatura**: 14 (Armatura Naturale)
+*   **Punti Ferita**: 105 (10d12 + 40)
+*   **Velocità**: 9 m, nuotare 12 m
+*   **Tratti**:
+    *   *Erbivoro*: Un pinguino altissimo delle giungle di epatiche; attacca solo se minacciato.
+*   **Azioni**:
+    *   *Pinna-Lama*: Portata 3 m, +8 al tiro per colpire, 2d10+5 danni taglienti; taglia il fogliame e chi lo insegue.
+
+## Regione 37: Mostri di Due Mondi
+
+### **Chupacabra**
+*Mostruosità piccola, caotica malvagia*
+*   **Classe Armatura**: 14
+*   **Punti Ferita**: 27 (6d6 + 6)
+*   **Velocità**: 9 m, volare 12 m
+*   **Tratti**:
+    *   *Cacciatore di Duendes*: Importato dalla Spagna da Atlas per dare la caccia ai Duendes fuggiti. Vantaggio agli attacchi contro le creature Piccole.
+    *   *Morso Mutante*: Un umanoide morso deve superare un tiro salvezza su Costituzione CD 12; dopo tre fallimenti comincia a mutare in una forma simile a un chupacabra (lo cura *Ristorare Superiore*).
+*   **Azioni**:
+    *   *Morso*: +6 al tiro per colpire, 1d6+4 danni perforanti più 1d6 danni necrotici; il chupacabra recupera punti ferita pari ai danni necrotici.
+
+### **Ningen (Forma di Terra / Forma d'Acqua)**
+*Aberrazione grande, senza allineamento*
+*   **Classe Armatura**: 13
+*   **Punti Ferita**: 60 (8d10 + 16)
+*   **Velocità**: 9 m (forma di terra) o nuotare 18 m (forma d'acqua)
+*   **Immunità ai Danni**: Freddo
+*   **Tratti**:
+    *   *Due Forme*: Con un'azione il Ningen passa da una pallida forma terrestre con le gambe a una forma marina con la coda di pesce. Nessuno sa cosa vogliano.
+    *   *Mimetismo nel Ghiaccio*: Invisibile sul Muro di Ghiaccio finché resta immobile.
+*   **Azioni**:
+    *   *Presa*: +6 al tiro per colpire, 2d8+3 danni da freddo; il bersaglio è afferrato (CD 14 per sfuggire) e trascinato di 3 metri verso l'acqua o il crepaccio più vicino.
+
+### **Lucertola da Tatuaggio (Quiriva & Cibola)**
+*Bestia minuscola, senza allineamento*
+*   **Classe Armatura**: 13
+*   **Punti Ferita**: 3 (1d4 + 1)
+*   **Velocità**: 9 m, scalare 9 m
+*   **Azioni**:
+    *   *Artiglio d'Inchiostro*: +5 al tiro per colpire, 1 danno perforante; il bersaglio resta marcato con inchiostro colorato permanente. Una razza domestica usata per tatuare in tutto l'arcipelago.
