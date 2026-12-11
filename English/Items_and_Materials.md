@@ -21,14 +21,14 @@ This reference guide details the unique materials, weaponry, armor, and wondrous
 
 ### **Basalt Magnetite (Rupes Nigra Ore)**
 *Raw mineral, rare*
-*   **Description**: A heavy, dark magnetite iron mined from the 33-mile-high central peak at the North Pole (*Rupes Nigra*).
+*   **Description**: A heavy, dark magnetite iron that the Royal Society claims comes from *Rupes Nigra*, the 33-mile-wide black rock it places at the North Pole (Story Bible, Chapter 14). No explorer's map shows it; the ore is real, its origin is a mystery.
 *   **Properties**:
     *   *Magnetic Pull*: Metal weapons forged with Basalt Magnetite have advantage on disarm checks against targets wearing metal armor or wielding metal weapons.
     *   *Navigation Jammer*: Carrying more than 5 lbs of this ore makes all non-astronomical compasses within 60 feet spin erratically and become useless.
 
 ### **Saturnian Gravity Crystals**
 *Raw mineral, very rare*
-*   **Description**: High-density purple crystals harvested from the floating rings of Saturn (Region 11). They feel incredibly heavy despite their small size.
+*   **Description**: High-density purple crystals harvested from the floating rings of Saturn (Story Bible, Chapter 11).
 *   **Properties**:
     *   *Local Gravitational Well*: A creature carrying these crystals in an unshielded container has their movement speed reduced by 10 feet.
     *   *Temporal Dilation*: When crushed (requiring a DC 20 Strength check), the crystal dilates time in a 10-foot radius for 1 minute. All creatures in the area are affected as if by the *Slow* spell (DC 15 Wisdom save to resist).
@@ -39,34 +39,34 @@ This reference guide details the unique materials, weaponry, armor, and wondrous
 
 ### **Induction Saber**
 *Weapon (longsword), rare (requires attunement)*
-*   **Description**: A fine steel saber forged in the Ancestral Republic (Region 22) with a brass hilt wired to hold a Refined Vril battery. When active, electric arcs crackle along the blade.
+*   **Description**: A fine steel saber forged in the Ancestral Republic (Story Bible, Chapter 22) with a brass hilt wired to hold a Refined Vril battery. When active, electric arcs crackle along the blade.
 *   **Properties**:
     *   *Vril Charge*: As a bonus action, you can spend 1 charge from an attached Vril battery to ignite the saber for 10 minutes. While active, the weapon deals an extra 1d6 lightning damage on a hit.
     *   *Repelling Discharge*: When you score a critical hit with the active saber, the target must succeed on a DC 14 Strength saving throw or be pushed 10 feet away and knocked prone by an electromagnetic pulse.
 
 ### **Obsidian Macuahuitl**
 *Weapon (greatsword), uncommon*
-*   **Description**: A wooden club lined with razor-sharp obsidian teeth, crafted by the Saurian tribes of Lemuria (Region 4).
+*   **Description**: A wooden club lined with razor-sharp obsidian teeth, crafted by the Saurian tribes of Lemuria (Story Bible, Chapter 4). The Tigerian hunters of the Tiger's Gate carry similar obsidian blades.
 *   **Properties**:
     *   *Jagged Cuts*: When you hit a creature with this weapon, the target must succeed on a DC 12 Constitution saving throw or begin bleeding. A bleeding creature takes 1d4 slashing damage at the start of each of its turns. The bleeding stops if the creature receives magical healing or if a creature uses an action to make a DC 12 Wisdom (Medicine) check to bind the wounds. Constructs and Undead are immune to this effect.
 
 ### **Vibration Stiletto**
 *Weapon (dagger), rare (requires attunement)*
-*   **Description**: A slender, humming dagger designed by the scouts of the Hermes Market (Region 25) that vibrates at extreme frequencies.
+*   **Description**: A slender, humming dagger designed by the scouts of the Hermes Market (Story Bible, Chapter 25) that vibrates at extreme frequencies.
 *   **Properties**:
     *   *High-Frequency Blade*: This dagger ignores resistance to piercing damage.
     *   *Harmonic Resonance*: If you hit the same target twice in a single turn with this weapon, the second attack deals an extra 2d6 thunder damage as the blade resonates with the target's physical structure.
 
 ### **Solar Spear**
 *Weapon (spear), very rare (requires attunement)*
-*   **Description**: Crafted by the Tall Whites of Asgardia (Region 3) or the priests of Ra (Region 6), this golden spear glows with the warmth of the central sun.
+*   **Description**: Crafted by the Tall Whites of Asgard (Story Bible, Chapter 3) or the priests of Ra (Chapter 6), this golden spear glows with the warmth of the central sun.
 *   **Properties**:
     *   *Sunstrike*: This weapon has +1 to attack and damage rolls, and deals radiant damage instead of piercing.
     *   *Searing Beam (3 Charges/Day)*: As an action, you can project a 60-foot line of blinding sunlight from the spear's tip. Each creature in the line must make a DC 15 Dexterity saving throw, taking 4d6 radiant damage and becoming blinded until the end of their next turn on a failed save. They take half damage and are not blinded on a success.
 
 ### **Vril Pressure Suit**
 *Armor (plate), very rare (requires attunement)*
-*   **Description**: A heavy, bronze-and-glass diving suit reinforced with Vril shielding, used by Atlantean salvage crews to withstand deep ocean trenches (Region 23).
+*   **Description**: A heavy, bronze-and-glass diving suit reinforced with Vril shielding, used by salvage crews in the drowning cities of Atlantis (Story Bible, Chapter 23).
 *   **Properties**:
     *   *Abyssal Integrity*: While wearing this suit, you have a swimming speed of 30 feet, can breathe underwater indefinitely, and are immune to extreme cold, high pressures, and toxic gas environments.
     *   *Vril Thrusters*: You can spend 1 charge from the suit's integrated Vril battery as a bonus action to gain a flying speed of 40 feet (water/air) until the end of your turn.
@@ -75,28 +75,28 @@ This reference guide details the unique materials, weaponry, armor, and wondrous
 
 ## 🎒 Wondrous Items and Gear
 
-### **Singing Stone of the steppes**
+### **Noshyvollo Singing Stone**
 *Wondrous item, rare (requires attunement by a Bard or Druid)*
-*   **Description**: A palm-sized, resonant blue stone carved by the nomadic giant Noshyvollo mammoth herders (Region 17).
+*   **Description**: A palm-sized, resonant blue stone carved by the Noshyvollo metalsmith-shamans of Quiriva & Cibola (Story Bible, Chapters 17 and 50), who play it to calm the storms that once stranded their Malagasy ancestors.
 *   **Properties**:
     *   *Acoustic Weather Control*: You can use an action to play the stone like a flute, blowing air across its hollow chambers. You can cast the *Gust of Wind* spell (DC 14).
     *   *Calm Tempest (1/Day)*: By playing a soothing melody for 10 minutes, you can suppress extreme weather (including blizzards, storms, or toxic clouds) in a 1-mile radius for up to 1 hour.
 
 ### **Leprechaun Contract Gold**
 *Wondrous item, uncommon*
-*   **Description**: Shimmering gold coins minted in the Hidden Kingdoms (Region 16) that appear flawless and heavy.
+*   **Description**: Shimmering gold coins from the communal "pots" of the Leprechauns of Aten (Story Bible, Chapter 16) that appear flawless and heavy.
 *   **Properties**:
-    *   *Fools' Gold*: These coins remain gold only while inside the fey borderlands or while an active contract with a Leprechaun is maintained. If taken outside these zones without a contract, the gold instantly and permanently transforms into dry autumn leaves. A detect magic spell reveals a faint school of Illusion magic on the coins before they transform.
+    *   *Fools' Gold*: These coins remain gold only while inside Leprechaun lands or while an active contract with a Leprechaun is maintained. If taken outside without a contract, the gold instantly and permanently transforms into dry autumn leaves. A *detect magic* spell reveals a faint school of Illusion magic on the coins before they transform.
 
 ### **Chrono-Dilator Compass**
 *Wondrous item, rare*
-*   **Description**: A brass pocket watch filled with suspended heavy liquid, calibrated to measure gravity wells and time dilation in the Heavy Realms (Region 11).
+*   **Description**: A brass pocket watch filled with suspended heavy liquid, calibrated to measure gravity wells and time dilation in the Heavy Realms (Story Bible, Chapter 11) and the Slow Burn of the Kun Lun Sea (Chapter 47).
 *   **Properties**:
     *   *Time Anchor*: While carrying this compass, you are immune to the localized time dilation effects of the Heavy Realms. You always know exactly how much time has passed in the Known World, regardless of time distortions.
 
 ### **Moai Amulet**
 *Wondrous item, very rare (requires attunement)*
-*   **Description**: A basalt amulet carved in the image of the sentinel statues of Rapa Nui II (Region 28).
+*   **Description**: A basalt amulet carved in the image of the petrified ancestors of Rapa Nui, the Moaimen (Story Bible, Chapters 28 and 42).
 *   **Properties**:
     *   *Truesight*: As a bonus action, you can activate the amulet to gain Truesight out to a range of 60 feet for 1 minute. Once used, this property cannot be used again until the next dawn.
     *   *Basalt Aegis*: When you are hit by a melee attack, you can use your reaction to turn your skin to stone. You gain resistance to bludgeoning, piercing, and slashing damage from non-magical attacks until the start of your next turn.
@@ -105,39 +105,39 @@ This reference guide details the unique materials, weaponry, armor, and wondrous
 
 ## 🧭 Breaching the Ice Wall: Classic D&D 5e Guide
 
-To ensure that standard D&D 5e characters can seamlessly transition into the *Flat Faerûn* campaign without starting from scratch, the four passages of the Antarctic Ice Wall have been designed to be bypassed using official D&D 5e skill checks, spells, and magic items from the *Player's Handbook* and *Dungeon Master's Guide*:
+To ensure that standard D&D 5e characters can seamlessly transition into the *Flat Faerûn* campaign without starting from scratch, the four passages of the Antarctic Ice Wall can be crossed using official D&D 5e skill checks, spells, and magic items from the *Player's Handbook* and *Dungeon Master's Guide*. Each gate is an ecosystem with its own people (Story Bible, Chapter 2).
 
-### 1. Bypassing **The Sentinel's Gate**
-The massive clockwork guardian (**Ice Wall Golem Sentinel**) blocking this passage can be dealt with using the following official options:
-*   **Skill Checks**: A rogue or wizard can use an action to make a DC 18 **Intelligence (Arcana)** or **Dexterity (Thieves' Tools)** check to hijack or disable the golem's power regulator, pacifying it for 1 hour.
+### 1. Crossing **The Sentinel's Gate**
+The ponds are watched by the **Sentinels**, 2.5-metre penguins that attack in coordination anyone who disrupts their line:
+*   **Skill Checks**: A DC 18 **Wisdom (Animal Handling)** or **Charisma (Performance)** check lets a character mimic the Sentinels as the native Senti do, so the colony ignores the party for 1 hour. A Senti guide grants advantage. Rafting the underground waterways needs a DC 15 **Wisdom (Survival)** check.
 *   **Official Magic Items**:
-    *   *Amulet of Golem Control (Iron)*: Deactivates the sentinel and allows control of its movement.
-    *   *Chime of Opening*: Emits a tone that temporarily overrides the gate's mechanical lock for 10 minutes.
-*   **Official Spells**: *Hold Monster* (5th level) or *Telekinesis* (5th level) can restrain the guardian while the ship slips through.
+    *   *Pipes of Haunting* or *Pipes of the Sewers*: The sound breaks the Sentinels' coordination (they lose *Coordinated Defence* for 10 minutes).
+    *   *Cloak of the Manta Ray*: Lets a character slip through the waterways under the colony.
+*   **Official Spells**: *Animal Friendship*, *Calm Emotions* or *Hypnotic Pattern* pacify the line; *Speak with Animals* lets the party ask permission.
 
-### 2. Clearing **The Serpent's Gate**
-The labyrinthine ice blocks and the thermal-seeking **Frost Worm Queen** can be overcome using heat and fire:
-*   **Skill Checks**: A character can make a DC 15 **Wisdom (Survival)** check to identify ice faults, allowing a single well-aimed heavy physical strike or fire spell to trigger a minor collapse, blocking the queen's path.
+### 2. Crossing **The Serpent's Gate**
+The aquatic serpents are harmless unless provoked; the danger is the ice tunnels where the **Frost Worm Queen** nests:
+*   **Skill Checks**: A DC 15 **Wisdom (Survival)** check identifies ice faults, allowing a single well-aimed strike or fire spell to collapse a tunnel and block the queen's path. A DC 13 **Wisdom (Animal Handling)** check lets the ship follow a serpent through the safest channel (the fish do the same).
 *   **Official Magic Items**:
-    *   *Wand of Fireballs* or *Necklace of Fireballs*: Blasting the structural ice with high-level fire instantly melts a pathway. Direct hits blind the queen's thermal sight.
-    *   *Flame Tongue* or *Staff of Fire*: Sustained heat from these weapons allows rapid melting of the ice barrier (10 feet per round).
-*   **Official Spells**: *Fireball*, *Wall of Fire*, or *Scorching Ray* deal double damage to the barrier and blind the queen.
+    *   *Wand of Fireballs* or *Necklace of Fireballs*: Blasting the ice melts a pathway; direct hits blind the queen's thermal sight.
+    *   *Flame Tongue* or *Staff of Fire*: Sustained heat melts 10 feet of ice per round.
+*   **Official Spells**: *Fireball*, *Wall of Fire* or *Scorching Ray* deal double damage to ice barriers and blind the queen.
 
-### 3. Navigating **The Leviathan's Gate**
-The deep flooded sub-glacial channel and the **Sub-Glacial Aquatic Leviathan** can be resolved using vehicles, agility, or acoustics:
-*   **Skill Checks**: Deep-sea pilots must make a DC 18 **Strength (Athletics)** or **Intelligence (Vehicles - Water/Air)** check to navigate the airship or submarine through the crushing, turbulent underwater ice vents.
+### 3. Crossing **The Leviathan's Gate**
+Deep waters, sudden temperature shifts and the armoured **Leviathans**:
+*   **Skill Checks**: Pilots must make a DC 18 **Strength (Athletics)** or **Intelligence (Vehicles - Water/Air)** check to cross the churning vents and the drifting sea ice; a DC 15 **Intelligence (Nature)** check spots the breeding grounds and their subaquatic volcanoes, to be avoided.
 *   **Official Magic Items**:
-    *   *Horn of Blasting*: The sonic boom instantly triggers the gate's sub-glacial pressure valves to open and repels the *Leviathan*.
-    *   *Trident of Fish Command*: Forces the *Leviathan* to succeed on a DC 15 Wisdom saving throw or be charmed and commanded to stand down.
-*   **Official Spells**: *Shatter* or *Thunderwave* deal sonic damage that triggers the pressure vents and frightens the *Leviathan*.
+    *   *Horn of Blasting*: The sonic boom repels the Leviathans.
+    *   *Trident of Fish Command*: A Leviathan must succeed on a DC 15 Wisdom save or be charmed and turn away.
+*   **Official Spells**: *Shatter* or *Thunderwave* frighten the Leviathans (see *Sonic Sensitivity*).
 
 ### 4. Crossing **The Tiger's Gate**
-The razor-sharp blizzard winds and the invisible **Phantasmal Rime-Tooth Specters** require wind mitigation and sensory tools:
-*   **Skill Checks**: The navigator can make a DC 16 **Wisdom (Survival)** or **Intelligence (Nature)** check to read the gale patterns, finding natural windbreaks to guide the vessel safely without taking structural damage.
+Hot springs, active volcanoes and the **Tigre del Glaciar**, which waits buried in the ice:
+*   **Skill Checks**: A DC 16 **Wisdom (Survival)** or **Intelligence (Nature)** check finds a safe path between fumaroles and fresh ice; a Tigerian guide grants advantage.
 *   **Official Magic Items**:
-    *   *Gem of Seeing* or *Lantern of Revealing*: Instantly reveals the invisible phantasmal specters, stripping them of their Gale Camouflage.
-    *   *Ring of Warmth* or *Ring of Free Action*: Protects explorers from the extreme freezing gales and movement penalties within the canyon.
-*   **Official Spells**: *Control Winds* (5th level) or *Gust of Wind* (2nd level) can calm the canyon winds. Spells like *See Invisibility* or *Faerie Fire* expose the specters.
+    *   *Gem of Seeing* or *Lantern of Revealing*: Reveals buried tigers (they lose *Ice Burial*).
+    *   *Ring of Warmth* or *Ring of Fire Resistance*: Protects against the cold of the glaciers and the heat of the vents.
+*   **Official Spells**: *See Invisibility* or *Faerie Fire* expose buried tigers; *Fog Cloud* hides the ship from Rapa Nuian lookouts.
 
 ---
 
@@ -198,3 +198,68 @@ The razor-sharp blizzard winds and the invisible **Phantasmal Rime-Tooth Specter
 *   **Description**: An iron brand with a Vril filament, standard issue for Mundaberrian pirates on Antillia.
 *   **Properties**:
     *   *Burn the Parasite*: As an action, heat the brand (1 Vril charge or a fire) and press it to an infested creature: it takes 1d6 fire damage and gains advantage on its next save against the *Antillian Parasite* infestation.
+
+
+---
+
+## 🗺️ Treasures of the Atlas Gazetteer (Part III)
+*Items for Story Bible Chapters 42–56.*
+
+### **Leviathan's Jewel**
+*Raw material, very rare*
+*   **Description**: The anomalous glowing organ of a Leviathan of the Leviathan's Gate, extracted before it explodes. A highly valuable commodity.
+*   **Properties**:
+    *   *Living Light*: Sheds bright light in a 30-foot radius.
+    *   *Unstable*: If the Jewel takes 10 or more damage at once, it explodes: 6d10 force damage in a 30-foot radius (DC 16 Dexterity save for half).
+    *   *Power Source*: A Jewel can replace a Refined Vril battery, providing 20 charges.
+
+### **Ogigian Nectar**
+*Potion, rare*
+*   **Description**: Thick black sludge erupted by the living volcano of Ogigya, full of nutrients and unknown microbes. Mundaberria sells it at great profit.
+*   **Properties**:
+    *   *Feast of the Doomed*: Drinking it restores 4d4 + 4 hit points and removes one level of exhaustion.
+    *   *Call of the Crater*: After drinking it, a creature makes a DC 13 Wisdom save; on a failure, whenever it drops below half its hit points during the next month it feels compelled to travel to Ogigya.
+
+### **Excalibur**
+*Weapon (longsword), legendary (requires attunement by a creature the sword deems worthy)*
+*   **Description**: An ancient enchanted artefact from beyond the Ice Wall, found by Merlin in Britain. It is said to be tainted in a way that denied the wizard its otherworldly energy. Its current whereabouts are unknown (Story Bible, Chapter 53).
+*   **Properties**:
+    *   *Blade of the Worthy*: +3 to attack and damage rolls. Only a worthy creature can attune; any other creature that tries takes 6d6 radiant damage.
+    *   *Stronger Beyond the Wall*: On Atlas or Akupara, the sword deals an extra 2d6 radiant damage on a hit.
+
+### **Scriviniortan Relic**
+*Wondrous item, rare*
+*   **Description**: A piece of still-working alien machinery recovered from the catacombs beneath Scriviniorta.
+*   **Properties**: Roll a d4 when found. 1: hums and casts *Light* at will. 2: once per day casts *Knock*. 3: once per day casts *Lightning Bolt* (DC 15). 4: a fragment of a map of the buried megacity (advantage on checks to navigate it).
+
+### **Dazhboga Crystal**
+*Raw mineral, rare*
+*   **Description**: A shard of the light-refracting pillars of Dazhboga, the "Crystals of the Light God".
+*   **Properties**:
+    *   *Prism*: As an action, focus sunlight through it: a 30-foot line, 3d6 fire damage (DC 13 Dexterity save for half). Three uses per day, only in daylight.
+    *   *Dangerous Cargo*: Left in sunlight, it starts fires.
+
+### **Shedskin Paper and Tattoo-Lizard Ink**
+*Adventuring gear, common*
+*   **Description**: Paper made from the moulted skin of Quiriva's shedskin lizards, and ink from the claw of the tattoo lizard (Story Bible, Chapter 50).
+*   **Properties**: Shedskin paper does not tear or soak in water. Tattoo-lizard ink is permanent; maps and contracts written with it cannot be altered without a DC 20 forgery check.
+
+### **Thothian Dream Grass**
+*Consumable, uncommon*
+*   **Description**: Smoked by the shamans of the Iñiñik confederacy of Thoth to commune with spirits.
+*   **Properties**: Smoking it for 10 minutes lets you cast *Augury* without material components. Then make a DC 12 Constitution save or be poisoned for 1 hour.
+
+### **Ryukyu Shell**
+*Wondrous item, very rare*
+*   **Description**: A shell from the mortarless shell-buildings of Okinawa that make their visitors younger (Story Bible, Chapter 42).
+*   **Properties**: Sleeping with the shell beneath your pillow for 30 nights makes you physically 1d4 years younger. Each use has a 10% chance of crumbling the shell to dust.
+
+### **Serpent-Skin Boots**
+*Wondrous item, uncommon*
+*   **Description**: Boots made from the skin of the sea serpents of the Serpent's Gate, popular among wealthy colonists of the Leviathan's and Sentinel's gates.
+*   **Properties**: You have a swimming speed equal to your walking speed and resistance to cold damage.
+
+### **Blessed Midge Reliquary**
+*Wondrous item, uncommon (requires attunement)*
+*   **Description**: A small cage of bone holding one of the sacred, extravagantly coloured midges of the Bogb'bo Neanderthals (Story Bible, Chapter 53).
+*   **Properties**: You cannot be surprised while the midge is alive. Bogb'bo regard you as a pilgrim (advantage on Charisma checks with them); Camelotians regard you as a heretic.
