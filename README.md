@@ -19,7 +19,7 @@ In this campaign, players embark as members of **"The Flight of the Eagle"**, a 
 ## 📁 Repository Structure
 
 *   **[`/English`](English)**: Primary campaign documents in English.
-    *   [**`Story_Bible.md`**](English/Story_Bible.md): The campaign setting guide, detailing 56 chapters in three parts: Part I, the Royal Society's chronicle (Chapters 1–29, aligned with the maps; chapters marked *[Beyond the Maps]* are not on any chart); Part II, *The Atlas Cycle* (Chapters 30–41: the Black Moon, Holvenism, the powers of 1830, Zerzura, Aten, the Vogelvolk, Pitatia, Thoth); Part III, *The Atlas Gazetteer* (Chapters 42–56: every other land described on Map1).
+    *   [**`Story_Bible.md`**](English/Story_Bible.md): The campaign setting guide, detailing 56 chapters in three parts: Part I, the Royal Society's chronicle (Chapters 1–29, aligned with the maps; the Society's code-names are tied to real places); Part II, *The Atlas Cycle* (Chapters 30–41: the Black Moon, Holvenism, the powers of 1830, Zerzura, Aten, the Vogelvolk, Pitatia, Thoth); Part III, *The Atlas Gazetteer* (Chapters 42–56: every other land described on Map1).
     *   [**`Monster_Manual.md`**](English/Monster_Manual.md): Custom bestiary featuring ready-to-use D&D 5e stat blocks for every region.
     *   [**`Items_and_Materials.md`**](English/Items_and_Materials.md): Reference guide for special steampunk gear, metals, and magic items.
 *   **[`/Italian`](Italian)**: Original campaign documents in Italian.
@@ -43,7 +43,7 @@ graph TD
     B -->|Serpent's, Tiger's, Leviathan's and Sentinel's Gates| C[Atlas, the Second Globe: Aten, Zerzura, Pitatia, Geminia, Thoth...]
     C -->|The Montane Ring: Shambala, Shangri-La, New Caribbea| D[Akupara: Asgard, Lemuria, Horus, Amun-Ra, Mu, Atlantis...]
     D -->|The Wastes at the edge of the world| E[Walls of Asgard, Titanic Forest, Frozen, Volcanic, Sunken, Scorched and Irradiated Wastes]
-    E -.->|Beyond the Maps| F[The Outer Darkness, the Celestial Continents, Nibiru]
+    E -.->|Keeper secrets at the edge| F[Panoptica, the Spotlight Sea, the eye of the Tiffin Storm: Nibiru]
 ```
 
 ### 🧭 Key Regions & Rings
@@ -51,7 +51,7 @@ graph TD
 *   **Atlas**: The second globe, carved up by the colonial powers of 1830, where each region obeys a single "paradigm": the noise of Aten, the hallucinations of Zerzura, the builder-animals of Pitatia, the pairs of Geminia, the wandering continent of Thoth.
 *   **The Montane Ring**: The mountain wall between Atlas and Akupara, home of Shangri-La and the Vogelvolk, and of Shambala, the Gates of Agartha.
 *   **Akupara**: The vast outer realm, where the laws of reality barely apply: Asgard, Lemuria, Horus, Amun-Ra, Mu, Atlantis and hundreds of other lands.
-*   **Beyond the Maps**: The Royal Society's theories (Rupes Nigra, the Celestial Continents, the Outer Darkness, Nibiru) appear on no chart.
+*   **The Society's Code-Names**: The Royal Society calls some lands "Mars", "Saturn", "Ophir" or "Nibiru"; Part I says which real places on the maps they are (Umurangi, Eiwass, Port Rothschild, the eye of the Tiffin Storm…).
 
 ---
 
@@ -68,7 +68,7 @@ The setting's [**Monster Manual**](English/Monster_Manual.md) provides fully bal
 | **Observer (Grey Keeper)** | Aberration | Psionic observers monitoring the borders of the simulation. | Outer Darkness |
 | **Anubian Guard** | Humanoid | Jackal-headed soldiers immune to fear and blessed with soul sight. | Egyptian Continents |
 | **Celestial Kraken** | Aberration | A gaseous, levitating aerial kraken exhaling freezing frost. | Heavy Realms |
-| **Living Moai** | Construct | Ancient basalt monoliths firing high-intensity radiant eye beams. | Moai Archipelago |
+| **Living Moai** | Construct | Ancient basalt monoliths firing high-intensity radiant eye beams. | Mu (Akupara) |
 
 ---
 

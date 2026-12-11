@@ -45,7 +45,7 @@
 *   **FOR** 24 (+7), **DES** 9 (-1), **COS** 21 (+5), **INT** 3 (-4), **SAG** 11 (+0), **CAR** 6 (-2)
 *   **Sensi**: Percezione passiva 10
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 8 (3.900 PE)
+*   **Grado di Sfida**: 5 (1.800 PE)
 *   **Azioni**:
     *   *Incornata*: +10 al tiro per colpire, 4d8+7 danni perforanti. Il bersaglio deve superare un TS sulla FOR con CD 18 o cadere prono.
     *   *Calpestamento*: 4d10+7 danni contundenti ai bersagli proni.
@@ -59,7 +59,7 @@
 *   **INT**: 18 (+4) | **CAR**: 16 (+3)
 *   **Sensi**: vista pura 9 m, Percezione passiva 12
 *   **Linguaggi**: Comune, Gigante, telepatia 18 m
-*   **Grado di Sfida**: 9 (5.000 PE)
+*   **Grado di Sfida**: 7 (2.900 PE)
 *   **Tratti**:
     *   *Presenza Psichica*: Le creature entro 9 metri devono superare un TS sulla SAG con CD 15 o essere Affascinate (Soggiogate).
 *   **Azioni**:
@@ -104,7 +104,7 @@
 *   **FOR** 24 (+7), **DES** 8 (-1), **COS** 16 (+3), **INT** 3 (-4), **SAG** 12 (+1), **CAR** 5 (-3)
 *   **Sensi**: vista cieca 18 m, percezione tellurica 18 m, Percezione passiva 11
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 12 (8.400 PE)
+*   **Grado di Sfida**: 9 (5.000 PE)
 *   **Tratti**:
     *   *Cecità Termica*: La Regina ha vista cieca entro 18 metri ma è altrimenti cieca. Se bersagliata da un incantesimo di fuoco di 3° livello o superiore (come *Palla di Fuoco* o *Muro di Fuoco*) o da un oggetto magico di fuoco attivo (come una *Bacchetta delle Palle di Fuoco* o una *Lingua Fiammeggiante*) entro 18 metri, i suoi sensi termici sono sovraccaricati, infliggendole svantaggio a tutti i tiri per colpire fino alla fine del suo turno successivo.
     *   *Scavatore*: Può scavare attraverso il ghiaccio solido, lasciando un tunnel del diametro di 3 metri dietro di sé.
@@ -120,7 +120,7 @@
 *   **FOR** 26 (+8), **DES** 8 (-1), **COS** 16 (+3), **INT** 3 (-4), **SAG** 12 (+1), **CAR** 6 (-2)
 *   **Sensi**: vista cieca 36 m, Percezione passiva 11
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 13 (10.000 PE)
+*   **Grado di Sfida**: 11 (7.200 PE)
 *   **Tratti**:
     *   *Isola Vivente*: Una balena corazzata che porta un ecosistema in miniatura sul corpo. Può sfondare ghiaccio marino spesso fino a 3 metri come parte del movimento.
     *   *Sensibilità Sonica*: Se subisce danni da tuono (come *Frantumare* o *Onda Tonante*) o lo squillo di un *Corno della Distruzione*, il Leviatano subisce 1d10 danni psichici extra e deve superare un tiro salvezza su Saggezza CD 16 o essere spaventato dalla fonte per 1 minuto.
@@ -163,7 +163,7 @@
 *   **FOR** 15 (+2), **DES** 12 (+1), **COS** 16 (+3), **INT** 8 (-1), **SAG** 11 (+0), **CAR** 8 (-1)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 10
 *   **Linguaggi**: Draconico
-*   **Grado di Sfida**: 1 (200 PE)
+*   **Grado di Sfida**: 1/4 (50 PE)
 *   **Tratti**:
     *   *Tattiche di Branco*: Vantaggio al tiro per colpire se un alleato è entro 1,5 metri dal bersaglio.
 *   **Azioni**:
@@ -204,7 +204,7 @@
 *   **FOR** 14 (+2), **DES** 18 (+4), **COS** 11 (+0), **INT** 13 (+1), **SAG** 15 (+2), **CAR** 16 (+3)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 12
 *   **Linguaggi**: Comune, Silvano
-*   **Grado di Sfida**: 4 (1.100 PE)
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Evasione*: Danni dimezzati se fallisce un TS sulla DES, nessun danno se ha successo.
 *   **Azioni**:
@@ -219,7 +219,7 @@
 *   **FOR** 10 (+0), **DES** 14 (+2), **COS** 16 (+3), **INT** 17 (+3), **SAG** 13 (+1), **CAR** 11 (+0)
 *   **Sensi**: Percezione passiva 11
 *   **Linguaggi**: Comune, Acquan
-*   **Grado di Sfida**: 4 (1.100 PE)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Anfibio*: Può respirare aria e acqua.
 *   **Azioni**:
@@ -228,7 +228,7 @@
 
 ---
 
-## Regione 4: L'Oscurità Esterna
+## Regione 4: L'Oscurità Esterna (Panoptica)
 *Nota: Queste creature causano Follia alla vista.*
 
 ### **Osservatore (Custode Grigio)**
@@ -239,7 +239,7 @@
 *   **FOR** 8 (-1), **DES** 14 (+2), **COS** 12 (+1), **INT** 18 (+4), **SAG** 16 (+3), **CAR** 10 (+0)
 *   **Sensi**: scurovisione 36 m, Percezione passiva 13
 *   **Linguaggi**: telepatia 36 m
-*   **Grado di Sfida**: 2 (450 PE)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Telepatia*: 36 m.
     *   *Spostamento di Fase*: Può diventare invisibile come azione bonus finché non attacca.
@@ -255,7 +255,7 @@
 *   **Resistenze**: Danni fisici non magici.
 *   **Sensi**: scurovisione 36 m, Percezione passiva 11
 *   **Linguaggi**: comprende le lingue che conosceva in vita
-*   **Grado di Sfida**: 3 (700 PE)
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Azioni**:
     *   *Risucchio Vitale*: +5 al tiro per colpire, 2d6 danni necrotici. L'attaccante recupera punti ferita pari alla metà dei danni inflitti.
 
@@ -288,7 +288,7 @@
 *   **FOR** 14 (+2), **DES** 18 (+4), **COS** 16 (+3), **INT** 10 (+0), **SAG** 15 (+2), **CAR** 14 (+2)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 12
 *   **Linguaggi**: comprende il Celestiale ma non può parlare
-*   **Grado di Sfida**: 6 (2.300 PE)
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Tratti**:
     *   *Rinascita*: Esplode alla morte (4d6 fuoco, raggio 6 metri) lasciando un uovo. Si schiude in 1d4 giorni.
 *   **Azioni**:
@@ -307,7 +307,7 @@
 *   **FOR** 11 (+0), **DES** 16 (+3), **COS** 14 (+2), **INT** 11 (+0), **SAG** 12 (+1), **CAR** 14 (+2)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 11
 *   **Linguaggi**: Comune
-*   **Grado di Sfida**: 4 (1.100 PE)
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Riflesso Perfetto*: Può assumere le statistiche esatte (FOR/DES/COS) di un umanoide che ha afferrato.
 *   **Azioni**:
@@ -315,7 +315,7 @@
 
 ---
 
-## Regione 7: I Continenti Celesti (Marte, Venere)
+## Regione 7: I Continenti Celesti ("Marte" = Umurangi, "Venere" = Oikiosa)
 *Guerrieri Sci-Fi e Alieni.*
 
 ### **Signore della Guerra Marziano**
@@ -326,7 +326,7 @@
 *   **FOR** 18 (+4), **DES** 14 (+2), **COS** 18 (+4), **INT** 12 (+1), **SAG** 12 (+1), **CAR** 14 (+2)
 *   **Sensi**: Percezione passiva 11
 *   **Linguaggi**: Comune, Marziano
-*   **Grado di Sfida**: 7 (2.900 PE)
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Tratti**:
     *   *Furia Rossa*: Vantaggio agli attacchi in mischia se sotto il 50% di HP.
 *   **Azioni**:
@@ -334,14 +334,14 @@
     *   *Lama Vibrante*: +7 al tiro per colpire, 2d8+3 danni taglienti.
 
 ### **Pianta Carnivora Venusiana**
-*Pianta grande, senza allineamento*
+*Pianta mastodontica, senza allineamento*
 *   **Classe Armatura**: 13 (Ar. Naturale)
-*   **Punti Ferita**: 68 (8d10 + 24)
+*   **Punti Ferita**: 70 (4d20 + 28)
 *   **Velocità**: 3 m
-*   **FOR** 18 (+4), **DES** 6 (-2), **COS** 16 (+3), **INT** 3 (-4), **SAG** 10 (+0), **CAR** 4 (-3)
+*   **FOR** 18 (+4), **DES** 6 (-2), **COS** 24 (+7), **INT** 3 (-4), **SAG** 10 (+0), **CAR** 4 (-3)
 *   **Sensi**: vista cieca 18 m, Percezione passiva 10
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 3 (700 PE)
+*   **Grado di Sfida**: 1/2 (100 PE)
 *   **Azioni**:
     *   *Avviluppare*: Le radici afferrano le creature in un raggio di 6 metri. CD 14 FOR per liberarsi.
     *   *Digerire*: La creatura afferrata subisce 2d6 danni da acido all'inizio del turno.
@@ -359,7 +359,7 @@
 *   **FOR** 19 (+4), **DES** 12 (+1), **COS** 17 (+3), **INT** 8 (-1), **SAG** 13 (+1), **CAR** 7 (-2)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 11
 *   **Linguaggi**: Gigante
-*   **Grado di Sfida**: 4 (1.100 PE)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Mimetismo Nevoso*: Vantaggio a Nascondersi in terreno innevato.
 *   **Azioni**:
@@ -379,7 +379,7 @@
 *   **FOR** 18 (+4), **DES** 16 (+3), **COS** 14 (+2), **INT** 10 (+0), **SAG** 15 (+2), **CAR** 11 (+0)
 *   **Sensi**: Percezione passiva 12
 *   **Linguaggi**: Comune, Silvano
-*   **Grado di Sfida**: 5 (1.800 PE)
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Passo della Giungla*: Il terreno difficile non costa movimento extra.
 *   **Azioni**:
@@ -388,7 +388,7 @@
 
 ---
 
-## Regione 10: I Reami Pesanti (Saturno)
+## Regione 10: I Reami Pesanti ("Saturno" = Eiwass e l'Oceano Carosello)
 *Esseri di Cristallo e Gravità.*
 
 ### **Golem di Cristallo Saturniano**
@@ -399,7 +399,7 @@
 *   **FOR** 22 (+6), **DES** 7 (-2), **COS** 22 (+6), **INT** 3 (-4), **SAG** 10 (+0), **CAR** 1 (-5)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 10
 *   **Linguaggi**: comprende le lingue del suo creatore
-*   **Grado di Sfida**: 8 (3.900 PE)
+*   **Grado di Sfida**: 6 (2.300 PE)
 *   **Tratti**:
     *   *Pozzo Gravitazionale*: Le creature entro 3 metri spendono 2 metri di movimento per ogni metro percorso.
 *   **Azioni**:
@@ -418,7 +418,7 @@
 *   **FOR** 9 (-1), **DES** 14 (+2), **COS** 11 (+0), **INT** 18 (+4), **SAG** 13 (+1), **CAR** 14 (+2)
 *   **Sensi**: Percezione passiva 11
 *   **Linguaggi**: Comune, Tedesco, Abissale
-*   **Grado di Sfida**: 5 (1.800 PE)
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Manipolazione del Vril*: Può ritirare gli 1 sui dadi di danno degli incantesimi.
     *   *Lasciapassare dei Guardiani*: Si muove liberamente tra le Sentinelle del Sentinel's Gate.
@@ -439,7 +439,7 @@
 *   **FOR** 28 (+9), **DES** 10 (+0), **COS** 22 (+6), **INT** 16 (+3), **SAG** 14 (+2), **CAR** 18 (+4)
 *   **Sensi**: vista pura 36 m, Percezione passiva 12
 *   **Linguaggi**: comprende Abissale, Comune e Primordiale ma non può parlare
-*   **Grado di Sfida**: 14 (11.500 PE)
+*   **Grado di Sfida**: 10 (5.900 PE)
 *   **Azioni**:
     *   *Tentacolo*: +12 al tiro per colpire, 3d10+8 danni contundenti. Il bersaglio è afferrato e trattenuto.
     *   *Nuvola d'Inchiostro*: Raggio di 18 metri di oscurità.
@@ -447,12 +447,12 @@
 ### **Balena del Cielo**
 *Bestia mastodontica, senza allineamento*
 *   **Classe Armatura**: 14 (Grasso)
-*   **Punti Ferita**: 201 (13d20 + 65)
+*   **Punti Ferita**: 200 (16d20 + 32)
 *   **Velocità**: 3 m, volare 18 m
-*   **FOR** 24 (+7), **DES** 8 (-1), **COS** 20 (+5), **INT** 6 (-2), **SAG** 14 (+2), **CAR** 10 (+0)
+*   **FOR** 24 (+7), **DES** 8 (-1), **COS** 15 (+2), **INT** 6 (-2), **SAG** 14 (+2), **CAR** 10 (+0)
 *   **Sensi**: vista cieca 36 m, Percezione passiva 12
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 9 (5.000 PE)
+*   **Grado di Sfida**: 7 (2.900 PE)
 *   **Tratti**:
     *   *Respiratore d'Aria*: Può volare a una velocità di 18 m.
 *   **Azioni**:
@@ -525,7 +525,7 @@
 *   **FOR** 8 (-1), **DES** 16 (+3), **COS** 12 (+1), **INT** 13 (+1), **SAG** 14 (+2), **CAR** 15 (+2)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 12
 *   **Linguaggi**: Duende (Leprecauno)
-*   **Grado di Sfida**: 1 (200 PE)
+*   **Grado di Sfida**: 1/4 (50 PE)
 *   **Tratti**:
     *   *Fiuto per l'Oro*: Conosce la direzione di qualsiasi oro entro 36 metri.
     *   *Compagno Ratto Gigante*: Di solito è accompagnato da un ratto gigante (usate *Ratto Gigante* con 14 pf) che obbedisce ai suoi comandi.
@@ -542,7 +542,7 @@
 *   **FOR** 16 (+3), **DES** 15 (+2), **COS** 13 (+1), **INT** 9 (-1), **SAG** 12 (+1), **CAR** 9 (-1)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 11
 *   **Linguaggi**: Duende (Orc-Brownie)
-*   **Grado di Sfida**: 1 (200 PE)
+*   **Grado di Sfida**: 1/4 (50 PE)
 *   **Tratti**:
     *   *I Più Veloci tra i Duendes*: Può effettuare l'azione Scatto come azione bonus.
     *   *Cavalcatura Alata*: Gli "Orchi" nomadi cavalcano grandi uccelli inetti al volo addomesticati (usate *Becco d'Ascia*); i "Brownie" sedentari coltivano le valli fluviali.
@@ -640,7 +640,7 @@
 *   **FOR** 12 (+1), **DES** 18 (+4), **COS** 14 (+2), **INT** 12 (+1), **SAG** 18 (+4), **CAR** 12 (+1)
 *   **Sensi**: Percezione passiva 14
 *   **Linguaggi**: Comune, telepatia 9 m
-*   **Grado di Sfida**: 5 (1.800 PE)
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Tratti**:
     *   *Scudo Mentale*: Resistente ai danni psichici.
 *   **Azioni**:
@@ -655,14 +655,14 @@
 *   **FOR** 19 (+4), **DES** 12 (+1), **COS** 18 (+4), **INT** 6 (-2), **SAG** 14 (+2), **CAR** 8 (-1)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 12
 *   **Linguaggi**: comprende il Comune ma non può parlare
-*   **Grado di Sfida**: 5 (1.800 PE)
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Azioni**:
     *   *Ruggito del Giudizio*: Cono di 9 metri. TS SAG CD 15 o spaventato.
     *   *Morso*: +7 al tiro per colpire, 2d8+4 danni perforanti.
 
 ---
 
-## Regione 17: Mercanti del Mare d'Oro (Ophir)
+## Regione 17: Mercanti del Mare d'Oro ("Ophir" = Port Rothschild, "Tarshish" = Sarawak)
 *Mercenari e Mercanti.*
 
 ### **Principe Mercante Ophiriano**
@@ -673,7 +673,7 @@
 *   **FOR** 10 (+0), **DES** 15 (+2), **COS** 12 (+1), **INT** 16 (+3), **SAG** 14 (+2), **CAR** 18 (+4)
 *   **Sensi**: Percezione passiva 12
 *   **Linguaggi**: Comune più tre lingue qualsiasi
-*   **Grado di Sfida**: 3 (700 PE)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Corruzione*: Azione bonus per offrire oro. TS SAG CD 14 o attacca un altro bersaglio.
 *   **Azioni**:
@@ -705,7 +705,7 @@
 *   **FOR** 27 (+8), **DES** 6 (-2), **COS** 22 (+6), **INT** 12 (+1), **SAG** 18 (+4), **CAR** 12 (+1)
 *   **Sensi**: percezione tellurica 18 m, Percezione passiva 14
 *   **Linguaggi**: Druidico, Gigante, Silvano
-*   **Grado di Sfida**: 15 (13.000 PE)
+*   **Grado di Sfida**: 13 (10.000 PE)
 *   **Azioni**:
     *   *Schianto*: +14 al tiro per colpire, 4d12+10 danni contundenti.
     *   *Animare Alberi*: Anima due alberi per combattere al suo fianco.
@@ -718,7 +718,7 @@
 *   **FOR** 18 (+4), **DES** 14 (+2), **COS** 16 (+3), **INT** 3 (-4), **SAG** 10 (+0), **CAR** 5 (-3)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 10
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 4 (1.100 PE)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Aura di Radiazioni*: Le creature entro 1,5 metri subiscono 1d6 danni necrotici all'inizio del turno.
 *   **Azioni**:
@@ -777,7 +777,7 @@
 *   **FOR** 24 (+7), **DES** 12 (+1), **COS** 20 (+5), **INT** 14 (+2), **SAG** 15 (+2), **CAR** 16 (+3)
 *   **Sensi**: scurovisione 36 m, Percezione passiva 12
 *   **Linguaggi**: Acquan, Comune
-*   **Grado di Sfida**: 12 (8.400 PE)
+*   **Grado di Sfida**: 7 (2.900 PE)
 *   **Azioni**:
     *   **Vortice**: CD 16 FOR o viene risucchiato e trattenuto.
     *   **Schianto di Pressione**: +10 al tiro per colpire, 3d12+6 danni contundenti.
@@ -790,7 +790,7 @@
 *   **FOR** 12 (+1), **DES** 16 (+3), **COS** 14 (+2), **INT** 10 (+0), **SAG** 12 (+1), **CAR** 18 (+4)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 11
 *   **Linguaggi**: Comune, Acquan
-*   **Grado di Sfida**: 3 (700 PE)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   **Canto Sonar**: Le creature entro 18 metri devono superare un TS SAG CD 14 o essere confuse.
 *   **Azioni**:
@@ -830,7 +830,7 @@
 
 ---
 
-## Regione 23: Terre di Mercurio
+## Regione 23: Terre di Mercurio (Expressia, Celeria)
 *Scout e specialisti della velocità.*
 
 ### **Scout Rapido di Argentum**
@@ -849,7 +849,7 @@
 
 ---
 
-## Regione 24: Terre dei Cloni
+## Regione 24: Terre dei Cloni (Heterotopia)
 *Simulacri e aberrazioni genetiche.*
 
 ### **Clone Difettoso**
@@ -869,12 +869,12 @@
 ### **Simulacro d'Élite**
 *Umanoide medio, legale malvagio*
 *   **Classe Armatura**: 16
-*   **Punti Ferita**: 82 (11d8 + 33)
+*   **Punti Ferita**: 80 (7d8 + 49)
 *   **Velocità**: 9 m
-*   **FOR** 16 (+3), **DES** 16 (+3), **COS** 16 (+3), **INT** 14 (+2), **SAG** 12 (+1), **CAR** 14 (+2)
+*   **FOR** 16 (+3), **DES** 16 (+3), **COS** 24 (+7), **INT** 14 (+2), **SAG** 12 (+1), **CAR** 14 (+2)
 *   **Sensi**: Percezione passiva 11
 *   **Linguaggi**: Comune
-*   **Grado di Sfida**: 6 (2.300 PE)
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   **Memoria Muscolare**: Può copiare un'azione di classe usata da un giocatore nel turno precedente (1/giorno).
 *   **Azioni**:
@@ -882,7 +882,7 @@
 
 ---
 
-## Regione 25: Reami di Nettuno e Urano
+## Regione 25: Reami di Nettuno e Urano (le Lande Gelide)
 *Orrori del freddo estremo.*
 
 ### **Kraken Celestiale (Gassoso)**
@@ -893,14 +893,14 @@
 *   **FOR** 23 (+6), **DES** 12 (+1), **COS** 22 (+6), **INT** 12 (+1), **SAG** 13 (+1), **CAR** 12 (+1)
 *   **Sensi**: vista cieca 36 m, Percezione passiva 11
 *   **Linguaggi**: comprende il Primordiale ma non può parlare
-*   **Grado di Sfida**: 11 (7.200 PE)
+*   **Grado di Sfida**: 9 (5.000 PE)
 *   **Azioni**:
     *   **Tentacolo di Ghiaccio**: +10 al tiro per colpire, 2d10+6 danni da freddo. Trattiene il bersaglio.
     *   **Soffio Congelante**: Cono di 15 metri, 8d6 danni da freddo (TS COS CD 17 dimezza).
 
 ---
 
-## Regione 26: Arcipelago Moai
+## Regione 26: Rapa Nui e Mu
 *Guardiani di pietra e meccanismi antichi.*
 
 ### **Moai Vivente (Sentinella)**
@@ -911,7 +911,7 @@
 *   **FOR** 24 (+7), **DES** 6 (-2), **COS** 22 (+6), **INT** 8 (-1), **SAG** 14 (+2), **CAR** 5 (-3)
 *   **Sensi**: vista pura 36 m, Percezione passiva 12
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 12 (8.400 PE)
+*   **Grado di Sfida**: 9 (5.000 PE)
 *   **Tratti**:
     *   **Immobilità Adamantina**: Se non si muove, è indistinguibile da una statua normale.
 *   **Azioni**:
@@ -920,7 +920,7 @@
 
 ---
 
-## Regione 27: Nibiru
+## Regione 27: Nibiru (l'occhio della Tempesta Tiffin)
 *Entità gravitazionali e ombre del reset.*
 
 ### **Guardiano Gravitazionale della Monade**
@@ -931,7 +931,7 @@
 *   **FOR** 20 (+5), **DES** 10 (+0), **COS** 14 (+2), **INT** 14 (+2), **SAG** 16 (+3), **CAR** 10 (+0)
 *   **Sensi**: vista cieca 36 m, Percezione passiva 13
 *   **Linguaggi**: telepatia 18 m
-*   **Grado di Sfida**: 9 (5.000 PE)
+*   **Grado di Sfida**: 7 (2.900 PE)
 *   **Tratti**:
     *   **Aura di Micro-Gravità**: Le frecce e i proiettili hanno svantaggio contro il guardiano.
 *   **Azioni**:
@@ -972,7 +972,7 @@
 *   **FOR** 14 (+2), **DES** 14 (+2), **COS** 14 (+2), **INT** 11 (0), **SAG** 14 (+2), **CAR** 10 (0)
 *   **Sensi**: vista pura 9 m, Percezione passiva 12
 *   **Linguaggi**: Tedesco, Comune
-*   **Grado di Sfida**: 3 (700 PE)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Vista del Polline*: Vede creature invisibili ed esseri eterei entro 9 metri. Immune alla *Confusione* del Gewirrbeastie.
     *   *Disciplina d'Ordinanza*: Vantaggio ai tiri salvezza contro la condizione spaventato finché un Granatiere alleato è entro 3 metri.
@@ -995,7 +995,7 @@
 *   **FOR** 8 (-1), **DES** 16 (+3), **COS** 12 (+1), **INT** 10 (0), **SAG** 16 (+3), **CAR** 14 (+2)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 13
 *   **Linguaggi**: Duende (Goblin), Comune
-*   **Grado di Sfida**: 1/2 (100 PE)
+*   **Grado di Sfida**: 1/4 (50 PE)
 *   **Tratti**:
     *   *Sente la Partitura*: Non può essere sorpreso finché si trova ad Aten. Conosce la direzione di ogni creatura che fa rumore entro 90 metri.
     *   *Nascosto nella Musica*: Può effettuare l'azione Nascondersi come azione bonus in un'area rumorosa.
@@ -1066,7 +1066,7 @@
 *   **FOR** 14 (+2), **DES** 15 (+2), **COS** 12 (+1), **INT** 11 (+0), **SAG** 13 (+1), **CAR** 10 (+0)
 *   **Sensi**: Percezione passiva 11
 *   **Linguaggi**: Vogel (Balikchi)
-*   **Grado di Sfida**: 1 (200 PE)
+*   **Grado di Sfida**: 1/4 (50 PE)
 *   **Tratti**:
     *   *Trattenere il Respiro*: Può trattenere il respiro per 1 ora.
     *   *Pescatore di Perle*: Vantaggio alle prove di Percezione sott'acqua.
@@ -1096,7 +1096,7 @@
 *   **FOR** 12 (+1), **DES** 12 (+1), **COS** 14 (+2), **INT** 15 (+2), **SAG** 18 (+4), **CAR** 14 (+2)
 *   **Sensi**: Percezione passiva 14
 *   **Linguaggi**: Vogel (tutti e cinque i dialetti)
-*   **Grado di Sfida**: 5 (1.800 PE)
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Vecchia Luce*: Porta con sé una reliquia dei Custodi che emette luce intensa per 9 metri. Aberrazioni e Osservatori in quella luce hanno svantaggio ai tiri per colpire.
     *   *Incantesimi*: Basati su Saggezza (CD 15). A volontà: *luce*, *guida*; 3/giorno: *cura ferite*, *luce diurna*, *protezione dal bene e dal male*; 1/giorno: *esilio*.
@@ -1149,7 +1149,7 @@
 *   **FOR** 16 (+3), **DES** 16 (+3), **COS** 14 (+2), **INT** 3 (-4), **SAG** 13 (+1), **CAR** 6 (-2)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 11
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 3 (700 PE)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Invisibilità Naturale*: Il predatore è permanentemente *invisibile*. *Fuoco Fatato*, *Vedere l'Invisibilità* o una *Lanterna Rivelatrice* lo rivelano normalmente.
     *   *Balzo*: Se si muove di 6 metri verso una creatura e la colpisce con gli Artigli, il bersaglio deve superare un tiro salvezza su Forza CD 13 o cadere prono.
@@ -1171,7 +1171,7 @@
 *   **Immunità alle Condizioni**: Affascinato, spaventato
 *   **Sensi**: vista cieca 9 m, scurovisione 18 m, Percezione passiva 11
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 5 (1.800 PE)
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Corpo Alveare*: L'ospite un tempo era un animale comune. Quando scende a 0 punti ferita, ne esplode fuori uno *Sciame di Parassiti* (usate lo *Sciame di Insetti*, danni da veleno).
     *   *Fiutare la Carne*: Vista cieca 9 m contro le creature a sangue caldo.
@@ -1193,7 +1193,7 @@
 *   **Tiri Salvezza**: Int +11, Sag +9, Car +12
 *   **Immunità ai Danni**: Psichici
 *   **Sensi**: Vista pura 36 m
-*   **Grado di Sfida**: 17
+*   **Grado di Sfida**: 13 (10.000 PE)
 *   **Linguaggi**: tutte, telepatia 90 m
 *   **Tratti**:
     *   *Cinque Volti*: L'Uomo Qualunque ha cinque volti e dispone di cinque reazioni per round (una per volto). Non può essere sorpreso.
@@ -1214,7 +1214,7 @@
 *   **FOR** 16 (+3), **DES** 6 (-2), **COS** 14 (+2), **INT** 12 (+1), **SAG** 16 (+3), **CAR** 14 (+2)
 *   **Sensi**: Percezione passiva 13
 *   **Linguaggi**: Zhuado (soprattutto linguaggio del corpo)
-*   **Grado di Sfida**: 1 (200 PE)
+*   **Grado di Sfida**: 1/4 (50 PE)
 *   **Tratti**:
     *   *Pacifista*: Uno Zhuado non attacca mai per primo e non ferisce mai un altro Zhuado. Può comunque spingere, afferrare e proteggere.
     *   *Legame del Tocco*: Finché tocca un'altra creatura amica, lo Zhuado e quella creatura hanno vantaggio ai tiri salvezza su Saggezza e alle prove per aiutarsi a vicenda.
@@ -1313,7 +1313,7 @@
 *   **FOR** 25 (+7), **DES** 8 (-1), **COS** 12 (+1), **INT** 2 (-4), **SAG** 10 (+0), **CAR** 5 (-3)
 *   **Sensi**: Percezione passiva 10
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 11 (7.200 PE)
+*   **Grado di Sfida**: 8 (3.900 PE)
 *   **Tratti**:
     *   *Campione del Branco*: I maschi combattono battaglie furiose nella stagione degli amori; il vincitore squarcia il collo dello sconfitto con il suo corno affilato.
 *   **Azioni**:
@@ -1395,7 +1395,7 @@
 *   **FOR** 20 (+5), **DES** 10 (+0), **COS** 18 (+4), **INT** 3 (-4), **SAG** 11 (+0), **CAR** 6 (-2)
 *   **Sensi**: Percezione passiva 10
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 5 (1.800 PE)
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Erbivoro*: Un pinguino altissimo delle giungle di epatiche; attacca solo se minacciato.
 *   **Azioni**:
@@ -1427,7 +1427,7 @@
 *   **Immunità ai Danni**: Freddo
 *   **Sensi**: scurovisione 36 m, Percezione passiva 12
 *   **Linguaggi**: —
-*   **Grado di Sfida**: 3 (700 PE)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Due Forme*: Con un'azione il Ningen passa da una pallida forma terrestre con le gambe a una forma marina con la coda di pesce. Nessuno sa cosa vogliano.
     *   *Mimetismo nel Ghiaccio*: Invisibile sul Muro di Ghiaccio finché resta immobile.
@@ -1445,3 +1445,20 @@
 *   **Grado di Sfida**: 0 (10 PE)
 *   **Azioni**:
     *   *Artiglio d'Inchiostro*: +5 al tiro per colpire, 1 danno perforante; il bersaglio resta marcato con inchiostro colorato permanente. Una razza domestica usata per tatuare in tutto l'arcipelago.
+---
+
+# Appendice: Incontri per i Livelli 5–12
+
+I Gradi di Sfida di questo manuale sono stati verificati con il metodo della *Guida del Dungeon Master* (punti ferita e CA per la difesa, danni per round e bonus di attacco o CD per l'offesa). Usate questa tabella per scegliere gli avversari dell'arco della Luna Bianca (Story Bible, Capitoli 30–41) e del Gazzettiere di Atlas.
+
+| GS | Uso | Creature |
+| :--- | :--- | :--- |
+| **1/8–1** | Gregari, guardie, fauna (in gruppi da 4–8) | Corsaro Goblin di Aten (Esploratore Duende) (1/4), Guerriero Sauriano (1/4), Leprecauno Accumulatore (1/4), Orc-Brownie Cavaliere d'Uccelli (1/4), Panotti (Uomini orecchie) (1/4), Tuffatore Balikchi (1/4), Zhuado (Geminia) (1/4), Allevatore di Lucertole Noshyvollo (1/2), Cercatore delle Caverne Mayara (1/2), Cinocefalo dei Pescadores (Pitatia) (1/2), Clone Difettoso (1/2), Gnomo Minatore-Inventore (1/2), Maiale dei Labirinti (1/2), Pianta Carnivora Venusiana (1/2), Granatiere Pilzlander (Neo-Prussiano) (1), Mago da Battaglia Atlantideo (1), Mercenario Hobgoblin (1), Ningen (Forma di Terra / Forma d'Acqua) (1), Osservatore (Custode Grigio) (1), Predatore Invisibile di Ysianesia (1), Predatore Mutato (Lande Irradiate) (1), Principe Mercante Ophiriano (1), Sasquatch / Yeti (1), Sirena Meccanica (1) |
+| **2–3** | Avversari standard per i livelli 5–6 | Chupacabra (2), Corsaro Zhenkilashi (2), Delfino d'Attacco di Rapa Nui (2), Doppelganger Gemini (2), Foca Predone Xenonesiana (Maschio Alfa) (2), Gewirrbeastie (2), Gyungechus (Antillia) (2), Marinaio di Tarshish (2), Ombra del Vuoto (2), Pastore di Moscerini Bogb'bo (Avalon) (2), Re Scimmia di Bambù (Lemuria/Mu) (2), Sciame Corale (2), Scout Rapido di Argentum (2), Sgherro Mutato dal Vril (2), Apex Raptor (3), Assassino a Orologeria (3), Blemmye Bruta (Xenonesia) (3), Cavaliere Avaloniano (3), Cavaliere dell'Orda Choban (3), Custode della Luce Buzavchi (3), Eizvelugi (Arthornia) (3), Guardia della Regina Amazzone (3), Guardia delle Lucertole di Tigaragla (3), Occultista del Sole Nero (Neuenschwabenland) (3), Orso Grigio di Thule (3), Ospite del Parassita Antilliano (3), Scorpione Gigante (Deserto dello Scorpione) (3), Simulacro d'Élite (3), Soldato della Guardia Boreale (3), Statua Foo-Dog del Tempio (3) |
+| **4–6** | Avversari standard per i livelli 7–9; boss per i livelli 5–6 | Fenice del Sole (4), Guardia Alata di Horus (4), Guardia Anubiana (Sciacallo) (4), Monaco Astrale (4), Sentinella (Pinguino Gigante del Sentinel's Gate) (4), Signore della Guerra Marziano (4), Blemmye Barbaro (5), Mammut del Terrore (5), Golem del Falcone (6), Golem di Cristallo Saturniano (6), Guardiano della Guglia Smorzatrice (6), Guerriero di Pietra di Mu (6), Tigre del Glaciar (Tiger's Gate) (6) |
+| **7–9** | Boss per i livelli 7–9; avversari standard per i livelli 10–12 | Balena del Cielo (7), Bosco-Mimo Mneviano (7), Gigante Antenato (Gli Alti Bianchi) (7), Guardiano Gravitazionale della Monade (7), Titano Idrico di Atlantide (7), Supremosauro (Apisia) (8), Kraken Celestiale (Gassoso) (9), Moai Vivente (Sentinella) (9), Regina dei Vermi dei Ghiacci (Serpent's Gate) (9) |
+| **10–13** | Boss per i livelli 10–12 e il finale dell'arco della Luna Bianca | Kraken Abissale (10), Moaiman (Signore della Guerra di Rapa Nui) (10), Drago della Tempesta (Asgardia/Valhalla) (11), Leviatano (Leviathan's Gate) (11), L'Uomo Qualunque (Avatar dello Spirito dell'Epoca) (13), Treant Titanico (13) |
+
+*   **Regola pratica**: per quattro personaggi di livello L, un singolo avversario di GS L+2 o L+3 è uno scontro con un boss difficile; da due a quattro avversari di GS L−2 sono un incontro standard.
+*   **Non combattenti**: la Lucertola da Tatuaggio (GS 0) e lo Zhuado (GS 1/4, pacifista) non sono pensati come nemici.
+*   **Guardiani dei Cancelli**: le quattro creature dei cancelli (Sentinella, Regina dei Vermi dei Ghiacci, Leviatano, Tigre del Glaciar) si possono sempre aggirare senza combattere (Story Bible, Capitolo 2).

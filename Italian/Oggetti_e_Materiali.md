@@ -21,7 +21,7 @@ Questa guida di riferimento descrive in dettaglio i materiali, le armi, le armat
 
 ### **Magnetite Basaltica (Minerale della Rupes Nigra)**
 *Minerale grezzo, raro*
-*   **Descrizione**: Un ferro magnetico pesante e scuro che la Royal Society dice provenire dalla *Rupes Nigra*, la roccia nera larga 33 miglia che colloca al Polo Nord (Story Bible, Capitolo 14). Nessuna mappa degli esploratori la mostra; il minerale è reale, la sua origine un mistero.
+*   **Descrizione**: Un ferro magnetico pesante e scuro estratto dalla *Rupes Nigra*, la roccia nera larga 33 miglia nel Mare del Riflettore delle Lande Gelide (Story Bible, Capitolo 14), il vero polo magnetico dei globi sovrapposti.
 *   **Proprietà**:
     *   *Attrazione Magnetica*: Le armi metalliche forgiate con la Magnetite Basaltica hanno vantaggio nelle prove per disarmare contro bersagli che indossano armature metalliche o impugnano armi metalliche.
     *   *Disturbatore di Navigazione*: Trasportare più di 2,5 kg di questo minerale rende tutte le bussole non astronomiche entro un raggio di 18 metri inutilizzabili, facendole ruotare all'impazzata.
@@ -145,7 +145,7 @@ Sorgenti calde, vulcani attivi e il **Tigre del Glaciar**, che aspetta sepolto n
 *Oggetti per il Ciclo di Atlas (Story Bible, Capitoli 30–41).*
 
 ### **Scheggia della Luna Nera**
-*Minerale grezzo, molto raro*
+*Minerale grezzo, raro*
 *   **Descrizione**: Una scheggia di vetro nero opaco caduta sul Muro di Ghiaccio nel 1522, la notte in cui la Luna si spense. Assorbe la luce attorno a sé.
 *   **Proprietà**:
     *   *Senza Luce*: Finché è scoperta, la luce non magica entro 3 metri viene soppressa.
@@ -263,3 +263,17 @@ Sorgenti calde, vulcani attivi e il **Tigre del Glaciar**, che aspetta sepolto n
 *Oggetto straordinario, non comune (richiede sintonia)*
 *   **Descrizione**: Una piccola gabbia d'osso che contiene uno dei moscerini sacri dai colori stravaganti dei Neanderthal Bogb'bo (Story Bible, Capitolo 53).
 *   **Proprietà**: Non puoi essere sorpreso finché il moscerino è vivo. I Bogb'bo ti considerano un pellegrino (vantaggio alle prove di Carisma con loro); i Camelotiani ti considerano un eretico.
+---
+
+## ⚖️ Tesori per Livello (5–12)
+
+Le rarità seguono la *Guida del Dungeon Master* (non comune dal livello 1, raro dal livello 5, molto raro dal livello 11, leggendario dal livello 17). Gli oggetti che fanno eccezione sono **oggetti di trama**: sono legati a un capitolo e il loro potere ha un prezzo.
+
+| Livello | Oggetto | Rarità | Note |
+| :--- | :--- | :--- | :--- |
+| 5–6 | Tintura di Polline Zerzuriano, Nodo di Scambio Vogelvolk, Taccuino da Campo di Leichhardt, Marchio Antilliano, Carta di Shedskin e Inchiostro di Lucertola da Tatuaggio, Erba dei Sogni di Thoth, Stivali di Pelle di Serpente, Reliquiario del Moscerino Benedetto | Comune–Non comune | Utilità; sicuri a qualsiasi livello. |
+| 5–8 | Scheggia della Luna Nera, Diapason Atenico, Talismano Holvenista, Nettare Ogigiano, Reliquia di Scriviniorta, Cristallo di Dazhboga | Raro | Uno o due per gruppo entro il livello 8. Il Talismano porta una maledizione. |
+| 9–12 | Gioiello del Leviatano, Conchiglia delle Ryukyu | Molto raro | Il Gioiello è una fonte di energia pericolosa, la Conchiglia non serve in combattimento: vanno bene anche prima del livello 11. |
+| Trama | **Lente del Cifrario Lunare** (Capitolo 30, livelli 5–12) | Leggendario | Centrale nell'arco della Luna Bianca; bilanciata da *Braccato* (gli Illuminati sanno sempre dove si trova il portatore). |
+| Trama | **Excalibur** (Capitolo 53, finale di livello 12) | Leggendario | Da dare solo alla fine dell'arco o in una campagna successiva; solo un portatore degno può entrare in sintonia. |
+| Qualsiasi | Oggetti della Parte I (Vril, Sciabola a Induzione, Lancia Solare…) | Come indicato | Invariati. |

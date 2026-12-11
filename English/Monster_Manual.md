@@ -45,7 +45,7 @@
 *   **STR** 24 (+7), **DEX** 9 (-1), **CON** 21 (+5), **INT** 3 (-4), **WIS** 11 (+0), **CHA** 6 (-2)
 *   **Senses**: passive Perception 10
 *   **Languages**: —
-*   **Challenge**: 8 (3,900 XP)
+*   **Challenge**: 5 (1,800 XP)
 *   **Actions**:
     *   *Gore*: +10 to hit, 4d8+7 piercing damage. Target must succeed on a DC 18 STR save or be knocked prone.
     *   *Trample*: 4d10+7 bludgeoning damage to prone targets.
@@ -59,7 +59,7 @@
 *   **INT**: 18 (+4) | **CHA**: 16 (+3)
 *   **Senses**: truesight 30 ft., passive Perception 12
 *   **Languages**: Common, Giant, telepathy 60 ft.
-*   **Challenge**: 9 (5,000 XP)
+*   **Challenge**: 7 (2,900 XP)
 *   **Traits**:
     *   *Psychic Presence*: Creatures within 30 feet must succeed on a DC 15 WIS save or be Charmed (Subjugated).
 *   **Actions**:
@@ -104,7 +104,7 @@
 *   **STR** 24 (+7), **DEX** 8 (-1), **CON** 16 (+3), **INT** 3 (-4), **WIS** 12 (+1), **CHA** 5 (-3)
 *   **Senses**: blindsight 60 ft., tremorsense 60 ft., passive Perception 11
 *   **Languages**: —
-*   **Challenge**: 12 (8,400 XP)
+*   **Challenge**: 9 (5,000 XP)
 *   **Traits**:
     *   *Thermal Blindness*: The Queen has blindsight 60 ft. but is otherwise blind. If targeted by a fire spell of 3rd level or higher (like *Fireball* or *Wall of Fire*) or an active fire magic item (like a *Flame Tongue* or *Wand of Fireballs*) within 60 feet, her thermal senses are overwhelmed, giving her disadvantage on all attack rolls until the end of her next turn.
     *   *Tunneler*: Can burrow through solid ice, leaving a 10-foot-diameter tunnel.
@@ -120,7 +120,7 @@
 *   **STR** 26 (+8), **DEX** 8 (-1), **CON** 16 (+3), **INT** 3 (-4), **WIS** 12 (+1), **CHA** 6 (-2)
 *   **Senses**: blindsight 120 ft., passive Perception 11
 *   **Languages**: —
-*   **Challenge**: 13 (10,000 XP)
+*   **Challenge**: 11 (7,200 XP)
 *   **Traits**:
     *   *Living Island*: An armoured whale carrying a miniature ecosystem on its body. It can smash through sea ice up to 10 feet thick as part of its movement.
     *   *Sonic Sensitivity*: If subjected to thunder damage (like *Shatter* or *Thunderwave*) or the blast of a *Horn of Blasting*, the Leviathan takes 1d10 extra psychic damage and must succeed on a DC 16 Wisdom save or be frightened of the source for 1 minute.
@@ -163,7 +163,7 @@
 *   **STR** 15 (+2), **DEX** 12 (+1), **CON** 16 (+3), **INT** 8 (-1), **WIS** 11 (+0), **CHA** 8 (-1)
 *   **Senses**: darkvision 60 ft., passive Perception 10
 *   **Languages**: Draconic
-*   **Challenge**: 1 (200 XP)
+*   **Challenge**: 1/4 (50 XP)
 *   **Traits**:
     *   *Pack Tactics*: Advantage on attack rolls if an ally is within 5 feet of the target.
 *   **Actions**:
@@ -204,7 +204,7 @@
 *   **STR** 14 (+2), **DEX** 18 (+4), **CON** 11 (+0), **INT** 13 (+1), **WIS** 15 (+2), **CHA** 16 (+3)
 *   **Senses**: darkvision 60 ft., passive Perception 12
 *   **Languages**: Common, Sylvan
-*   **Challenge**: 4 (1,100 XP)
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Evasion*: Half damage on failed DEX save, no damage on success.
 *   **Actions**:
@@ -219,7 +219,7 @@
 *   **STR** 10 (+0), **DEX** 14 (+2), **CON** 16 (+3), **INT** 17 (+3), **WIS** 13 (+1), **CHA** 11 (+0)
 *   **Senses**: passive Perception 11
 *   **Languages**: Common, Aquan
-*   **Challenge**: 4 (1,100 XP)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Amphibious*: Can breathe air and water.
 *   **Actions**:
@@ -228,7 +228,7 @@
 
 ---
 
-## Region 4: The Outer Darkness
+## Region 4: The Outer Darkness (Panoptica)
 *Note: These creatures cause Madness upon sight.*
 
 ### **Observer (Grey Keeper)**
@@ -239,7 +239,7 @@
 *   **STR** 8 (-1), **DEX** 14 (+2), **CON** 12 (+1), **INT** 18 (+4), **WIS** 16 (+3), **CHA** 10 (+0)
 *   **Senses**: darkvision 120 ft., passive Perception 13
 *   **Languages**: telepathy 120 ft.
-*   **Challenge**: 2 (450 XP)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Telepathy*: 120 ft.
     *   *Phase Shift*: Can become invisible as a bonus action until it attacks.
@@ -255,7 +255,7 @@
 *   **Resistances**: Non-magical physical damage.
 *   **Senses**: darkvision 120 ft., passive Perception 11
 *   **Languages**: understands the languages it knew in life
-*   **Challenge**: 3 (700 XP)
+*   **Challenge**: 2 (450 XP)
 *   **Actions**:
     *   *Life Drain*: +5 to hit, 2d6 necrotic damage. Attacker recovers HP equal to half damage dealt.
 
@@ -288,7 +288,7 @@
 *   **STR** 14 (+2), **DEX** 18 (+4), **CON** 16 (+3), **INT** 10 (+0), **WIS** 15 (+2), **CHA** 14 (+2)
 *   **Senses**: darkvision 60 ft., passive Perception 12
 *   **Languages**: understands Celestial but can't speak
-*   **Challenge**: 6 (2,300 XP)
+*   **Challenge**: 4 (1,100 XP)
 *   **Traits**:
     *   *Rebirth*: Explodes upon death (4d6 fire, 20ft radius) leaving an egg. Hatches in 1d4 days.
 *   **Actions**:
@@ -307,7 +307,7 @@
 *   **STR** 11 (+0), **DEX** 16 (+3), **CON** 14 (+2), **INT** 11 (+0), **WIS** 12 (+1), **CHA** 14 (+2)
 *   **Senses**: darkvision 60 ft., passive Perception 11
 *   **Languages**: Common
-*   **Challenge**: 4 (1,100 XP)
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Perfect Reflection*: Can take the exact stats (STR/DEX/CON) of a humanoid it has grabbed.
 *   **Actions**:
@@ -315,7 +315,7 @@
 
 ---
 
-## Region 7: The Celestial Continents (Mars, Venus)
+## Region 7: The Celestial Continents ("Mars" = Umurangi, "Venus" = Oikiosa)
 *Sci-Fi Warriors and Aliens.*
 
 ### **Martian Warlord**
@@ -326,7 +326,7 @@
 *   **STR** 18 (+4), **DEX** 14 (+2), **CON** 18 (+4), **INT** 12 (+1), **WIS** 12 (+1), **CHA** 14 (+2)
 *   **Senses**: passive Perception 11
 *   **Languages**: Common, Martian
-*   **Challenge**: 7 (2,900 XP)
+*   **Challenge**: 4 (1,100 XP)
 *   **Traits**:
     *   *Red Fury*: Advantage on melee attacks if below 50% HP.
 *   **Actions**:
@@ -334,14 +334,14 @@
     *   *Vibro-Blade*: +7 to hit, 2d8+3 slashing damage.
 
 ### **Venusian Carnivorous Plant**
-*Large plant, unaligned*
+*Gargantuan plant, unaligned*
 *   **Armor Class**: 13 (Natural Armor)
-*   **Hit Points**: 68 (8d10 + 24)
+*   **Hit Points**: 70 (4d20 + 28)
 *   **Speed**: 10 ft.
-*   **STR** 18 (+4), **DEX** 6 (-2), **CON** 16 (+3), **INT** 3 (-4), **WIS** 10 (+0), **CHA** 4 (-3)
+*   **STR** 18 (+4), **DEX** 6 (-2), **CON** 24 (+7), **INT** 3 (-4), **WIS** 10 (+0), **CHA** 4 (-3)
 *   **Senses**: blindsight 60 ft., passive Perception 10
 *   **Languages**: —
-*   **Challenge**: 3 (700 XP)
+*   **Challenge**: 1/2 (100 XP)
 *   **Actions**:
     *   *Ensnare*: Roots grab creatures in a 20-foot radius. DC 14 STR save to escape.
     *   *Digest*: Grappled creature takes 2d6 acid damage at the start of its turn.
@@ -359,7 +359,7 @@
 *   **STR** 19 (+4), **DEX** 12 (+1), **CON** 17 (+3), **INT** 8 (-1), **WIS** 13 (+1), **CHA** 7 (-2)
 *   **Senses**: darkvision 60 ft., passive Perception 11
 *   **Languages**: Giant
-*   **Challenge**: 4 (1,100 XP)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Snow Camouflage*: Advantage on Stealth in snowy terrain.
 *   **Actions**:
@@ -379,7 +379,7 @@
 *   **STR** 18 (+4), **DEX** 16 (+3), **CON** 14 (+2), **INT** 10 (+0), **WIS** 15 (+2), **CHA** 11 (+0)
 *   **Senses**: passive Perception 12
 *   **Languages**: Common, Sylvan
-*   **Challenge**: 5 (1,800 XP)
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Jungle Walk*: Difficult terrain costs no extra movement.
 *   **Actions**:
@@ -388,7 +388,7 @@
 
 ---
 
-## Region 10: The Heavy Realms (Saturn)
+## Region 10: The Heavy Realms ("Saturn" = Eiwass and the Carousel Ocean)
 *Crystal Beings and Gravity.*
 
 ### **Saturnian Crystal Golem**
@@ -399,7 +399,7 @@
 *   **STR** 22 (+6), **DEX** 7 (-2), **CON** 22 (+6), **INT** 3 (-4), **WIS** 10 (+0), **CHA** 1 (-5)
 *   **Senses**: darkvision 60 ft., passive Perception 10
 *   **Languages**: understands its creator's languages
-*   **Challenge**: 8 (3,900 XP)
+*   **Challenge**: 6 (2,300 XP)
 *   **Traits**:
     *   *Gravity Well*: Creatures within 10 feet spend 2 feet of movement for every 1 foot moved.
 *   **Actions**:
@@ -418,7 +418,7 @@
 *   **STR** 9 (-1), **DEX** 14 (+2), **CON** 11 (+0), **INT** 18 (+4), **WIS** 13 (+1), **CHA** 14 (+2)
 *   **Senses**: passive Perception 11
 *   **Languages**: Common, German, Abyssal
-*   **Challenge**: 5 (1,800 XP)
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Vril Manipulation*: Can reroll 1s on spell damage dice.
     *   *Gatekeeper's Pass*: Moves freely among the Sentinels of the Sentinel's Gate.
@@ -439,7 +439,7 @@
 *   **STR** 28 (+9), **DEX** 10 (+0), **CON** 22 (+6), **INT** 16 (+3), **WIS** 14 (+2), **CHA** 18 (+4)
 *   **Senses**: truesight 120 ft., passive Perception 12
 *   **Languages**: understands Abyssal, Common and Primordial but can't speak
-*   **Challenge**: 14 (11,500 XP)
+*   **Challenge**: 10 (5,900 XP)
 *   **Actions**:
     *   *Tentacle*: +12 to hit, 3d10+8 bludgeoning damage. Target is grappled and restrained.
     *   *Ink Cloud*: 60-foot radius of darkness.
@@ -447,12 +447,12 @@
 ### **Sky Whale**
 *Gargantuan beast, unaligned*
 *   **Armor Class**: 14 (Blubber)
-*   **Hit Points**: 201 (13d20 + 65)
+*   **Hit Points**: 200 (16d20 + 32)
 *   **Speed**: 10 ft., fly 60 ft.
-*   **STR** 24 (+7), **DEX** 8 (-1), **CON** 20 (+5), **INT** 6 (-2), **WIS** 14 (+2), **CHA** 10 (+0)
+*   **STR** 24 (+7), **DEX** 8 (-1), **CON** 15 (+2), **INT** 6 (-2), **WIS** 14 (+2), **CHA** 10 (+0)
 *   **Senses**: blindsight 120 ft., passive Perception 12
 *   **Languages**: —
-*   **Challenge**: 9 (5,000 XP)
+*   **Challenge**: 7 (2,900 XP)
 *   **Traits**:
     *   *Air Breather*: Can fly at a speed of 60 ft.
 *   **Actions**:
@@ -525,7 +525,7 @@
 *   **STR** 8 (-1), **DEX** 16 (+3), **CON** 12 (+1), **INT** 13 (+1), **WIS** 14 (+2), **CHA** 15 (+2)
 *   **Senses**: darkvision 60 ft., passive Perception 12
 *   **Languages**: Duende (Leprechaun)
-*   **Challenge**: 1 (200 XP)
+*   **Challenge**: 1/4 (50 XP)
 *   **Traits**:
     *   *Gold Sense*: Knows the direction of any gold within 120 feet.
     *   *Giant Rat Companion*: Is usually accompanied by a giant rat (use *Giant Rat* with 14 hp) that obeys its commands.
@@ -542,7 +542,7 @@
 *   **STR** 16 (+3), **DEX** 15 (+2), **CON** 13 (+1), **INT** 9 (-1), **WIS** 12 (+1), **CHA** 9 (-1)
 *   **Senses**: darkvision 60 ft., passive Perception 11
 *   **Languages**: Duende (Orc-Brownie)
-*   **Challenge**: 1 (200 XP)
+*   **Challenge**: 1/4 (50 XP)
 *   **Traits**:
     *   *Fastest of Duendekind*: Can take the Dash action as a bonus action.
     *   *Bird Mount*: Nomadic "Orcs" ride large domesticated flightless birds (use *Axe Beak*); settled "Brownies" farm the river valleys.
@@ -640,7 +640,7 @@
 *   **STR** 12 (+1), **DEX** 18 (+4), **CON** 14 (+2), **INT** 12 (+1), **WIS** 18 (+4), **CHA** 12 (+1)
 *   **Senses**: passive Perception 14
 *   **Languages**: Common, telepathy 30 ft.
-*   **Challenge**: 5 (1,800 XP)
+*   **Challenge**: 4 (1,100 XP)
 *   **Traits**:
     *   *Mind Shield*: Resistant to psychic damage.
 *   **Actions**:
@@ -655,14 +655,14 @@
 *   **STR** 19 (+4), **DEX** 12 (+1), **CON** 18 (+4), **INT** 6 (-2), **WIS** 14 (+2), **CHA** 8 (-1)
 *   **Senses**: darkvision 60 ft., passive Perception 12
 *   **Languages**: understands Common but can't speak
-*   **Challenge**: 5 (1,800 XP)
+*   **Challenge**: 3 (700 XP)
 *   **Actions**:
     *   *Roar of Judgment*: 30-foot cone. DC 15 WIS save or frightened.
     *   *Bite*: +7 to hit, 2d8+4 piercing damage.
 
 ---
 
-## Region 17: Golden Sea Merchants (Ophir)
+## Region 17: Golden Sea Merchants ("Ophir" = Port Rothschild, "Tarshish" = Sarawak)
 *Mercenaries and Merchants.*
 
 ### **Ophirian Merchant Prince**
@@ -673,7 +673,7 @@
 *   **STR** 10 (+0), **DEX** 15 (+2), **CON** 12 (+1), **INT** 16 (+3), **WIS** 14 (+2), **CHA** 18 (+4)
 *   **Senses**: passive Perception 12
 *   **Languages**: Common plus any three languages
-*   **Challenge**: 3 (700 XP)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Bribery*: Bonus action to offer gold. DC 14 WIS save or attack another target.
 *   **Actions**:
@@ -705,7 +705,7 @@
 *   **STR** 27 (+8), **DEX** 6 (-2), **CON** 22 (+6), **INT** 12 (+1), **WIS** 18 (+4), **CHA** 12 (+1)
 *   **Senses**: tremorsense 60 ft., passive Perception 14
 *   **Languages**: Druidic, Giant, Sylvan
-*   **Challenge**: 15 (13,000 XP)
+*   **Challenge**: 13 (10,000 XP)
 *   **Actions**:
     *   *Slam*: +14 to hit, 4d12+10 bludgeoning damage.
     *   *Animate Trees*: Animates two trees to fight alongside it.
@@ -718,7 +718,7 @@
 *   **STR** 18 (+4), **DEX** 14 (+2), **CON** 16 (+3), **INT** 3 (-4), **WIS** 10 (+0), **CHA** 5 (-3)
 *   **Senses**: darkvision 60 ft., passive Perception 10
 *   **Languages**: —
-*   **Challenge**: 4 (1,100 XP)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Radiation Aura*: Creatures within 5 feet take 1d6 necrotic damage at the start of their turn.
 *   **Actions**:
@@ -777,7 +777,7 @@
 *   **STR** 24 (+7), **DEX** 12 (+1), **CON** 20 (+5), **INT** 14 (+2), **WIS** 15 (+2), **CHA** 16 (+3)
 *   **Senses**: darkvision 120 ft., passive Perception 12
 *   **Languages**: Aquan, Common
-*   **Challenge**: 12 (8,400 XP)
+*   **Challenge**: 7 (2,900 XP)
 *   **Actions**:
     *   **Vortex**: DC 16 STR save or sucked in and restrained.
     *   **Pressure Slam**: +10 to hit, 3d12+6 bludgeoning damage.
@@ -790,7 +790,7 @@
 *   **STR** 12 (+1), **DEX** 16 (+3), **CON** 14 (+2), **INT** 10 (+0), **WIS** 12 (+1), **CHA** 18 (+4)
 *   **Senses**: darkvision 60 ft., passive Perception 11
 *   **Languages**: Common, Aquan
-*   **Challenge**: 3 (700 XP)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   **Sonar Song**: Creatures within 60 feet must succeed on a DC 14 WIS save or be confused.
 *   **Actions**:
@@ -830,7 +830,7 @@
 
 ---
 
-## Region 23: Lands of Mercury
+## Region 23: Lands of Mercury (Expressia, Celeria)
 *Scouts and speed specialists.*
 
 ### **Argentum Fast Scout**
@@ -849,7 +849,7 @@
 
 ---
 
-## Region 24: Lands of the Clones
+## Region 24: Lands of the Clones (Heterotopia)
 *Simulacra and genetic aberrations.*
 
 ### **Defective Clone**
@@ -869,12 +869,12 @@
 ### **Elite Simulacrum**
 *Medium humanoid, lawful evil*
 *   **Armor Class**: 16
-*   **Hit Points**: 82 (11d8 + 33)
+*   **Hit Points**: 80 (7d8 + 49)
 *   **Speed**: 30 ft.
-*   **STR** 16 (+3), **DEX** 16 (+3), **CON** 16 (+3), **INT** 14 (+2), **WIS** 12 (+1), **CHA** 14 (+2)
+*   **STR** 16 (+3), **DEX** 16 (+3), **CON** 24 (+7), **INT** 14 (+2), **WIS** 12 (+1), **CHA** 14 (+2)
 *   **Senses**: passive Perception 11
 *   **Languages**: Common
-*   **Challenge**: 6 (2,300 XP)
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   **Muscle Memory**: Can copy a class action used by a player in the previous turn (1/day).
 *   **Actions**:
@@ -882,7 +882,7 @@
 
 ---
 
-## Region 25: Realms of Neptune and Uranus
+## Region 25: Realms of Neptune and Uranus (the Frozen Wastes)
 *Extreme cold horrors.*
 
 ### **Celestial Kraken (Gaseous)**
@@ -893,14 +893,14 @@
 *   **STR** 23 (+6), **DEX** 12 (+1), **CON** 22 (+6), **INT** 12 (+1), **WIS** 13 (+1), **CHA** 12 (+1)
 *   **Senses**: blindsight 120 ft., passive Perception 11
 *   **Languages**: understands Primordial but can't speak
-*   **Challenge**: 11 (7,200 XP)
+*   **Challenge**: 9 (5,000 XP)
 *   **Actions**:
     *   **Ice Tentacle**: +10 to hit, 2d10+6 cold damage. Restrains the target.
     *   **Frost Breath**: 50-foot cone, 8d6 cold damage (DC 17 CON save for half).
 
 ---
 
-## Region 26: Moai Archipelago
+## Region 26: Rapa Nui and Mu
 *Stone guardians and ancient mechanisms.*
 
 ### **Living Moai (Sentinel)**
@@ -911,7 +911,7 @@
 *   **STR** 24 (+7), **DEX** 6 (-2), **CON** 22 (+6), **INT** 8 (-1), **WIS** 14 (+2), **CHA** 5 (-3)
 *   **Senses**: truesight 120 ft., passive Perception 12
 *   **Languages**: —
-*   **Challenge**: 12 (8,400 XP)
+*   **Challenge**: 9 (5,000 XP)
 *   **Traits**:
     *   **Adamantine Immobility**: If it doesn't move, it is indistinguishable from a normal statue.
 *   **Actions**:
@@ -920,7 +920,7 @@
 
 ---
 
-## Region 27: Nibiru
+## Region 27: Nibiru (the eye of the Tiffin Storm)
 *Gravitational entities and reset shadows.*
 
 ### **Gravitational Guardian of the Monad**
@@ -931,7 +931,7 @@
 *   **STR** 20 (+5), **DEX** 10 (+0), **CON** 14 (+2), **INT** 14 (+2), **WIS** 16 (+3), **CHA** 10 (+0)
 *   **Senses**: blindsight 120 ft., passive Perception 13
 *   **Languages**: telepathy 60 ft.
-*   **Challenge**: 9 (5,000 XP)
+*   **Challenge**: 7 (2,900 XP)
 *   **Traits**:
     *   **Micro-Gravity Aura**: Arrows and projectiles have disadvantage against the guardian.
 *   **Actions**:
@@ -971,7 +971,7 @@
 *   **STR** 14 (+2), **DEX** 14 (+2), **CON** 14 (+2), **INT** 11 (0), **WIS** 14 (+2), **CHA** 10 (0)
 *   **Senses**: truesight 30 ft., passive Perception 12
 *   **Languages**: German, Common
-*   **Challenge**: 3 (700 XP)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Pollen-Sight*: Sees invisible creatures and ethereal beings within 30 feet. Immune to the *Confusion* of the Gewirrbeastie.
     *   *Drill Discipline*: Advantage on saves against being frightened while an allied Grenadier is within 10 feet.
@@ -994,7 +994,7 @@
 *   **STR** 8 (-1), **DEX** 16 (+3), **CON** 12 (+1), **INT** 10 (0), **WIS** 16 (+3), **CHA** 14 (+2)
 *   **Senses**: darkvision 60 ft., passive Perception 13
 *   **Languages**: Duende (Goblin), Common
-*   **Challenge**: 1/2 (100 XP)
+*   **Challenge**: 1/4 (50 XP)
 *   **Traits**:
     *   *Hears the Score*: Cannot be surprised while in Aten. Knows the direction of every creature making noise within 300 feet.
     *   *Hide in the Music*: Can take the Hide action as a bonus action while in a noisy area.
@@ -1065,7 +1065,7 @@
 *   **STR** 14 (+2), **DEX** 15 (+2), **CON** 12 (+1), **INT** 11 (+0), **WIS** 13 (+1), **CHA** 10 (+0)
 *   **Senses**: passive Perception 11
 *   **Languages**: Vogel (Balikchi)
-*   **Challenge**: 1 (200 XP)
+*   **Challenge**: 1/4 (50 XP)
 *   **Traits**:
     *   *Hold Breath*: Can hold its breath for 1 hour.
     *   *Pearl Diver*: Advantage on Perception checks underwater.
@@ -1095,7 +1095,7 @@
 *   **STR** 12 (+1), **DEX** 12 (+1), **CON** 14 (+2), **INT** 15 (+2), **WIS** 18 (+4), **CHA** 14 (+2)
 *   **Senses**: passive Perception 14
 *   **Languages**: Vogel (all five dialects)
-*   **Challenge**: 5 (1,800 XP)
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Old Light*: Carries a Keeper relic that sheds bright light 30 feet. Aberrations and Observers in that light have disadvantage on attack rolls.
     *   *Spellcasting*: Wisdom-based (DC 15). At will: *light*, *guidance*; 3/day: *cure wounds*, *daylight*, *protection from evil and good*; 1/day: *banishment*.
@@ -1148,7 +1148,7 @@
 *   **STR** 16 (+3), **DEX** 16 (+3), **CON** 14 (+2), **INT** 3 (-4), **WIS** 13 (+1), **CHA** 6 (-2)
 *   **Senses**: darkvision 60 ft., passive Perception 11
 *   **Languages**: —
-*   **Challenge**: 3 (700 XP)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Natural Invisibility*: The stalker is permanently *invisible*. *Faerie Fire*, *See Invisibility* or a *Lantern of Revealing* reveal it normally.
     *   *Pounce*: If it moves 20 feet toward a creature and hits with Claws, the target must succeed on a DC 13 Strength save or be knocked prone.
@@ -1170,7 +1170,7 @@
 *   **Condition Immunities**: Charmed, frightened
 *   **Senses**: blindsight 30 ft., darkvision 60 ft., passive Perception 11
 *   **Languages**: —
-*   **Challenge**: 5 (1,800 XP)
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Hive Body*: The host was once an ordinary animal. When it drops to 0 hit points, a *Swarm of Parasites* (use *Swarm of Insects*, poison damage) bursts out.
     *   *Sense Flesh*: Blindsight 30 ft. against warm-blooded creatures.
@@ -1192,7 +1192,7 @@
 *   **Saving Throws**: Int +11, Wis +9, Cha +12
 *   **Damage Immunities**: Psychic
 *   **Senses**: Truesight 120 ft.
-*   **Challenge**: 17
+*   **Challenge**: 13 (10,000 XP)
 *   **Languages**: all, telepathy 300 ft.
 *   **Traits**:
     *   *Five Faces*: The Everyman has five faces and takes five reactions per round (one per face). It cannot be surprised.
@@ -1213,7 +1213,7 @@
 *   **STR** 16 (+3), **DEX** 6 (-2), **CON** 14 (+2), **INT** 12 (+1), **WIS** 16 (+3), **CHA** 14 (+2)
 *   **Senses**: passive Perception 13
 *   **Languages**: Zhuado (mostly body language)
-*   **Challenge**: 1 (200 XP)
+*   **Challenge**: 1/4 (50 XP)
 *   **Traits**:
     *   *Pacifist*: A Zhuado never attacks first and never harms another Zhuado. It can still shove, grapple and protect.
     *   *Bond of Touch*: While touching another friendly creature, the Zhuado and that creature have advantage on Wisdom saves and on checks to help each other.
@@ -1312,7 +1312,7 @@
 *   **STR** 25 (+7), **DEX** 8 (-1), **CON** 12 (+1), **INT** 2 (-4), **WIS** 10 (+0), **CHA** 5 (-3)
 *   **Senses**: passive Perception 10
 *   **Languages**: —
-*   **Challenge**: 11 (7,200 XP)
+*   **Challenge**: 8 (3,900 XP)
 *   **Traits**:
     *   *Herd Champion*: Males fight fierce battles in the mating season; the victor gores open the neck of the loser with its sharpened horn.
 *   **Actions**:
@@ -1394,7 +1394,7 @@
 *   **STR** 20 (+5), **DEX** 10 (+0), **CON** 18 (+4), **INT** 3 (-4), **WIS** 11 (+0), **CHA** 6 (-2)
 *   **Senses**: passive Perception 10
 *   **Languages**: —
-*   **Challenge**: 5 (1,800 XP)
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Herbivore*: A towering penguin of the liverwort jungles; it attacks only when threatened.
 *   **Actions**:
@@ -1426,7 +1426,7 @@
 *   **Damage Immunities**: Cold
 *   **Senses**: darkvision 120 ft., passive Perception 12
 *   **Languages**: —
-*   **Challenge**: 3 (700 XP)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Two Forms*: As an action the Ningen switches between a pale legged land form and a fish-tailed sea form. Nobody knows what they want.
     *   *Ice Blending*: Invisible on the Ice Wall while motionless.
@@ -1444,3 +1444,20 @@
 *   **Challenge**: 0 (10 XP)
 *   **Actions**:
     *   *Ink Claw*: +5 to hit, 1 piercing damage; the target is marked with permanent coloured ink. A domesticated breed used for tattooing across the archipelago.
+---
+
+# Appendix: Encounters for Levels 5–12
+
+The Challenge Ratings in this manual were checked against the *Dungeon Master's Guide* method (hit points and AC for defence, damage per round and attack bonus or save DC for offence). Use this table to pick foes for the White Moon arc (Story Bible, Chapters 30–41) and the Atlas Gazetteer.
+
+| CR | Use | Creatures |
+| :--- | :--- | :--- |
+| **1/8–1** | Minions, guards, wildlife (use in groups of 4–8) | Balikchi Diver (1/4), Goblin Corsair of Aten (Duende Scout) (1/4), Leprechaun Hoarder (1/4), Orc-Brownie Bird-Rider (1/4), Panotti (Ear Men) (1/4), Saurian Warrior (1/4), Zhuado (Geminia) (1/4), Cynocephalus of the Pescadores (Pitatia) (1/2), Defective Clone (1/2), Gnome Miner-Tinkerer (1/2), Mayara Cave-Seeker (1/2), Maze-Swine (1/2), Noshyvollo Lizard-Breeder (1/2), Venusian Carnivorous Plant (1/2), Atlantean Battle Mage (1), Hobgoblin Mercenary (1), Mechanical Siren (1), Mutated Predator (Irradiated Wastes) (1), Ningen (Terra Form / Aqua Form) (1), Observer (Grey Keeper) (1), Ophirian Merchant Prince (1), Pilzlander Grenadier (Neo-Prussian) (1), Sasquatch / Yeti (1), Ysianesian Unseen Stalker (1) |
+| **2–3** | Standard foes for levels 5–6; elites for groups | Argentum Fast Scout (2), Bamboo Monkey King (Lemuria/Mu) (2), Bogb'bo Midge-Herder (Avalons) (2), Chorus Swarm (2), Chupacabra (2), Gemini Doppelganger (2), Gewirrbeastie (2), Gyungechus (Antillia) (2), Rapa Nuian Attack Dolphin (2), Tarshish Mariner (2), Void Shadow (2), Vril-Mutated Thug (2), Xenonesian Raider Seal (Alpha Male) (2), Zhenkilashi Corsair (2), Amazon Queen's Guard (3), Antillian Parasite Host (3), Apex Raptor (3), Avalonian Knight (3), Black Sun Occultist (Neuenschwabenland) (3), Blemmye Bruta (Xenonesia) (3), Boreal Guard Soldier (3), Buzavchi Lightkeeper (3), Choban Horde Rider (3), Clockwork Assassin (3), Eizvelugi (Arthornia) (3), Elite Simulacrum (3), Giant Scorpion (Scorpion Desert) (3), Temple Foo-Dog Statue (3), Thulean Grey Bear (3), Tigaraglan Lizard Guard (3) |
+| **4–6** | Standard foes for levels 7–9; bosses for levels 5–6 | Anubian Guard (Jackal) (4), Astral Monk (4), Horus Winged Guard (4), Martian Warlord (4), Sentinel (Giant Penguin of the Sentinel's Gate) (4), Sun Phoenix (4), Barbaric Blemmye (5), Terror Mammoth (5), Damping Spire Warden (6), Falcon Golem (6), Mu Stone Warrior (6), Saturnian Crystal Golem (6), Tigre del Glaciar (Tiger's Gate) (6) |
+| **7–9** | Bosses for levels 7–9; standard foes for levels 10–12 | Ancestor Giant (The Tall Whites) (7), Atlantean Water Titan (7), Gravitational Guardian of the Monad (7), Mnevian Mimic-Grove (7), Sky Whale (7), Supremosaurus (Apisia) (8), Celestial Kraken (Gaseous) (9), Frost Worm Queen (Serpent's Gate) (9), Living Moai (Sentinel) (9) |
+| **10–13** | Bosses for levels 10–12 and the climax of the White Moon arc | Abyssal Kraken (10), Moaiman (Rapa Nuian Warlord) (10), Leviathan (Leviathan's Gate) (11), Storm Dragon (Asgardia/Valhalla) (11), The Everyman (Avatar of the Age-Spirit) (13), Titanic Treant (13) |
+
+*   **Rule of thumb**: for four characters of level L, a single foe of CR L+2 or L+3 is a hard boss fight; two to four foes of CR L−2 are a standard encounter.
+*   **Non-combatants**: the Tattoo Lizard (CR 0) and the Zhuado (CR 1/4, pacifist) are not meant as enemies.
+*   **Gate guardians**: the four gate creatures (Sentinel, Frost Worm Queen, Leviathan, Tigre del Glaciar) can always be bypassed without a fight (Story Bible, Chapter 2).
