@@ -334,11 +334,11 @@
     *   *Vibro-Blade*: +7 to hit, 2d8+3 slashing damage.
 
 ### **Venusian Carnivorous Plant**
-*Large plant, unaligned*
+*Gargantuan plant, unaligned*
 *   **Armor Class**: 13 (Natural Armor)
-*   **Hit Points**: 68 (8d10 + 24)
+*   **Hit Points**: 70 (4d20 + 28)
 *   **Speed**: 10 ft.
-*   **STR** 18 (+4), **DEX** 6 (-2), **CON** 16 (+3), **INT** 3 (-4), **WIS** 10 (+0), **CHA** 4 (-3)
+*   **STR** 18 (+4), **DEX** 6 (-2), **CON** 24 (+7), **INT** 3 (-4), **WIS** 10 (+0), **CHA** 4 (-3)
 *   **Senses**: blindsight 60 ft., passive Perception 10
 *   **Languages**: —
 *   **Challenge**: 3 (700 XP)
@@ -447,9 +447,9 @@
 ### **Sky Whale**
 *Gargantuan beast, unaligned*
 *   **Armor Class**: 14 (Blubber)
-*   **Hit Points**: 201 (13d20 + 65)
+*   **Hit Points**: 200 (16d20 + 32)
 *   **Speed**: 10 ft., fly 60 ft.
-*   **STR** 24 (+7), **DEX** 8 (-1), **CON** 20 (+5), **INT** 6 (-2), **WIS** 14 (+2), **CHA** 10 (+0)
+*   **STR** 24 (+7), **DEX** 8 (-1), **CON** 15 (+2), **INT** 6 (-2), **WIS** 14 (+2), **CHA** 10 (+0)
 *   **Senses**: blindsight 120 ft., passive Perception 12
 *   **Languages**: —
 *   **Challenge**: 9 (5,000 XP)
@@ -869,9 +869,9 @@
 ### **Elite Simulacrum**
 *Medium humanoid, lawful evil*
 *   **Armor Class**: 16
-*   **Hit Points**: 82 (11d8 + 33)
+*   **Hit Points**: 80 (7d8 + 49)
 *   **Speed**: 30 ft.
-*   **STR** 16 (+3), **DEX** 16 (+3), **CON** 16 (+3), **INT** 14 (+2), **WIS** 12 (+1), **CHA** 14 (+2)
+*   **STR** 16 (+3), **DEX** 16 (+3), **CON** 24 (+7), **INT** 14 (+2), **WIS** 12 (+1), **CHA** 14 (+2)
 *   **Senses**: passive Perception 11
 *   **Languages**: Common
 *   **Challenge**: 6 (2,300 XP)

@@ -334,11 +334,11 @@
     *   *Lama Vibrante*: +7 al tiro per colpire, 2d8+3 danni taglienti.
 
 ### **Pianta Carnivora Venusiana**
-*Pianta grande, senza allineamento*
+*Pianta mastodontica, senza allineamento*
 *   **Classe Armatura**: 13 (Ar. Naturale)
-*   **Punti Ferita**: 68 (8d10 + 24)
+*   **Punti Ferita**: 70 (4d20 + 28)
 *   **Velocità**: 3 m
-*   **FOR** 18 (+4), **DES** 6 (-2), **COS** 16 (+3), **INT** 3 (-4), **SAG** 10 (+0), **CAR** 4 (-3)
+*   **FOR** 18 (+4), **DES** 6 (-2), **COS** 24 (+7), **INT** 3 (-4), **SAG** 10 (+0), **CAR** 4 (-3)
 *   **Sensi**: vista cieca 18 m, Percezione passiva 10
 *   **Linguaggi**: —
 *   **Grado di Sfida**: 3 (700 PE)
@@ -447,9 +447,9 @@
 ### **Balena del Cielo**
 *Bestia mastodontica, senza allineamento*
 *   **Classe Armatura**: 14 (Grasso)
-*   **Punti Ferita**: 201 (13d20 + 65)
+*   **Punti Ferita**: 200 (16d20 + 32)
 *   **Velocità**: 3 m, volare 18 m
-*   **FOR** 24 (+7), **DES** 8 (-1), **COS** 20 (+5), **INT** 6 (-2), **SAG** 14 (+2), **CAR** 10 (+0)
+*   **FOR** 24 (+7), **DES** 8 (-1), **COS** 15 (+2), **INT** 6 (-2), **SAG** 14 (+2), **CAR** 10 (+0)
 *   **Sensi**: vista cieca 36 m, Percezione passiva 12
 *   **Linguaggi**: —
 *   **Grado di Sfida**: 9 (5.000 PE)
@@ -869,9 +869,9 @@
 ### **Simulacro d'Élite**
 *Umanoide medio, legale malvagio*
 *   **Classe Armatura**: 16
-*   **Punti Ferita**: 82 (11d8 + 33)
+*   **Punti Ferita**: 80 (7d8 + 49)
 *   **Velocità**: 9 m
-*   **FOR** 16 (+3), **DES** 16 (+3), **COS** 16 (+3), **INT** 14 (+2), **SAG** 12 (+1), **CAR** 14 (+2)
+*   **FOR** 16 (+3), **DES** 16 (+3), **COS** 24 (+7), **INT** 14 (+2), **SAG** 12 (+1), **CAR** 14 (+2)
 *   **Sensi**: Percezione passiva 11
 *   **Linguaggi**: Comune
 *   **Grado di Sfida**: 6 (2.300 PE)
