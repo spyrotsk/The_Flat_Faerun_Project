@@ -9,6 +9,9 @@
 *   **Hit Points**: 45 (6d8 + 18)
 *   **Speed**: 40 ft.
 *   **STR** 14 (+2), **DEX** 18 (+4), **CON** 16 (+3), **INT** 10 (0), **WIS** 10 (0), **CHA** 1 (-5)
+*   **Senses**: darkvision 60 ft., passive Perception 10
+*   **Languages**: understands Common but can't speak
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Steam Burst*: Can dash as a bonus action (recharges on 5-6).
     *   *Self-Destruct*: Upon death, explodes dealing 3d6 fire damage in a 10-foot radius.
@@ -19,6 +22,11 @@
 *Medium humanoid, chaotic neutral*
 *   **Armor Class**: 13 (Leathery Skin)
 *   **Hit Points**: 60 (8d8 + 24)
+*   **Speed**: 30 ft.
+*   **STR** 16 (+3), **DEX** 12 (+1), **CON** 16 (+3), **INT** 7 (-2), **WIS** 10 (+0), **CHA** 8 (-1)
+*   **Senses**: passive Perception 10
+*   **Languages**: Common
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Vril Madness*: Immune to fear/charm. Advantage on STR checks.
 *   **Actions**:
@@ -34,6 +42,10 @@
 *   **Armor Class**: 14 (Natural Armor)
 *   **Hit Points**: 130 (12d12 + 50)
 *   **Speed**: 40 ft.
+*   **STR** 24 (+7), **DEX** 9 (-1), **CON** 21 (+5), **INT** 3 (-4), **WIS** 11 (+0), **CHA** 6 (-2)
+*   **Senses**: passive Perception 10
+*   **Languages**: —
+*   **Challenge**: 8 (3,900 XP)
 *   **Actions**:
     *   *Gore*: +10 to hit, 4d8+7 piercing damage. Target must succeed on a DC 18 STR save or be knocked prone.
     *   *Trample*: 4d10+7 bludgeoning damage to prone targets.
@@ -42,7 +54,12 @@
 *Large giant, lawful neutral*
 *   **Armor Class**: 18 (Gold Plate)
 *   **Hit Points**: 150 (12d10 + 60)
+*   **Speed**: 40 ft.
+*   **STR** 21 (+5), **DEX** 12 (+1), **CON** 20 (+5), **INT** 18 (+4), **WIS** 15 (+2), **CHA** 16 (+3)
 *   **INT**: 18 (+4) | **CHA**: 16 (+3)
+*   **Senses**: truesight 30 ft., passive Perception 12
+*   **Languages**: Common, Giant, telepathy 60 ft.
+*   **Challenge**: 9 (5,000 XP)
 *   **Traits**:
     *   *Psychic Presence*: Creatures within 30 feet must succeed on a DC 15 WIS save or be Charmed (Subjugated).
 *   **Actions**:
@@ -53,6 +70,10 @@
 *   **Armor Class**: 18 (Natural Armor)
 *   **Hit Points**: 180 (15d12 + 75)
 *   **Speed**: 40 ft., fly 80 ft.
+*   **STR** 23 (+6), **DEX** 12 (+1), **CON** 21 (+5), **INT** 14 (+2), **WIS** 13 (+1), **CHA** 17 (+3)
+*   **Senses**: blindsight 30 ft., darkvision 120 ft., passive Perception 11
+*   **Languages**: Common, Draconic
+*   **Challenge**: 11 (7,200 XP)
 *   **Actions**:
     *   *Lightning Breath*: 60-foot line, 8d8 lightning damage (DC 17 DEX save for half).
     *   *Wing Beat*: All creatures within 15 feet take 2d8 thunder damage and fall prone.
@@ -63,6 +84,9 @@
 *   **Hit Points**: 76 (9d10 + 27)
 *   **Speed**: 20 ft., swim 50 ft.
 *   **STR** 18 (+4), **DEX** 10 (0), **CON** 16 (+3), **INT** 3 (-4), **WIS** 14 (+2), **CHA** 5 (-3)
+*   **Senses**: passive Perception 12
+*   **Languages**: —
+*   **Challenge**: 4 (1,100 XP)
 *   **Traits**:
     *   *Standing Watch*: While motionless, a Sentinel is indistinguishable from a statue of ice and has advantage on Perception checks. Sentinels stand 2.5 metres tall, at regular intervals along the ponds.
     *   *Coordinated Defence*: When a creature within 60 feet disrupts the line (attacks, runs, or crosses it without the Senti ritual), every Sentinel within 120 feet acts on initiative count 20 and has advantage on its first attack against that creature.
@@ -77,6 +101,10 @@
 *   **Armor Class**: 16 (Natural Armor)
 *   **Hit Points**: 195 (15d20 + 38)
 *   **Speed**: 40 ft., burrow 30 ft.
+*   **STR** 24 (+7), **DEX** 8 (-1), **CON** 16 (+3), **INT** 3 (-4), **WIS** 12 (+1), **CHA** 5 (-3)
+*   **Senses**: blindsight 60 ft., tremorsense 60 ft., passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 12 (8,400 XP)
 *   **Traits**:
     *   *Thermal Blindness*: The Queen has blindsight 60 ft. but is otherwise blind. If targeted by a fire spell of 3rd level or higher (like *Fireball* or *Wall of Fire*) or an active fire magic item (like a *Flame Tongue* or *Wand of Fireballs*) within 60 feet, her thermal senses are overwhelmed, giving her disadvantage on all attack rolls until the end of her next turn.
     *   *Tunneler*: Can burrow through solid ice, leaving a 10-foot-diameter tunnel.
@@ -89,6 +117,10 @@
 *   **Armor Class**: 17 (Armoured Hide)
 *   **Hit Points**: 220 (16d20 + 52)
 *   **Speed**: Swim 80 ft.
+*   **STR** 26 (+8), **DEX** 8 (-1), **CON** 16 (+3), **INT** 3 (-4), **WIS** 12 (+1), **CHA** 6 (-2)
+*   **Senses**: blindsight 120 ft., passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 13 (10,000 XP)
 *   **Traits**:
     *   *Living Island*: An armoured whale carrying a miniature ecosystem on its body. It can smash through sea ice up to 10 feet thick as part of its movement.
     *   *Sonic Sensitivity*: If subjected to thunder damage (like *Shatter* or *Thunderwave*) or the blast of a *Horn of Blasting*, the Leviathan takes 1d10 extra psychic damage and must succeed on a DC 16 Wisdom save or be frightened of the source for 1 minute.
@@ -105,6 +137,9 @@
 *   **Hit Points**: 90 (12d10 + 24)
 *   **Speed**: 50 ft., swim 30 ft., burrow 20 ft. (ice and snow only)
 *   **STR** 20 (+5), **DEX** 16 (+3), **CON** 14 (+2), **INT** 3 (-4), **WIS** 14 (+2), **CHA** 6 (-2)
+*   **Senses**: darkvision 60 ft., passive Perception 12
+*   **Languages**: —
+*   **Challenge**: 6 (2,300 XP)
 *   **Traits**:
     *   *Ice Burial*: As a bonus action the tiger buries itself in ice or snow and is *invisible* until it attacks. *See Invisibility*, *Faerie Fire*, a *Gem of Seeing* or a *Lantern of Revealing* reveals it.
     *   *Skipping Leap*: It can leap out of water up to 30 feet horizontally as part of its movement.
@@ -124,6 +159,11 @@
 *Medium humanoid (lizardfolk), lawful evil*
 *   **Armor Class**: 15 (Natural Armor + Shield)
 *   **Hit Points**: 30 (4d8 + 12)
+*   **Speed**: 30 ft., swim 30 ft.
+*   **STR** 15 (+2), **DEX** 12 (+1), **CON** 16 (+3), **INT** 8 (-1), **WIS** 11 (+0), **CHA** 8 (-1)
+*   **Senses**: darkvision 60 ft., passive Perception 10
+*   **Languages**: Draconic
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Pack Tactics*: Advantage on attack rolls if an ally is within 5 feet of the target.
 *   **Actions**:
@@ -135,6 +175,10 @@
 *   **Armor Class**: 15
 *   **Hit Points**: 55 (6d10 + 20)
 *   **Speed**: 60 ft.
+*   **STR** 18 (+4), **DEX** 16 (+3), **CON** 15 (+2), **INT** 4 (-3), **WIS** 12 (+1), **CHA** 6 (-2)
+*   **Senses**: passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 3 (700 XP)
 *   **Actions**:
     *   *Multiattack*: One bite, two claws.
     *   *Claw*: +6 to hit, 1d8+4 slashing damage.
@@ -143,6 +187,11 @@
 *Large beast, unaligned*
 *   **Armor Class**: 15 (Natural Armor)
 *   **Hit Points**: 52 (7d10 + 14)
+*   **Speed**: 40 ft.
+*   **STR** 16 (+3), **DEX** 13 (+1), **CON** 15 (+2), **INT** 1 (-5), **WIS** 9 (-1), **CHA** 3 (-4)
+*   **Senses**: blindsight 60 ft., passive Perception 9
+*   **Languages**: —
+*   **Challenge**: 3 (700 XP)
 *   **Actions**:
     *   *Sting*: +5 to hit, 1d10+3 piercing damage + 4d6 poison damage (DC 12 CON save for half).
     *   *Grapple*: Pincers grab the target (DC 13 to escape).
@@ -150,7 +199,12 @@
 ### **Bamboo Monkey King (Lemuria/Mu)**
 *Medium fey, chaotic good*
 *   **Armor Class**: 16
-*   **Hit Points**: 40
+*   **Hit Points**: 40 (9d8)
+*   **Speed**: 40 ft., climb 40 ft.
+*   **STR** 14 (+2), **DEX** 18 (+4), **CON** 11 (+0), **INT** 13 (+1), **WIS** 15 (+2), **CHA** 16 (+3)
+*   **Senses**: darkvision 60 ft., passive Perception 12
+*   **Languages**: Common, Sylvan
+*   **Challenge**: 4 (1,100 XP)
 *   **Traits**:
     *   *Evasion*: Half damage on failed DEX save, no damage on success.
 *   **Actions**:
@@ -161,6 +215,11 @@
 *Medium humanoid, neutral*
 *   **Armor Class**: 12 (15 with Mage Armor)
 *   **Hit Points**: 45 (6d8 + 18)
+*   **Speed**: 30 ft., swim 40 ft.
+*   **STR** 10 (+0), **DEX** 14 (+2), **CON** 16 (+3), **INT** 17 (+3), **WIS** 13 (+1), **CHA** 11 (+0)
+*   **Senses**: passive Perception 11
+*   **Languages**: Common, Aquan
+*   **Challenge**: 4 (1,100 XP)
 *   **Traits**:
     *   *Amphibious*: Can breathe air and water.
 *   **Actions**:
@@ -176,6 +235,11 @@
 *Small aberration, lawful evil*
 *   **Armor Class**: 12 (15 with Psychic Shield)
 *   **Hit Points**: 25 (6d6 + 6)
+*   **Speed**: 30 ft.
+*   **STR** 8 (-1), **DEX** 14 (+2), **CON** 12 (+1), **INT** 18 (+4), **WIS** 16 (+3), **CHA** 10 (+0)
+*   **Senses**: darkvision 120 ft., passive Perception 13
+*   **Languages**: telepathy 120 ft.
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Telepathy*: 120 ft.
     *   *Phase Shift*: Can become invisible as a bonus action until it attacks.
@@ -185,8 +249,13 @@
 ### **Void Shadow**
 *Medium undead/aberration, chaotic evil*
 *   **Armor Class**: 14
-*   **Hit Points**: 40
+*   **Hit Points**: 40 (9d8)
+*   **Speed**: 40 ft., fly 40 ft. (hover)
+*   **STR** 6 (-2), **DEX** 16 (+3), **CON** 11 (+0), **INT** 10 (+0), **WIS** 12 (+1), **CHA** 14 (+2)
 *   **Resistances**: Non-magical physical damage.
+*   **Senses**: darkvision 120 ft., passive Perception 11
+*   **Languages**: understands the languages it knew in life
+*   **Challenge**: 3 (700 XP)
 *   **Actions**:
     *   *Life Drain*: +5 to hit, 2d6 necrotic damage. Attacker recovers HP equal to half damage dealt.
 
@@ -199,6 +268,11 @@
 *Medium humanoid, lawful neutral*
 *   **Armor Class**: 17 (Gold-infused scale mail)
 *   **Hit Points**: 52 (8d8 + 16)
+*   **Speed**: 30 ft.
+*   **STR** 16 (+3), **DEX** 13 (+1), **CON** 14 (+2), **INT** 10 (+0), **WIS** 14 (+2), **CHA** 9 (-1)
+*   **Senses**: darkvision 60 ft., passive Perception 12
+*   **Languages**: Common, Ancient Egyptian
+*   **Challenge**: 4 (1,100 XP)
 *   **Traits**:
     *   *Eternal Loyalty*: Immune to fear/charm while seeing a commander.
     *   *Soul Sight*: Sees invisible creatures up to 60 feet.
@@ -210,6 +284,11 @@
 *Large elemental, neutral good*
 *   **Armor Class**: 16
 *   **Hit Points**: 90 (10d10 + 35)
+*   **Speed**: 20 ft., fly 90 ft.
+*   **STR** 14 (+2), **DEX** 18 (+4), **CON** 16 (+3), **INT** 10 (+0), **WIS** 15 (+2), **CHA** 14 (+2)
+*   **Senses**: darkvision 60 ft., passive Perception 12
+*   **Languages**: understands Celestial but can't speak
+*   **Challenge**: 6 (2,300 XP)
 *   **Traits**:
     *   *Rebirth*: Explodes upon death (4d6 fire, 20ft radius) leaving an egg. Hatches in 1d4 days.
 *   **Actions**:
@@ -224,6 +303,11 @@
 *Medium monstrosity, chaotic neutral*
 *   **Armor Class**: 14
 *   **Hit Points**: 50 (8d8 + 14)
+*   **Speed**: 30 ft.
+*   **STR** 11 (+0), **DEX** 16 (+3), **CON** 14 (+2), **INT** 11 (+0), **WIS** 12 (+1), **CHA** 14 (+2)
+*   **Senses**: darkvision 60 ft., passive Perception 11
+*   **Languages**: Common
+*   **Challenge**: 4 (1,100 XP)
 *   **Traits**:
     *   *Perfect Reflection*: Can take the exact stats (STR/DEX/CON) of a humanoid it has grabbed.
 *   **Actions**:
@@ -238,6 +322,11 @@
 *Medium humanoid, lawful evil*
 *   **Armor Class**: 18 (Powered Armor)
 *   **Hit Points**: 85 (10d8 + 40)
+*   **Speed**: 30 ft.
+*   **STR** 18 (+4), **DEX** 14 (+2), **CON** 18 (+4), **INT** 12 (+1), **WIS** 12 (+1), **CHA** 14 (+2)
+*   **Senses**: passive Perception 11
+*   **Languages**: Common, Martian
+*   **Challenge**: 7 (2,900 XP)
 *   **Traits**:
     *   *Red Fury*: Advantage on melee attacks if below 50% HP.
 *   **Actions**:
@@ -247,7 +336,12 @@
 ### **Venusian Carnivorous Plant**
 *Large plant, unaligned*
 *   **Armor Class**: 13 (Natural Armor)
-*   **Hit Points**: 70
+*   **Hit Points**: 68 (8d10 + 24)
+*   **Speed**: 10 ft.
+*   **STR** 18 (+4), **DEX** 6 (-2), **CON** 16 (+3), **INT** 3 (-4), **WIS** 10 (+0), **CHA** 4 (-3)
+*   **Senses**: blindsight 60 ft., passive Perception 10
+*   **Languages**: —
+*   **Challenge**: 3 (700 XP)
 *   **Actions**:
     *   *Ensnare*: Roots grab creatures in a 20-foot radius. DC 14 STR save to escape.
     *   *Digest*: Grappled creature takes 2d6 acid damage at the start of its turn.
@@ -261,6 +355,11 @@
 *Large giant, chaotic good*
 *   **Armor Class**: 13 (Thick Fur)
 *   **Hit Points**: 65 (6d12 + 25)
+*   **Speed**: 40 ft., climb 30 ft.
+*   **STR** 19 (+4), **DEX** 12 (+1), **CON** 17 (+3), **INT** 8 (-1), **WIS** 13 (+1), **CHA** 7 (-2)
+*   **Senses**: darkvision 60 ft., passive Perception 11
+*   **Languages**: Giant
+*   **Challenge**: 4 (1,100 XP)
 *   **Traits**:
     *   *Snow Camouflage*: Advantage on Stealth in snowy terrain.
 *   **Actions**:
@@ -276,6 +375,11 @@
 *Medium humanoid, lawful neutral*
 *   **Armor Class**: 16 (Unarmored Defense)
 *   **Hit Points**: 65 (10d8 + 20)
+*   **Speed**: 40 ft.
+*   **STR** 18 (+4), **DEX** 16 (+3), **CON** 14 (+2), **INT** 10 (+0), **WIS** 15 (+2), **CHA** 11 (+0)
+*   **Senses**: passive Perception 12
+*   **Languages**: Common, Sylvan
+*   **Challenge**: 5 (1,800 XP)
 *   **Traits**:
     *   *Jungle Walk*: Difficult terrain costs no extra movement.
 *   **Actions**:
@@ -292,6 +396,10 @@
 *   **Armor Class**: 20 (Crystalline Skin)
 *   **Hit Points**: 120 (10d10 + 60)
 *   **Speed**: 20 ft.
+*   **STR** 22 (+6), **DEX** 7 (-2), **CON** 22 (+6), **INT** 3 (-4), **WIS** 10 (+0), **CHA** 1 (-5)
+*   **Senses**: darkvision 60 ft., passive Perception 10
+*   **Languages**: understands its creator's languages
+*   **Challenge**: 8 (3,900 XP)
 *   **Traits**:
     *   *Gravity Well*: Creatures within 10 feet spend 2 feet of movement for every 1 foot moved.
 *   **Actions**:
@@ -306,6 +414,11 @@
 *Medium humanoid (human), chaotic evil*
 *   **Armor Class**: 12 (15 with Mage Armor)
 *   **Hit Points**: 40 (9d8)
+*   **Speed**: 30 ft.
+*   **STR** 9 (-1), **DEX** 14 (+2), **CON** 11 (+0), **INT** 18 (+4), **WIS** 13 (+1), **CHA** 14 (+2)
+*   **Senses**: passive Perception 11
+*   **Languages**: Common, German, Abyssal
+*   **Challenge**: 5 (1,800 XP)
 *   **Traits**:
     *   *Vril Manipulation*: Can reroll 1s on spell damage dice.
     *   *Gatekeeper's Pass*: Moves freely among the Sentinels of the Sentinel's Gate.
@@ -322,6 +435,11 @@
 *Gargantuan monstrosity, chaotic evil*
 *   **Armor Class**: 17 (Natural Armor)
 *   **Hit Points**: 250 (18d20 + 70)
+*   **Speed**: 20 ft., swim 60 ft.
+*   **STR** 28 (+9), **DEX** 10 (+0), **CON** 22 (+6), **INT** 16 (+3), **WIS** 14 (+2), **CHA** 18 (+4)
+*   **Senses**: truesight 120 ft., passive Perception 12
+*   **Languages**: understands Abyssal, Common and Primordial but can't speak
+*   **Challenge**: 14 (11,500 XP)
 *   **Actions**:
     *   *Tentacle*: +12 to hit, 3d10+8 bludgeoning damage. Target is grappled and restrained.
     *   *Ink Cloud*: 60-foot radius of darkness.
@@ -329,7 +447,12 @@
 ### **Sky Whale**
 *Gargantuan beast, unaligned*
 *   **Armor Class**: 14 (Blubber)
-*   **Hit Points**: 200
+*   **Hit Points**: 201 (13d20 + 65)
+*   **Speed**: 10 ft., fly 60 ft.
+*   **STR** 24 (+7), **DEX** 8 (-1), **CON** 20 (+5), **INT** 6 (-2), **WIS** 14 (+2), **CHA** 10 (+0)
+*   **Senses**: blindsight 120 ft., passive Perception 12
+*   **Languages**: —
+*   **Challenge**: 9 (5,000 XP)
 *   **Traits**:
     *   *Air Breather*: Can fly at a speed of 60 ft.
 *   **Actions**:
@@ -346,6 +469,10 @@
 *   **Armor Class**: 15 (Bone Plate)
 *   **Hit Points**: 68 (8d10 + 24)
 *   **Speed**: 30 ft.
+*   **STR** 19 (+4), **DEX** 10 (+0), **CON** 17 (+3), **INT** 10 (+0), **WIS** 12 (+1), **CHA** 9 (-1)
+*   **Senses**: passive Perception 11
+*   **Languages**: Common, Blemmye
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Headless*: Cannot be decapitated; immune to effects that require a head (vorpal decapitation, the *Brain-Eater* of a mind flayer). A bone plate protects its vital organs.
     *   *Face on the Chest*: The first time a creature sees a Blemmye it must succeed on a DC 12 Wisdom save or be frightened until the end of its next turn. Blemmye find this rude.
@@ -358,6 +485,11 @@
 *Small humanoid, chaotic neutral*
 *   **Armor Class**: 12
 *   **Hit Points**: 20 (4d6 + 6)
+*   **Speed**: 25 ft., fly 30 ft.
+*   **STR** 8 (-1), **DEX** 15 (+2), **CON** 12 (+1), **INT** 10 (+0), **WIS** 14 (+2), **CHA** 9 (-1)
+*   **Senses**: blindsight 30 ft., passive Perception 12
+*   **Languages**: Common
+*   **Challenge**: 1/4 (50 XP)
 *   **Traits**:
     *   *Sensitive Hearing*: Advantage on WIS (Perception) based on hearing. Vulnerable to thunder damage.
     *   *Ear Flight*: Can fly at 30 ft. using ears as wings.
@@ -369,6 +501,10 @@
 *   **Armor Class**: 13
 *   **Hit Points**: 27 (5d8 + 5)
 *   **Speed**: 30 ft., climb 30 ft.
+*   **STR** 15 (+2), **DEX** 14 (+2), **CON** 12 (+1), **INT** 5 (-3), **WIS** 12 (+1), **CHA** 6 (-2)
+*   **Senses**: passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 1/2 (100 XP)
 *   **Traits**:
     *   *Mimic*: A large bipedal lemur that copies human habits: it wears stolen clothes, builds poor copies of houses, and can make noises that sound like Portuguese words. It can join simple building tasks.
     *   *Keen Smell*: Advantage on Wisdom (Perception) checks based on smell.
@@ -386,6 +522,10 @@
 *   **Armor Class**: 14
 *   **Hit Points**: 27 (6d6 + 6)
 *   **Speed**: 30 ft.
+*   **STR** 8 (-1), **DEX** 16 (+3), **CON** 12 (+1), **INT** 13 (+1), **WIS** 14 (+2), **CHA** 15 (+2)
+*   **Senses**: darkvision 60 ft., passive Perception 12
+*   **Languages**: Duende (Leprechaun)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Gold Sense*: Knows the direction of any gold within 120 feet.
     *   *Giant Rat Companion*: Is usually accompanied by a giant rat (use *Giant Rat* with 14 hp) that obeys its commands.
@@ -399,6 +539,10 @@
 *   **Armor Class**: 13 (Hide)
 *   **Hit Points**: 33 (6d8 + 6)
 *   **Speed**: 40 ft. (60 ft. mounted)
+*   **STR** 16 (+3), **DEX** 15 (+2), **CON** 13 (+1), **INT** 9 (-1), **WIS** 12 (+1), **CHA** 9 (-1)
+*   **Senses**: darkvision 60 ft., passive Perception 11
+*   **Languages**: Duende (Orc-Brownie)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Fastest of Duendekind*: Can take the Dash action as a bonus action.
     *   *Bird Mount*: Nomadic "Orcs" ride large domesticated flightless birds (use *Axe Beak*); settled "Brownies" farm the river valleys.
@@ -410,6 +554,11 @@
 *Small humanoid (duende), neutral*
 *   **Armor Class**: 14 (Leather Apron)
 *   **Hit Points**: 22 (5d6 + 5)
+*   **Speed**: 25 ft.
+*   **STR** 12 (+1), **DEX** 14 (+2), **CON** 13 (+1), **INT** 15 (+2), **WIS** 11 (+0), **CHA** 10 (+0)
+*   **Senses**: passive Perception 10
+*   **Languages**: Duende (Gnomish), Common
+*   **Challenge**: 1/2 (100 XP)
 *   **Traits**:
     *   *Earth Mound Dweller*: Darkvision 60 ft.; advantage on checks to find tunnels, veins and hidden doors.
 *   **Actions**:
@@ -420,6 +569,11 @@
 *Medium humanoid, lawful evil*
 *   **Armor Class**: 18 (Chain Mail + Shield)
 *   **Hit Points**: 35 (5d8 + 10)
+*   **Speed**: 30 ft.
+*   **STR** 16 (+3), **DEX** 12 (+1), **CON** 14 (+2), **INT** 10 (+0), **WIS** 10 (+0), **CHA** 9 (-1)
+*   **Senses**: darkvision 60 ft., passive Perception 10
+*   **Languages**: Duende (Hobgoblin), Common
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Martial Advantage*: Deals extra 2d6 damage if an ally is within 5 feet of the target.
 *   **Actions**:
@@ -434,6 +588,11 @@
 *Medium humanoid (human), neutral good*
 *   **Armor Class**: 12 (Lizard-hide)
 *   **Hit Points**: 33 (6d8 + 6)
+*   **Speed**: 30 ft.
+*   **STR** 12 (+1), **DEX** 13 (+1), **CON** 12 (+1), **INT** 12 (+1), **WIS** 15 (+2), **CHA** 11 (+0)
+*   **Senses**: passive Perception 12
+*   **Languages**: Noshyvollo, Common
+*   **Challenge**: 1/2 (100 XP)
 *   **Traits**:
     *   *Lizard Handler*: Advantage on Wisdom (Animal Handling) checks with reptiles; is accompanied by a trained lizard (use *Giant Lizard*).
 *   **Actions**:
@@ -444,6 +603,11 @@
 *Medium humanoid (human), chaotic neutral*
 *   **Armor Class**: 14 (Lizard-scale Jerkin)
 *   **Hit Points**: 38 (7d8 + 7)
+*   **Speed**: 30 ft.
+*   **STR** 14 (+2), **DEX** 16 (+3), **CON** 12 (+1), **INT** 11 (+0), **WIS** 11 (+0), **CHA** 12 (+1)
+*   **Senses**: passive Perception 10
+*   **Languages**: Zhenkilashi, Noshyvollo, Common
+*   **Challenge**: 2 (450 XP)
 *   **Actions**:
     *   *Multiattack*: Two Dao attacks.
     *   *Dao*: +5 to hit, 1d8+3 slashing damage.
@@ -453,6 +617,11 @@
 *Medium humanoid (human), lawful neutral*
 *   **Armor Class**: 16 (Bred-scale Armour)
 *   **Hit Points**: 52 (8d8 + 16)
+*   **Speed**: 30 ft.
+*   **STR** 16 (+3), **DEX** 15 (+2), **CON** 14 (+2), **INT** 10 (+0), **WIS** 12 (+1), **CHA** 10 (+0)
+*   **Senses**: passive Perception 11
+*   **Languages**: Noshyvollo, Common
+*   **Challenge**: 3 (700 XP)
 *   **Actions**:
     *   *Glaive*: +6 to hit, 1d10+3 slashing damage.
     *   *Tattoo-Lizard Dart*: Ranged +6 to hit (30/90), 1d4+3 piercing damage; the target is marked with ink and cannot benefit from invisibility for 1 hour.
@@ -467,6 +636,11 @@
 *Medium humanoid, lawful neutral*
 *   **Armor Class**: 16 (Unarmored Defense)
 *   **Hit Points**: 55 (10d8 + 10)
+*   **Speed**: 45 ft.
+*   **STR** 12 (+1), **DEX** 18 (+4), **CON** 14 (+2), **INT** 12 (+1), **WIS** 18 (+4), **CHA** 12 (+1)
+*   **Senses**: passive Perception 14
+*   **Languages**: Common, telepathy 30 ft.
+*   **Challenge**: 5 (1,800 XP)
 *   **Traits**:
     *   *Mind Shield*: Resistant to psychic damage.
 *   **Actions**:
@@ -477,6 +651,11 @@
 *Large construct, lawful neutral*
 *   **Armor Class**: 17 (Natural Armor)
 *   **Hit Points**: 85 (10d10 + 30)
+*   **Speed**: 40 ft.
+*   **STR** 19 (+4), **DEX** 12 (+1), **CON** 18 (+4), **INT** 6 (-2), **WIS** 14 (+2), **CHA** 8 (-1)
+*   **Senses**: darkvision 60 ft., passive Perception 12
+*   **Languages**: understands Common but can't speak
+*   **Challenge**: 5 (1,800 XP)
 *   **Actions**:
     *   *Roar of Judgment*: 30-foot cone. DC 15 WIS save or frightened.
     *   *Bite*: +7 to hit, 2d8+4 piercing damage.
@@ -490,6 +669,11 @@
 *Medium humanoid, neutral evil*
 *   **Armor Class**: 12 (Fine Clothes)
 *   **Hit Points**: 40 (9d8)
+*   **Speed**: 30 ft.
+*   **STR** 10 (+0), **DEX** 15 (+2), **CON** 12 (+1), **INT** 16 (+3), **WIS** 14 (+2), **CHA** 18 (+4)
+*   **Senses**: passive Perception 12
+*   **Languages**: Common plus any three languages
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Bribery*: Bonus action to offer gold. DC 14 WIS save or attack another target.
 *   **Actions**:
@@ -499,6 +683,11 @@
 *Medium humanoid, lawful neutral*
 *   **Armor Class**: 16 (Chain Mail)
 *   **Hit Points**: 50 (8d8 + 14)
+*   **Speed**: 30 ft., swim 30 ft.
+*   **STR** 16 (+3), **DEX** 13 (+1), **CON** 14 (+2), **INT** 10 (+0), **WIS** 12 (+1), **CHA** 10 (+0)
+*   **Senses**: passive Perception 11
+*   **Languages**: Common
+*   **Challenge**: 2 (450 XP)
 *   **Actions**:
     *   *Boarding Pike*: +5 to hit, 1d10+3 piercing damage. Reach 10 ft.
     *   *Net*: Ranged +5 to hit, target is restrained.
@@ -512,6 +701,11 @@
 *Gargantuan plant, neutral*
 *   **Armor Class**: 18 (Bark)
 *   **Hit Points**: 300 (20d20 + 100)
+*   **Speed**: 30 ft.
+*   **STR** 27 (+8), **DEX** 6 (-2), **CON** 22 (+6), **INT** 12 (+1), **WIS** 18 (+4), **CHA** 12 (+1)
+*   **Senses**: tremorsense 60 ft., passive Perception 14
+*   **Languages**: Druidic, Giant, Sylvan
+*   **Challenge**: 15 (13,000 XP)
 *   **Actions**:
     *   *Slam*: +14 to hit, 4d12+10 bludgeoning damage.
     *   *Animate Trees*: Animates two trees to fight alongside it.
@@ -519,7 +713,12 @@
 ### **Mutated Predator (Irradiated Wastes)**
 *Medium monstrosity, chaotic evil*
 *   **Armor Class**: 15
-*   **Hit Points**: 60
+*   **Hit Points**: 60 (8d8 + 24)
+*   **Speed**: 40 ft.
+*   **STR** 18 (+4), **DEX** 14 (+2), **CON** 16 (+3), **INT** 3 (-4), **WIS** 10 (+0), **CHA** 5 (-3)
+*   **Senses**: darkvision 60 ft., passive Perception 10
+*   **Languages**: —
+*   **Challenge**: 4 (1,100 XP)
 *   **Traits**:
     *   *Radiation Aura*: Creatures within 5 feet take 1d6 necrotic damage at the start of their turn.
 *   **Actions**:
@@ -535,6 +734,10 @@
 *   **Armor Class**: 19 (Stone)
 *   **Hit Points**: 110 (10d10 + 50)
 *   **Speed**: 25 ft.
+*   **STR** 20 (+5), **DEX** 8 (-1), **CON** 18 (+4), **INT** 6 (-2), **WIS** 12 (+1), **CHA** 5 (-3)
+*   **Senses**: darkvision 60 ft., passive Perception 11
+*   **Languages**: understands Mu but can't speak
+*   **Challenge**: 6 (2,300 XP)
 *   **Traits**:
     *   *Eternal Watcher*: Does not breathe, eat, or sleep. Immune to petrification.
 *   **Actions**:
@@ -550,6 +753,11 @@
 *Medium humanoid, lawful neutral*
 *   **Armor Class**: 17 (Vril Plate Armor)
 *   **Hit Points**: 75 (10d8 + 30)
+*   **Speed**: 30 ft.
+*   **STR** 16 (+3), **DEX** 14 (+2), **CON** 14 (+2), **INT** 12 (+1), **WIS** 12 (+1), **CHA** 11 (+0)
+*   **Senses**: passive Perception 11
+*   **Languages**: Common, Giant
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   **Magnetic Pursuit**: Has advantage on attacks against creatures wearing metal armor.
 *   **Actions**:
@@ -566,6 +774,10 @@
 *   **Armor Class**: 15 (Natural Armor)
 *   **Hit Points**: 160 (14d12 + 70)
 *   **Speed**: 20 ft., swim 80 ft.
+*   **STR** 24 (+7), **DEX** 12 (+1), **CON** 20 (+5), **INT** 14 (+2), **WIS** 15 (+2), **CHA** 16 (+3)
+*   **Senses**: darkvision 120 ft., passive Perception 12
+*   **Languages**: Aquan, Common
+*   **Challenge**: 12 (8,400 XP)
 *   **Actions**:
     *   **Vortex**: DC 16 STR save or sucked in and restrained.
     *   **Pressure Slam**: +10 to hit, 3d12+6 bludgeoning damage.
@@ -573,7 +785,12 @@
 ### **Mechanical Siren**
 *Medium construct, neutral evil*
 *   **Armor Class**: 14
-*   **Hit Points**: 45
+*   **Hit Points**: 45 (7d8 + 14)
+*   **Speed**: 20 ft., swim 50 ft.
+*   **STR** 12 (+1), **DEX** 16 (+3), **CON** 14 (+2), **INT** 10 (+0), **WIS** 12 (+1), **CHA** 18 (+4)
+*   **Senses**: darkvision 60 ft., passive Perception 11
+*   **Languages**: Common, Aquan
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   **Sonar Song**: Creatures within 60 feet must succeed on a DC 14 WIS save or be confused.
 *   **Actions**:
@@ -589,6 +806,10 @@
 *   **Armor Class**: 16 (Golden Chain Mail)
 *   **Hit Points**: 60 (8d8 + 24)
 *   **Speed**: 30 ft., fly 60 ft.
+*   **STR** 16 (+3), **DEX** 16 (+3), **CON** 14 (+2), **INT** 11 (+0), **WIS** 15 (+2), **CHA** 12 (+1)
+*   **Senses**: passive Perception 12
+*   **Languages**: Common, Ancient Egyptian
+*   **Challenge**: 4 (1,100 XP)
 *   **Actions**:
     *   **Multiattack**: Two spear attacks or one beak attack.
     *   **Sun Spear**: +6 to hit, 1d8+3 piercing + 1d8 radiant damage.
@@ -596,7 +817,12 @@
 ### **Falcon Golem**
 *Large construct, lawful neutral*
 *   **Armor Class**: 18
-*   **Hit Points**: 110
+*   **Hit Points**: 110 (13d10 + 39)
+*   **Speed**: 30 ft., fly 80 ft.
+*   **STR** 18 (+4), **DEX** 16 (+3), **CON** 16 (+3), **INT** 3 (-4), **WIS** 14 (+2), **CHA** 1 (-5)
+*   **Senses**: darkvision 120 ft., passive Perception 12
+*   **Languages**: understands its creator's languages
+*   **Challenge**: 6 (2,300 XP)
 *   **Traits**:
     *   **Truesight**: Sees the invisible up to 120 feet.
 *   **Actions**:
@@ -610,8 +836,12 @@
 ### **Argentum Fast Scout**
 *Medium humanoid, chaotic neutral*
 *   **Armor Class**: 15
-*   **Hit Points**: 40
+*   **Hit Points**: 40 (9d8)
 *   **Speed**: 60 ft.
+*   **STR** 10 (+0), **DEX** 18 (+4), **CON** 11 (+0), **INT** 12 (+1), **WIS** 14 (+2), **CHA** 12 (+1)
+*   **Senses**: passive Perception 12
+*   **Languages**: Common
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   **Temporal Acceleration**: Can take an extra bonus action each turn (Dash, Disengage, or Hide).
 *   **Actions**:
@@ -625,7 +855,12 @@
 ### **Defective Clone**
 *Medium humanoid, chaotic neutral*
 *   **Armor Class**: 12
-*   **Hit Points**: 30
+*   **Hit Points**: 30 (4d8 + 12)
+*   **Speed**: 30 ft.
+*   **STR** 14 (+2), **DEX** 10 (+0), **CON** 16 (+3), **INT** 6 (-2), **WIS** 8 (-1), **CHA** 6 (-2)
+*   **Senses**: passive Perception 9
+*   **Languages**: Common
+*   **Challenge**: 1/2 (100 XP)
 *   **Traits**:
     *   **Cellular Instability**: When reduced to 0 HP, explodes in an acid cloud (2d6 damage, 10ft radius).
 *   **Actions**:
@@ -634,7 +869,12 @@
 ### **Elite Simulacrum**
 *Medium humanoid, lawful evil*
 *   **Armor Class**: 16
-*   **Hit Points**: 80
+*   **Hit Points**: 82 (11d8 + 33)
+*   **Speed**: 30 ft.
+*   **STR** 16 (+3), **DEX** 16 (+3), **CON** 16 (+3), **INT** 14 (+2), **WIS** 12 (+1), **CHA** 14 (+2)
+*   **Senses**: passive Perception 11
+*   **Languages**: Common
+*   **Challenge**: 6 (2,300 XP)
 *   **Traits**:
     *   **Muscle Memory**: Can copy a class action used by a player in the previous turn (1/day).
 *   **Actions**:
@@ -648,8 +888,12 @@
 ### **Celestial Kraken (Gaseous)**
 *Huge aberration, neutral evil*
 *   **Armor Class**: 16
-*   **Hit Points**: 200
+*   **Hit Points**: 200 (16d12 + 96)
 *   **Speed**: Fly 60 ft. (levitation)
+*   **STR** 23 (+6), **DEX** 12 (+1), **CON** 22 (+6), **INT** 12 (+1), **WIS** 13 (+1), **CHA** 12 (+1)
+*   **Senses**: blindsight 120 ft., passive Perception 11
+*   **Languages**: understands Primordial but can't speak
+*   **Challenge**: 11 (7,200 XP)
 *   **Actions**:
     *   **Ice Tentacle**: +10 to hit, 2d10+6 cold damage. Restrains the target.
     *   **Frost Breath**: 50-foot cone, 8d6 cold damage (DC 17 CON save for half).
@@ -664,6 +908,10 @@
 *   **Armor Class**: 20 (Ancient Basalt)
 *   **Hit Points**: 180 (15d12 + 80)
 *   **Speed**: 20 ft.
+*   **STR** 24 (+7), **DEX** 6 (-2), **CON** 22 (+6), **INT** 8 (-1), **WIS** 14 (+2), **CHA** 5 (-3)
+*   **Senses**: truesight 120 ft., passive Perception 12
+*   **Languages**: —
+*   **Challenge**: 12 (8,400 XP)
 *   **Traits**:
     *   **Adamantine Immobility**: If it doesn't move, it is indistinguishable from a normal statue.
 *   **Actions**:
@@ -678,7 +926,12 @@
 ### **Gravitational Guardian of the Monad**
 *Large aberration, unaligned*
 *   **Armor Class**: 18
-*   **Hit Points**: 150
+*   **Hit Points**: 150 (20d10 + 40)
+*   **Speed**: 30 ft., fly 30 ft. (hover)
+*   **STR** 20 (+5), **DEX** 10 (+0), **CON** 14 (+2), **INT** 14 (+2), **WIS** 16 (+3), **CHA** 10 (+0)
+*   **Senses**: blindsight 120 ft., passive Perception 13
+*   **Languages**: telepathy 60 ft.
+*   **Challenge**: 9 (5,000 XP)
 *   **Traits**:
     *   **Micro-Gravity Aura**: Arrows and projectiles have disadvantage against the guardian.
 *   **Actions**:
@@ -701,6 +954,9 @@
 *   **Hit Points**: 52 (7d10 + 14)
 *   **Speed**: 50 ft.
 *   **STR** 18 (+4), **DEX** 12 (+1), **CON** 14 (+2), **INT** 2 (-4), **WIS** 12 (+1), **CHA** 6 (-2)
+*   **Senses**: passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Herd Panic*: If another Gewirrbeastie within 30 feet takes damage, this one can move up to half its speed as a reaction.
 *   **Actions**:
@@ -713,6 +969,9 @@
 *   **Hit Points**: 58 (9d8 + 18)
 *   **Speed**: 30 ft.
 *   **STR** 14 (+2), **DEX** 14 (+2), **CON** 14 (+2), **INT** 11 (0), **WIS** 14 (+2), **CHA** 10 (0)
+*   **Senses**: truesight 30 ft., passive Perception 12
+*   **Languages**: German, Common
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Pollen-Sight*: Sees invisible creatures and ethereal beings within 30 feet. Immune to the *Confusion* of the Gewirrbeastie.
     *   *Drill Discipline*: Advantage on saves against being frightened while an allied Grenadier is within 10 feet.
@@ -733,6 +992,9 @@
 *   **Hit Points**: 18 (4d6 + 4)
 *   **Speed**: 30 ft., climb 30 ft.
 *   **STR** 8 (-1), **DEX** 16 (+3), **CON** 12 (+1), **INT** 10 (0), **WIS** 16 (+3), **CHA** 14 (+2)
+*   **Senses**: darkvision 60 ft., passive Perception 13
+*   **Languages**: Duende (Goblin), Common
+*   **Challenge**: 1/2 (100 XP)
 *   **Traits**:
     *   *Hears the Score*: Cannot be surprised while in Aten. Knows the direction of every creature making noise within 300 feet.
     *   *Hide in the Music*: Can take the Hide action as a bonus action while in a noisy area.
@@ -745,8 +1007,12 @@
 *   **Armor Class**: 12
 *   **Hit Points**: 45 (10d10 - 10)
 *   **Speed**: 10 ft., fly 40 ft.
+*   **STR** 6 (-2), **DEX** 16 (+3), **CON** 8 (-1), **INT** 1 (-5), **WIS** 12 (+1), **CHA** 4 (-3)
 *   **Damage Resistances**: Bludgeoning, piercing, slashing
 *   **Damage Vulnerabilities**: Thunder
+*   **Senses**: blindsight 30 ft., passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Harmonized*: The swarm sings in time with its surroundings. Creatures inside it have disadvantage on Concentration saves.
 *   **Actions**:
@@ -759,6 +1025,9 @@
 *   **Speed**: 30 ft.
 *   **STR** 20 (+5), **DEX** 8 (-1), **CON** 16 (+3), **INT** 6 (-2), **WIS** 12 (+1), **CHA** 1 (-5)
 *   **Damage Immunities**: Thunder, poison, psychic
+*   **Senses**: darkvision 120 ft., passive Perception 11
+*   **Languages**: understands Keeper commands
+*   **Challenge**: 6 (2,300 XP)
 *   **Traits**:
     *   *Zone of Silence*: No sound can be created within 20 feet of the Warden (as the *Silence* spell). It is a Keeper machine and reports anything it sees to the Observers.
 *   **Actions**:
@@ -777,6 +1046,9 @@
 *   **Hit Points**: 65 (10d8 + 20)
 *   **Speed**: 40 ft.
 *   **STR** 17 (+3), **DEX** 13 (+1), **CON** 15 (+2), **INT** 10 (0), **WIS** 13 (+1), **CHA** 12 (+1)
+*   **Senses**: passive Perception 11
+*   **Languages**: Vogel (Choban)
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Dome Skull*: When the rider moves at least 20 feet straight toward a target and hits it with a Headbutt on the same turn, the target must succeed on a DC 14 Strength save or be knocked prone.
     *   *Mountain-Born*: Ignores difficult terrain caused by slopes, snow or rubble.
@@ -790,6 +1062,10 @@
 *   **Armor Class**: 13
 *   **Hit Points**: 33 (6d8 + 6)
 *   **Speed**: 30 ft., swim 50 ft.
+*   **STR** 14 (+2), **DEX** 15 (+2), **CON** 12 (+1), **INT** 11 (+0), **WIS** 13 (+1), **CHA** 10 (+0)
+*   **Senses**: passive Perception 11
+*   **Languages**: Vogel (Balikchi)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Hold Breath*: Can hold its breath for 1 hour.
     *   *Pearl Diver*: Advantage on Perception checks underwater.
@@ -801,7 +1077,10 @@
 *   **Armor Class**: 14 (Leather Apron)
 *   **Hit Points**: 22 (5d6 + 5)
 *   **Speed**: 25 ft., climb 25 ft.
+*   **STR** 10 (+0), **DEX** 14 (+2), **CON** 12 (+1), **INT** 13 (+1), **WIS** 13 (+1), **CHA** 9 (-1)
 *   **Senses**: Darkvision 120 ft., tremorsense 30 ft.
+*   **Languages**: Vogel (Mayara)
+*   **Challenge**: 1/2 (100 XP)
 *   **Traits**:
     *   *Mistaken for a Child*: The first time a creature that is not a Vogel sees it, that creature must succeed on a DC 12 Wisdom (Insight) check or treat the Mayara as harmless until it attacks.
 *   **Actions**:
@@ -814,6 +1093,9 @@
 *   **Hit Points**: 78 (12d8 + 24)
 *   **Speed**: 30 ft.
 *   **STR** 12 (+1), **DEX** 12 (+1), **CON** 14 (+2), **INT** 15 (+2), **WIS** 18 (+4), **CHA** 14 (+2)
+*   **Senses**: passive Perception 14
+*   **Languages**: Vogel (all five dialects)
+*   **Challenge**: 5 (1,800 XP)
 *   **Traits**:
     *   *Old Light*: Carries a Keeper relic that sheds bright light 30 feet. Aberrations and Observers in that light have disadvantage on attack rolls.
     *   *Spellcasting*: Wisdom-based (DC 15). At will: *light*, *guidance*; 3/day: *cure wounds*, *daylight*, *protection from evil and good*; 1/day: *banishment*.
@@ -830,6 +1112,10 @@
 *   **Armor Class**: 11
 *   **Hit Points**: 26 (4d8 + 8)
 *   **Speed**: 40 ft.
+*   **STR** 14 (+2), **DEX** 12 (+1), **CON** 14 (+2), **INT** 4 (-3), **WIS** 11 (+0), **CHA** 5 (-3)
+*   **Senses**: passive Perception 10
+*   **Languages**: —
+*   **Challenge**: 1/2 (100 XP)
 *   **Traits**:
     *   *Architect*: In 8 hours a sounder of Maze-Swine raises walls of packed mud and figs. A creature lost in a swine maze must succeed on a DC 15 Intelligence (Investigation) or Wisdom (Survival) check each hour or remain lost.
     *   *Charge*: If it moves 20 feet straight and hits with Tusk, +2d6 piercing damage.
@@ -841,7 +1127,11 @@
 *   **Armor Class**: 14 (Natural Armor)
 *   **Hit Points**: 136 (13d12 + 52)
 *   **Speed**: 10 ft.
+*   **STR** 19 (+4), **DEX** 6 (-2), **CON** 18 (+4), **INT** 7 (-2), **WIS** 14 (+2), **CHA** 12 (+1)
 *   **Condition Immunities**: Blinded, deafened, exhaustion
+*   **Senses**: blindsight 60 ft., passive Perception 12
+*   **Languages**: —
+*   **Challenge**: 7 (2,900 XP)
 *   **Traits**:
     *   *False Appearance*: While motionless it is indistinguishable from an ordinary grove of trees, or from a camp, a farmhouse, or whatever the observer most wishes to see.
     *   *Shifting Distance*: Ranged attacks against it beyond 30 feet have disadvantage.
@@ -855,6 +1145,10 @@
 *   **Armor Class**: 14
 *   **Hit Points**: 45 (7d8 + 14)
 *   **Speed**: 40 ft., climb 30 ft.
+*   **STR** 16 (+3), **DEX** 16 (+3), **CON** 14 (+2), **INT** 3 (-4), **WIS** 13 (+1), **CHA** 6 (-2)
+*   **Senses**: darkvision 60 ft., passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Natural Invisibility*: The stalker is permanently *invisible*. *Faerie Fire*, *See Invisibility* or a *Lantern of Revealing* reveal it normally.
     *   *Pounce*: If it moves 20 feet toward a creature and hits with Claws, the target must succeed on a DC 13 Strength save or be knocked prone.
@@ -871,8 +1165,12 @@
 *   **Armor Class**: 13 (Natural Armor)
 *   **Hit Points**: 85 (10d10 + 30)
 *   **Speed**: 40 ft.
+*   **STR** 17 (+3), **DEX** 12 (+1), **CON** 16 (+3), **INT** 4 (-3), **WIS** 12 (+1), **CHA** 5 (-3)
 *   **Damage Resistances**: Poison
 *   **Condition Immunities**: Charmed, frightened
+*   **Senses**: blindsight 30 ft., darkvision 60 ft., passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 5 (1,800 XP)
 *   **Traits**:
     *   *Hive Body*: The host was once an ordinary animal. When it drops to 0 hit points, a *Swarm of Parasites* (use *Swarm of Insects*, poison damage) bursts out.
     *   *Sense Flesh*: Blindsight 30 ft. against warm-blooded creatures.
@@ -895,6 +1193,7 @@
 *   **Damage Immunities**: Psychic
 *   **Senses**: Truesight 120 ft.
 *   **Challenge**: 17
+*   **Languages**: all, telepathy 300 ft.
 *   **Traits**:
     *   *Five Faces*: The Everyman has five faces and takes five reactions per round (one per face). It cannot be surprised.
     *   *Collective Reason*: For each Holvenist within 1 mile who is aware of it, the Everyman gains +1 AC (max +5).
@@ -912,6 +1211,9 @@
 *   **Hit Points**: 52 (7d10 + 14)
 *   **Speed**: 30 ft.
 *   **STR** 16 (+3), **DEX** 6 (-2), **CON** 14 (+2), **INT** 12 (+1), **WIS** 16 (+3), **CHA** 14 (+2)
+*   **Senses**: passive Perception 13
+*   **Languages**: Zhuado (mostly body language)
+*   **Challenge**: 1 (200 XP)
 *   **Traits**:
     *   *Pacifist*: A Zhuado never attacks first and never harms another Zhuado. It can still shove, grapple and protect.
     *   *Bond of Touch*: While touching another friendly creature, the Zhuado and that creature have advantage on Wisdom saves and on checks to help each other.
@@ -938,6 +1240,9 @@
 *   **Speed**: 30 ft., swim 30 ft.
 *   **STR** 22 (+6), **DEX** 10 (0), **CON** 20 (+5), **INT** 12 (+1), **WIS** 14 (+2), **CHA** 16 (+3)
 *   **Damage Resistances**: Bludgeoning, piercing and slashing from nonmagical attacks
+*   **Senses**: darkvision 60 ft., passive Perception 12
+*   **Languages**: Rapa Nui
+*   **Challenge**: 10 (5,900 XP)
 *   **Traits**:
     *   *Risen from Stone*: Grey-skinned and hulking, a Moaiman is a petrified ancestor resurrected by ritual. If reduced to 0 hit points it turns back to stone; a new ritual can raise it again.
     *   *Land from the Sea*: Each resurrected Moaiman makes new land rise from the sea (in this campaign, a few acres per year).
@@ -951,6 +1256,10 @@
 *   **Armor Class**: 13
 *   **Hit Points**: 45 (6d10 + 12)
 *   **Speed**: Swim 70 ft.
+*   **STR** 16 (+3), **DEX** 14 (+2), **CON** 14 (+2), **INT** 6 (-2), **WIS** 12 (+1), **CHA** 5 (-3)
+*   **Senses**: blindsight 60 ft., passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Boarder*: Can leap up to 15 feet out of the water onto a ship's deck as part of its movement.
     *   *Echolocation*: Blindsight 60 ft. underwater.
@@ -965,6 +1274,10 @@
 *   **Armor Class**: 13 (Natural Armor)
 *   **Hit Points**: 59 (7d10 + 21)
 *   **Speed**: 20 ft., swim 50 ft.
+*   **STR** 18 (+4), **DEX** 12 (+1), **CON** 16 (+3), **INT** 3 (-4), **WIS** 10 (+0), **CHA** 6 (-2)
+*   **Senses**: passive Perception 10
+*   **Languages**: —
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Xenonesian Ferocity*: Advantage on attack rolls against a creature that has something it wants (food, a mate, a beach).
     *   *Colony War*: Raider seals travel in groups; on a beach there are always 2d6 more.
@@ -978,6 +1291,9 @@
 *   **Hit Points**: 95 (10d10 + 40)
 *   **Speed**: 40 ft.
 *   **STR** 21 (+5), **DEX** 12 (+1), **CON** 18 (+4), **INT** 5 (-3), **WIS** 10 (0), **CHA** 6 (-2)
+*   **Senses**: passive Perception 10
+*   **Languages**: Blemmye
+*   **Challenge**: 5 (1,800 XP)
 *   **Traits**:
     *   *Headless*: As the Blemmye Bruta.
     *   *Bred for War*: A short-lived variety born from the desperate breeding of the Bruta of Dofyroza against the Japanese. Immune to frightened; advantage on Strength checks.
@@ -993,6 +1309,10 @@
 *   **Armor Class**: 15 (Natural Armor)
 *   **Hit Points**: 184 (16d20 + 16)
 *   **Speed**: 40 ft.
+*   **STR** 25 (+7), **DEX** 8 (-1), **CON** 12 (+1), **INT** 2 (-4), **WIS** 10 (+0), **CHA** 5 (-3)
+*   **Senses**: passive Perception 10
+*   **Languages**: —
+*   **Challenge**: 11 (7,200 XP)
 *   **Traits**:
     *   *Herd Champion*: Males fight fierce battles in the mating season; the victor gores open the neck of the loser with its sharpened horn.
 *   **Actions**:
@@ -1005,6 +1325,10 @@
 *   **Armor Class**: 13 (Natural Armor)
 *   **Hit Points**: 52 (7d10 + 14)
 *   **Speed**: 20 ft., swim 30 ft.
+*   **STR** 18 (+4), **DEX** 10 (+0), **CON** 14 (+2), **INT** 2 (-4), **WIS** 10 (+0), **CHA** 5 (-3)
+*   **Senses**: passive Perception 10
+*   **Languages**: —
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Worm Lure*: Parasitic worm-like forms burrowed into its face and back act as lures; it has advantage on Stealth checks in water.
     *   *Parasite Carrier*: A creature bitten must succeed on a DC 13 Constitution save or become infested (see the *Antillian Parasite Host*).
@@ -1016,6 +1340,10 @@
 *   **Armor Class**: 12 (Natural Armor)
 *   **Hit Points**: 68 (8d10 + 24)
 *   **Speed**: 40 ft., swim 30 ft.
+*   **STR** 20 (+5), **DEX** 10 (+0), **CON** 16 (+3), **INT** 2 (-4), **WIS** 13 (+1), **CHA** 7 (-2)
+*   **Senses**: passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Mist Hunter*: Has advantage on Perception checks in fog and heavy obscurement, and attacks with advantage against creatures it can hear but not see.
     *   *Tameable*: The Ainu of Minamiguchi tame them as hunting partners (DC 18 Animal Handling over a month).
@@ -1030,6 +1358,10 @@
 *   **Armor Class**: 13 (Painted Hide)
 *   **Hit Points**: 45 (6d8 + 18)
 *   **Speed**: 30 ft.
+*   **STR** 16 (+3), **DEX** 12 (+1), **CON** 16 (+3), **INT** 9 (-1), **WIS** 14 (+2), **CHA** 9 (-1)
+*   **Senses**: darkvision 30 ft., passive Perception 12
+*   **Languages**: Bogb'bo
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Blessed Midge*: A swarm of sacred midges follows the herder. Once per day it can warn of danger: the herder cannot be surprised.
     *   *Painted Warrior*: Bogb'bo warriors paint their bodies and go into battle naked to intimidate their foes; advantage on Charisma (Intimidation) checks.
@@ -1042,6 +1374,11 @@
 *Medium humanoid (human), lawful good*
 *   **Armor Class**: 18 (Plate)
 *   **Hit Points**: 52 (8d8 + 16)
+*   **Speed**: 30 ft.
+*   **STR** 16 (+3), **DEX** 10 (+0), **CON** 14 (+2), **INT** 11 (+0), **WIS** 12 (+1), **CHA** 15 (+2)
+*   **Senses**: passive Perception 11
+*   **Languages**: Common (archaic), Camelotian
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Old Oath*: Long resistant to Hy-Brasilian gunpowder weapons, Avalonian knights fight with swords; advantage on saves against being frightened.
 *   **Actions**:
@@ -1054,6 +1391,10 @@
 *   **Armor Class**: 14 (Natural Armor)
 *   **Hit Points**: 105 (10d12 + 40)
 *   **Speed**: 30 ft., swim 40 ft.
+*   **STR** 20 (+5), **DEX** 10 (+0), **CON** 18 (+4), **INT** 3 (-4), **WIS** 11 (+0), **CHA** 6 (-2)
+*   **Senses**: passive Perception 10
+*   **Languages**: —
+*   **Challenge**: 5 (1,800 XP)
 *   **Traits**:
     *   *Herbivore*: A towering penguin of the liverwort jungles; it attacks only when threatened.
 *   **Actions**:
@@ -1066,6 +1407,10 @@
 *   **Armor Class**: 14
 *   **Hit Points**: 27 (6d6 + 6)
 *   **Speed**: 30 ft., fly 40 ft.
+*   **STR** 10 (+0), **DEX** 18 (+4), **CON** 12 (+1), **INT** 4 (-3), **WIS** 12 (+1), **CHA** 6 (-2)
+*   **Senses**: darkvision 60 ft., passive Perception 11
+*   **Languages**: —
+*   **Challenge**: 2 (450 XP)
 *   **Traits**:
     *   *Duende Hunter*: Imported by Spain from Atlas to hunt escaped Duendes. Advantage on attacks against Small creatures.
     *   *Mutating Bite*: A humanoid bitten must succeed on a DC 12 Constitution save; after three failures it begins to mutate into a chupacabra-like form (cured by *Greater Restoration*).
@@ -1077,7 +1422,11 @@
 *   **Armor Class**: 13
 *   **Hit Points**: 60 (8d10 + 16)
 *   **Speed**: 30 ft. (terra form) or swim 60 ft. (aqua form)
+*   **STR** 16 (+3), **DEX** 12 (+1), **CON** 14 (+2), **INT** 10 (+0), **WIS** 14 (+2), **CHA** 10 (+0)
 *   **Damage Immunities**: Cold
+*   **Senses**: darkvision 120 ft., passive Perception 12
+*   **Languages**: —
+*   **Challenge**: 3 (700 XP)
 *   **Traits**:
     *   *Two Forms*: As an action the Ningen switches between a pale legged land form and a fish-tailed sea form. Nobody knows what they want.
     *   *Ice Blending*: Invisible on the Ice Wall while motionless.
@@ -1089,5 +1438,9 @@
 *   **Armor Class**: 13
 *   **Hit Points**: 3 (1d4 + 1)
 *   **Speed**: 30 ft., climb 30 ft.
+*   **STR** 3 (-4), **DEX** 16 (+3), **CON** 12 (+1), **INT** 2 (-4), **WIS** 10 (+0), **CHA** 4 (-3)
+*   **Senses**: passive Perception 10
+*   **Languages**: —
+*   **Challenge**: 0 (10 XP)
 *   **Actions**:
     *   *Ink Claw*: +5 to hit, 1 piercing damage; the target is marked with permanent coloured ink. A domesticated breed used for tattooing across the archipelago.

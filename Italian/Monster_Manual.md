@@ -9,6 +9,9 @@
 *   **Punti Ferita**: 45 (6d8 + 18)
 *   **Velocità**: 12 m
 *   **FOR** 14 (+2), **DES** 18 (+4), **COS** 16 (+3), **INT** 10 (0), **SAG** 10 (0), **CAR** 1 (-5)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 10
+*   **Linguaggi**: comprende il Comune ma non può parlare
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Raffica a Vapore*: Può scattare come azione bonus (si ricarica con 5-6).
     *   *Autodistruzione*: Alla morte, esplode infliggendo 3d6 danni da fuoco in un raggio di 3 metri.
@@ -19,6 +22,11 @@
 *Umanoide medio, caotico neutrale*
 *   **Classe Armatura**: 13 (Pelle Cuoiosa)
 *   **Punti Ferita**: 60 (8d8 + 24)
+*   **Velocità**: 9 m
+*   **FOR** 16 (+3), **DES** 12 (+1), **COS** 16 (+3), **INT** 7 (-2), **SAG** 10 (+0), **CAR** 8 (-1)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: Comune
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Follia del Vril*: Immune a paura/incantamento. Vantaggio alle prove di FOR.
 *   **Azioni**:
@@ -34,6 +42,10 @@
 *   **Classe Armatura**: 14 (Armatura Naturale)
 *   **Punti Ferita**: 130 (12d12 + 50)
 *   **Velocità**: 12 m
+*   **FOR** 24 (+7), **DES** 9 (-1), **COS** 21 (+5), **INT** 3 (-4), **SAG** 11 (+0), **CAR** 6 (-2)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 8 (3.900 PE)
 *   **Azioni**:
     *   *Incornata*: +10 al tiro per colpire, 4d8+7 danni perforanti. Il bersaglio deve superare un TS sulla FOR con CD 18 o cadere prono.
     *   *Calpestamento*: 4d10+7 danni contundenti ai bersagli proni.
@@ -42,7 +54,12 @@
 *Gigante grande, legale neutrale*
 *   **Classe Armatura**: 18 (Piastre d'Oro)
 *   **Punti Ferita**: 150 (12d10 + 60)
+*   **Velocità**: 12 m
+*   **FOR** 21 (+5), **DES** 12 (+1), **COS** 20 (+5), **INT** 18 (+4), **SAG** 15 (+2), **CAR** 16 (+3)
 *   **INT**: 18 (+4) | **CAR**: 16 (+3)
+*   **Sensi**: vista pura 9 m, Percezione passiva 12
+*   **Linguaggi**: Comune, Gigante, telepatia 18 m
+*   **Grado di Sfida**: 9 (5.000 PE)
 *   **Tratti**:
     *   *Presenza Psichica*: Le creature entro 9 metri devono superare un TS sulla SAG con CD 15 o essere Affascinate (Soggiogate).
 *   **Azioni**:
@@ -53,6 +70,10 @@
 *   **Classe Armatura**: 18 (Armatura Naturale)
 *   **Punti Ferita**: 180 (15d12 + 75)
 *   **Velocità**: 12 m, volo 24 m
+*   **FOR** 23 (+6), **DES** 12 (+1), **COS** 21 (+5), **INT** 14 (+2), **SAG** 13 (+1), **CAR** 17 (+3)
+*   **Sensi**: vista cieca 9 m, scurovisione 36 m, Percezione passiva 11
+*   **Linguaggi**: Comune, Draconico
+*   **Grado di Sfida**: 11 (7.200 PE)
 *   **Azioni**:
     *   *Soffio di Fulmine*: Linea di 18 metri, 8d8 danni da fulmine (Dimezza con TS DES CD 17).
     *   *Battito d'Ali*: Tutte le creature entro 4,5 metri subiscono 2d8 danni da tuono e cadono prone.
@@ -63,6 +84,9 @@
 *   **Punti Ferita**: 76 (9d10 + 27)
 *   **Velocità**: 6 m, nuotare 15 m
 *   **FOR** 18 (+4), **DES** 10 (0), **COS** 16 (+3), **INT** 3 (-4), **SAG** 14 (+2), **CAR** 5 (-3)
+*   **Sensi**: Percezione passiva 12
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Tratti**:
     *   *Di Guardia*: Finché resta immobile, una Sentinella è indistinguibile da una statua di ghiaccio e ha vantaggio alle prove di Percezione. Le Sentinelle sono alte 2,5 metri e stanno a intervalli regolari lungo gli stagni.
     *   *Difesa Coordinata*: Quando una creatura entro 18 metri spezza la fila (attacca, corre o la attraversa senza il rituale Senti), ogni Sentinella entro 36 metri agisce a iniziativa 20 e ha vantaggio al primo attacco contro quella creatura.
@@ -77,6 +101,10 @@
 *   **Classe Armatura**: 16 (Armatura Naturale)
 *   **Punti Ferita**: 195 (15d20 + 38)
 *   **Velocità**: 12 m, scavare 9 m
+*   **FOR** 24 (+7), **DES** 8 (-1), **COS** 16 (+3), **INT** 3 (-4), **SAG** 12 (+1), **CAR** 5 (-3)
+*   **Sensi**: vista cieca 18 m, percezione tellurica 18 m, Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 12 (8.400 PE)
 *   **Tratti**:
     *   *Cecità Termica*: La Regina ha vista cieca entro 18 metri ma è altrimenti cieca. Se bersagliata da un incantesimo di fuoco di 3° livello o superiore (come *Palla di Fuoco* o *Muro di Fuoco*) o da un oggetto magico di fuoco attivo (come una *Bacchetta delle Palle di Fuoco* o una *Lingua Fiammeggiante*) entro 18 metri, i suoi sensi termici sono sovraccaricati, infliggendole svantaggio a tutti i tiri per colpire fino alla fine del suo turno successivo.
     *   *Scavatore*: Può scavare attraverso il ghiaccio solido, lasciando un tunnel del diametro di 3 metri dietro di sé.
@@ -89,6 +117,10 @@
 *   **Classe Armatura**: 17 (Pelle Corazzata)
 *   **Punti Ferita**: 220 (16d20 + 52)
 *   **Velocità**: Nuotare 24 m
+*   **FOR** 26 (+8), **DES** 8 (-1), **COS** 16 (+3), **INT** 3 (-4), **SAG** 12 (+1), **CAR** 6 (-2)
+*   **Sensi**: vista cieca 36 m, Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 13 (10.000 PE)
 *   **Tratti**:
     *   *Isola Vivente*: Una balena corazzata che porta un ecosistema in miniatura sul corpo. Può sfondare ghiaccio marino spesso fino a 3 metri come parte del movimento.
     *   *Sensibilità Sonica*: Se subisce danni da tuono (come *Frantumare* o *Onda Tonante*) o lo squillo di un *Corno della Distruzione*, il Leviatano subisce 1d10 danni psichici extra e deve superare un tiro salvezza su Saggezza CD 16 o essere spaventato dalla fonte per 1 minuto.
@@ -105,6 +137,9 @@
 *   **Punti Ferita**: 90 (12d10 + 24)
 *   **Velocità**: 15 m, nuotare 9 m, scavare 6 m (solo ghiaccio e neve)
 *   **FOR** 20 (+5), **DES** 16 (+3), **COS** 14 (+2), **INT** 3 (-4), **SAG** 14 (+2), **CAR** 6 (-2)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 12
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 6 (2.300 PE)
 *   **Tratti**:
     *   *Sepolta nel Ghiaccio*: Con un'azione bonus la tigre si seppellisce nel ghiaccio o nella neve ed è *invisibile* finché non attacca. *Vedere l'Invisibilità*, *Fuoco Fatato*, una *Gemma del Vedere* o una *Lanterna Rivelatrice* la rivelano.
     *   *Balzo a Rimbalzo*: Può balzare fuori dall'acqua fino a 9 metri in orizzontale come parte del movimento.
@@ -124,6 +159,11 @@
 *Umanoide medio (lizardfolk), legale malvagio*
 *   **Classe Armatura**: 15 (Armatura Naturale + Scudo)
 *   **Punti Ferita**: 30 (4d8 + 12)
+*   **Velocità**: 9 m, nuotare 9 m
+*   **FOR** 15 (+2), **DES** 12 (+1), **COS** 16 (+3), **INT** 8 (-1), **SAG** 11 (+0), **CAR** 8 (-1)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 10
+*   **Linguaggi**: Draconico
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Tattiche di Branco*: Vantaggio al tiro per colpire se un alleato è entro 1,5 metri dal bersaglio.
 *   **Azioni**:
@@ -135,6 +175,10 @@
 *   **Classe Armatura**: 15
 *   **Punti Ferita**: 55 (6d10 + 20)
 *   **Velocità**: 18 m
+*   **FOR** 18 (+4), **DES** 16 (+3), **COS** 15 (+2), **INT** 4 (-3), **SAG** 12 (+1), **CAR** 6 (-2)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Azioni**:
     *   *Multiattacco*: Un morso, due artigli.
     *   *Artiglio*: +6 al tiro per colpire, 1d8+4 danni taglienti.
@@ -143,6 +187,11 @@
 *Bestia grande, senza allineamento*
 *   **Classe Armatura**: 15 (Armatura Naturale)
 *   **Punti Ferita**: 52 (7d10 + 14)
+*   **Velocità**: 12 m
+*   **FOR** 16 (+3), **DES** 13 (+1), **COS** 15 (+2), **INT** 1 (-5), **SAG** 9 (-1), **CAR** 3 (-4)
+*   **Sensi**: vista cieca 18 m, Percezione passiva 9
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Azioni**:
     *   *Pungiglione*: +5 al tiro per colpire, 1d10+3 danni perforanti + 4d6 danni da veleno (TS COS CD 12 dimezza).
     *   *Afferrare*: Le chele afferrano il bersaglio (CD 13 per liberarsi).
@@ -150,7 +199,12 @@
 ### **Re Scimmia di Bambù (Lemuria/Mu)**
 *Folletto medio, caotico buono*
 *   **Classe Armatura**: 16
-*   **Punti Ferita**: 40
+*   **Punti Ferita**: 40 (9d8)
+*   **Velocità**: 12 m, scalare 12 m
+*   **FOR** 14 (+2), **DES** 18 (+4), **COS** 11 (+0), **INT** 13 (+1), **SAG** 15 (+2), **CAR** 16 (+3)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 12
+*   **Linguaggi**: Comune, Silvano
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Tratti**:
     *   *Evasione*: Danni dimezzati se fallisce un TS sulla DES, nessun danno se ha successo.
 *   **Azioni**:
@@ -161,6 +215,11 @@
 *Umanoide medio, neutrale*
 *   **Classe Armatura**: 12 (15 con Armatura Magica)
 *   **Punti Ferita**: 45 (6d8 + 18)
+*   **Velocità**: 9 m, nuotare 12 m
+*   **FOR** 10 (+0), **DES** 14 (+2), **COS** 16 (+3), **INT** 17 (+3), **SAG** 13 (+1), **CAR** 11 (+0)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Comune, Acquan
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Tratti**:
     *   *Anfibio*: Può respirare aria e acqua.
 *   **Azioni**:
@@ -176,6 +235,11 @@
 *Aberrazione piccola, legale malvagia*
 *   **Classe Armatura**: 12 (15 con Scudo Psionico)
 *   **Punti Ferita**: 25 (6d6 + 6)
+*   **Velocità**: 9 m
+*   **FOR** 8 (-1), **DES** 14 (+2), **COS** 12 (+1), **INT** 18 (+4), **SAG** 16 (+3), **CAR** 10 (+0)
+*   **Sensi**: scurovisione 36 m, Percezione passiva 13
+*   **Linguaggi**: telepatia 36 m
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Telepatia*: 36 m.
     *   *Spostamento di Fase*: Può diventare invisibile come azione bonus finché non attacca.
@@ -185,10 +249,15 @@
 ### **Ombra del Vuoto**
 *Non-morto/aberrazione medio, caotico malvagio*
 *   **Classe Armatura**: 14
-*   **Punti Ferita**: 40
+*   **Punti Ferita**: 40 (9d8)
+*   **Velocità**: 12 m, volare 12 m (fluttuare)
+*   **FOR** 6 (-2), **DES** 16 (+3), **COS** 11 (+0), **INT** 10 (+0), **SAG** 12 (+1), **CAR** 14 (+2)
 *   **Resistenze**: Danni fisici non magici.
+*   **Sensi**: scurovisione 36 m, Percezione passiva 11
+*   **Linguaggi**: comprende le lingue che conosceva in vita
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Azioni**:
-    *   *Risucchio Vitale*: +5 al tiro per colpire, 2d6 danni necrotici. L'attaccante recupera HP pari alla metà dei danni inflitti.
+    *   *Risucchio Vitale*: +5 al tiro per colpire, 2d6 danni necrotici. L'attaccante recupera punti ferita pari alla metà dei danni inflitti.
 
 ---
 
@@ -199,6 +268,11 @@
 *Umanoide medio, legale neutrale*
 *   **Classe Armatura**: 17 (Armatura a scaglie infusa d'oro)
 *   **Punti Ferita**: 52 (8d8 + 16)
+*   **Velocità**: 9 m
+*   **FOR** 16 (+3), **DES** 13 (+1), **COS** 14 (+2), **INT** 10 (+0), **SAG** 14 (+2), **CAR** 9 (-1)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 12
+*   **Linguaggi**: Comune, Antico Egizio
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Tratti**:
     *   *Lealtà Eterna*: Immune a paura/incanto finché vede un comandante.
     *   *Vista dell'Anima*: Vede creature invisibili fino a 18 metri.
@@ -210,6 +284,11 @@
 *Elementale grande, neutrale buono*
 *   **Classe Armatura**: 16
 *   **Punti Ferita**: 90 (10d10 + 35)
+*   **Velocità**: 6 m, volare 27 m
+*   **FOR** 14 (+2), **DES** 18 (+4), **COS** 16 (+3), **INT** 10 (+0), **SAG** 15 (+2), **CAR** 14 (+2)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 12
+*   **Linguaggi**: comprende il Celestiale ma non può parlare
+*   **Grado di Sfida**: 6 (2.300 PE)
 *   **Tratti**:
     *   *Rinascita*: Esplode alla morte (4d6 fuoco, raggio 6 metri) lasciando un uovo. Si schiude in 1d4 giorni.
 *   **Azioni**:
@@ -224,6 +303,11 @@
 *Mostruosità media, caotico neutrale*
 *   **Classe Armatura**: 14
 *   **Punti Ferita**: 50 (8d8 + 14)
+*   **Velocità**: 9 m
+*   **FOR** 11 (+0), **DES** 16 (+3), **COS** 14 (+2), **INT** 11 (+0), **SAG** 12 (+1), **CAR** 14 (+2)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 11
+*   **Linguaggi**: Comune
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Tratti**:
     *   *Riflesso Perfetto*: Può assumere le statistiche esatte (FOR/DES/COS) di un umanoide che ha afferrato.
 *   **Azioni**:
@@ -238,6 +322,11 @@
 *Umanoide medio, legale malvagio*
 *   **Classe Armatura**: 18 (Armatura Potenziata)
 *   **Punti Ferita**: 85 (10d8 + 40)
+*   **Velocità**: 9 m
+*   **FOR** 18 (+4), **DES** 14 (+2), **COS** 18 (+4), **INT** 12 (+1), **SAG** 12 (+1), **CAR** 14 (+2)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Comune, Marziano
+*   **Grado di Sfida**: 7 (2.900 PE)
 *   **Tratti**:
     *   *Furia Rossa*: Vantaggio agli attacchi in mischia se sotto il 50% di HP.
 *   **Azioni**:
@@ -247,7 +336,12 @@
 ### **Pianta Carnivora Venusiana**
 *Pianta grande, senza allineamento*
 *   **Classe Armatura**: 13 (Ar. Naturale)
-*   **Punti Ferita**: 70
+*   **Punti Ferita**: 68 (8d10 + 24)
+*   **Velocità**: 3 m
+*   **FOR** 18 (+4), **DES** 6 (-2), **COS** 16 (+3), **INT** 3 (-4), **SAG** 10 (+0), **CAR** 4 (-3)
+*   **Sensi**: vista cieca 18 m, Percezione passiva 10
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Azioni**:
     *   *Avviluppare*: Le radici afferrano le creature in un raggio di 6 metri. CD 14 FOR per liberarsi.
     *   *Digerire*: La creatura afferrata subisce 2d6 danni da acido all'inizio del turno.
@@ -261,6 +355,11 @@
 *Gigante grande, caotico buono*
 *   **Classe Armatura**: 13 (Pelliccia Folta)
 *   **Punti Ferita**: 65 (6d12 + 25)
+*   **Velocità**: 12 m, scalare 9 m
+*   **FOR** 19 (+4), **DES** 12 (+1), **COS** 17 (+3), **INT** 8 (-1), **SAG** 13 (+1), **CAR** 7 (-2)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 11
+*   **Linguaggi**: Gigante
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Tratti**:
     *   *Mimetismo Nevoso*: Vantaggio a Nascondersi in terreno innevato.
 *   **Azioni**:
@@ -276,6 +375,11 @@
 *Umanoide medio, legale neutrale*
 *   **Classe Armatura**: 16 (Difesa Senza Armatura)
 *   **Punti Ferita**: 65 (10d8 + 20)
+*   **Velocità**: 12 m
+*   **FOR** 18 (+4), **DES** 16 (+3), **COS** 14 (+2), **INT** 10 (+0), **SAG** 15 (+2), **CAR** 11 (+0)
+*   **Sensi**: Percezione passiva 12
+*   **Linguaggi**: Comune, Silvano
+*   **Grado di Sfida**: 5 (1.800 PE)
 *   **Tratti**:
     *   *Passo della Giungla*: Il terreno difficile non costa movimento extra.
 *   **Azioni**:
@@ -292,6 +396,10 @@
 *   **Classe Armatura**: 20 (Pelle Cristallina)
 *   **Punti Ferita**: 120 (10d10 + 60)
 *   **Velocità**: 6 m
+*   **FOR** 22 (+6), **DES** 7 (-2), **COS** 22 (+6), **INT** 3 (-4), **SAG** 10 (+0), **CAR** 1 (-5)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 10
+*   **Linguaggi**: comprende le lingue del suo creatore
+*   **Grado di Sfida**: 8 (3.900 PE)
 *   **Tratti**:
     *   *Pozzo Gravitazionale*: Le creature entro 3 metri spendono 2 metri di movimento per ogni metro percorso.
 *   **Azioni**:
@@ -306,6 +414,11 @@
 *Umanoide medio (umano), caotico malvagio*
 *   **Classe Armatura**: 12 (15 con Armatura Magica)
 *   **Punti Ferita**: 40 (9d8)
+*   **Velocità**: 9 m
+*   **FOR** 9 (-1), **DES** 14 (+2), **COS** 11 (+0), **INT** 18 (+4), **SAG** 13 (+1), **CAR** 14 (+2)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Comune, Tedesco, Abissale
+*   **Grado di Sfida**: 5 (1.800 PE)
 *   **Tratti**:
     *   *Manipolazione del Vril*: Può ritirare gli 1 sui dadi di danno degli incantesimi.
     *   *Lasciapassare dei Guardiani*: Si muove liberamente tra le Sentinelle del Sentinel's Gate.
@@ -322,6 +435,11 @@
 *Mostruosità mastodontica, caotico malvagio*
 *   **Classe Armatura**: 17 (Ar. Naturale)
 *   **Punti Ferita**: 250 (18d20 + 70)
+*   **Velocità**: 6 m, nuotare 18 m
+*   **FOR** 28 (+9), **DES** 10 (+0), **COS** 22 (+6), **INT** 16 (+3), **SAG** 14 (+2), **CAR** 18 (+4)
+*   **Sensi**: vista pura 36 m, Percezione passiva 12
+*   **Linguaggi**: comprende Abissale, Comune e Primordiale ma non può parlare
+*   **Grado di Sfida**: 14 (11.500 PE)
 *   **Azioni**:
     *   *Tentacolo*: +12 al tiro per colpire, 3d10+8 danni contundenti. Il bersaglio è afferrato e trattenuto.
     *   *Nuvola d'Inchiostro*: Raggio di 18 metri di oscurità.
@@ -329,7 +447,12 @@
 ### **Balena del Cielo**
 *Bestia mastodontica, senza allineamento*
 *   **Classe Armatura**: 14 (Grasso)
-*   **Punti Ferita**: 200
+*   **Punti Ferita**: 201 (13d20 + 65)
+*   **Velocità**: 3 m, volare 18 m
+*   **FOR** 24 (+7), **DES** 8 (-1), **COS** 20 (+5), **INT** 6 (-2), **SAG** 14 (+2), **CAR** 10 (+0)
+*   **Sensi**: vista cieca 36 m, Percezione passiva 12
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 9 (5.000 PE)
 *   **Tratti**:
     *   *Respiratore d'Aria*: Può volare a una velocità di 18 m.
 *   **Azioni**:
@@ -346,6 +469,10 @@
 *   **Classe Armatura**: 15 (Placca d'Osso)
 *   **Punti Ferita**: 68 (8d10 + 24)
 *   **Velocità**: 9 m
+*   **FOR** 19 (+4), **DES** 10 (+0), **COS** 17 (+3), **INT** 10 (+0), **SAG** 12 (+1), **CAR** 9 (-1)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Comune, Blemmye
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Senza Testa*: Non può essere decapitato; immune agli effetti che richiedono una testa. Una placca d'osso protegge i suoi organi vitali.
     *   *Volto sul Petto*: La prima volta che una creatura vede un Blemmye deve superare un tiro salvezza su Saggezza CD 12 o essere spaventata fino alla fine del suo turno successivo. I Blemmye lo trovano maleducato.
@@ -358,6 +485,11 @@
 *Umanoide piccolo, caotico neutrale*
 *   **Classe Armatura**: 12
 *   **Punti Ferita**: 20 (4d6 + 6)
+*   **Velocità**: 7,5 m, volare 9 m
+*   **FOR** 8 (-1), **DES** 15 (+2), **COS** 12 (+1), **INT** 10 (+0), **SAG** 14 (+2), **CAR** 9 (-1)
+*   **Sensi**: vista cieca 9 m, Percezione passiva 12
+*   **Linguaggi**: Comune
+*   **Grado di Sfida**: 1/4 (50 PE)
 *   **Tratti**:
     *   *Udito Sensibile*: Vantaggio a Percezione basata sull'udito. Vulnerabile a danni da Tuono.
     *   *Volo Auricolare*: Può volare a 9 m usando le orecchie come ali.
@@ -369,6 +501,10 @@
 *   **Classe Armatura**: 13
 *   **Punti Ferita**: 27 (5d8 + 5)
 *   **Velocità**: 9 m, scalare 9 m
+*   **FOR** 15 (+2), **DES** 14 (+2), **COS** 12 (+1), **INT** 5 (-3), **SAG** 12 (+1), **CAR** 6 (-2)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 1/2 (100 PE)
 *   **Tratti**:
     *   *Imitatore*: Un grande lemure bipede che copia le abitudini umane: indossa vestiti rubati, costruisce brutte copie delle case e sa emettere suoni che sembrano parole portoghesi. Può partecipare a semplici lavori di costruzione.
     *   *Olfatto Acuto*: Vantaggio alle prove di Saggezza (Percezione) basate sull'olfatto.
@@ -386,6 +522,10 @@
 *   **Classe Armatura**: 14
 *   **Punti Ferita**: 27 (6d6 + 6)
 *   **Velocità**: 9 m
+*   **FOR** 8 (-1), **DES** 16 (+3), **COS** 12 (+1), **INT** 13 (+1), **SAG** 14 (+2), **CAR** 15 (+2)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 12
+*   **Linguaggi**: Duende (Leprecauno)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Fiuto per l'Oro*: Conosce la direzione di qualsiasi oro entro 36 metri.
     *   *Compagno Ratto Gigante*: Di solito è accompagnato da un ratto gigante (usate *Ratto Gigante* con 14 pf) che obbedisce ai suoi comandi.
@@ -399,6 +539,10 @@
 *   **Classe Armatura**: 13 (Pelle)
 *   **Punti Ferita**: 33 (6d8 + 6)
 *   **Velocità**: 12 m (18 m in sella)
+*   **FOR** 16 (+3), **DES** 15 (+2), **COS** 13 (+1), **INT** 9 (-1), **SAG** 12 (+1), **CAR** 9 (-1)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 11
+*   **Linguaggi**: Duende (Orc-Brownie)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *I Più Veloci tra i Duendes*: Può effettuare l'azione Scatto come azione bonus.
     *   *Cavalcatura Alata*: Gli "Orchi" nomadi cavalcano grandi uccelli inetti al volo addomesticati (usate *Becco d'Ascia*); i "Brownie" sedentari coltivano le valli fluviali.
@@ -410,6 +554,11 @@
 *Umanoide piccolo (duende), neutrale*
 *   **Classe Armatura**: 14 (Grembiule di Cuoio)
 *   **Punti Ferita**: 22 (5d6 + 5)
+*   **Velocità**: 7,5 m
+*   **FOR** 12 (+1), **DES** 14 (+2), **COS** 13 (+1), **INT** 15 (+2), **SAG** 11 (+0), **CAR** 10 (+0)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: Duende (Gnomesco), Comune
+*   **Grado di Sfida**: 1/2 (100 PE)
 *   **Tratti**:
     *   *Abitante dei Tumuli*: Scurovisione 18 m; vantaggio alle prove per trovare gallerie, vene e porte nascoste.
 *   **Azioni**:
@@ -420,6 +569,11 @@
 *Umanoide medio, legale malvagio*
 *   **Classe Armatura**: 18 (Cotta di Maglia + Scudo)
 *   **Punti Ferita**: 35 (5d8 + 10)
+*   **Velocità**: 9 m
+*   **FOR** 16 (+3), **DES** 12 (+1), **COS** 14 (+2), **INT** 10 (+0), **SAG** 10 (+0), **CAR** 9 (-1)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 10
+*   **Linguaggi**: Duende (Hobgoblin), Comune
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Vantaggio Marziale*: Infligge 2d6 danni extra se un alleato è entro 1,5 metri dal bersaglio.
 *   **Azioni**:
@@ -434,6 +588,11 @@
 *Umanoide medio (umano), neutrale buono*
 *   **Classe Armatura**: 12 (Pelle di Lucertola)
 *   **Punti Ferita**: 33 (6d8 + 6)
+*   **Velocità**: 9 m
+*   **FOR** 12 (+1), **DES** 13 (+1), **COS** 12 (+1), **INT** 12 (+1), **SAG** 15 (+2), **CAR** 11 (+0)
+*   **Sensi**: Percezione passiva 12
+*   **Linguaggi**: Noshyvollo, Comune
+*   **Grado di Sfida**: 1/2 (100 PE)
 *   **Tratti**:
     *   *Domatore di Lucertole*: Vantaggio alle prove di Saggezza (Addestrare Animali) con i rettili; è accompagnato da una lucertola addestrata (usate *Lucertola Gigante*).
 *   **Azioni**:
@@ -444,6 +603,11 @@
 *Umanoide medio (umano), caotico neutrale*
 *   **Classe Armatura**: 14 (Giubba di Scaglie di Lucertola)
 *   **Punti Ferita**: 38 (7d8 + 7)
+*   **Velocità**: 9 m
+*   **FOR** 14 (+2), **DES** 16 (+3), **COS** 12 (+1), **INT** 11 (+0), **SAG** 11 (+0), **CAR** 12 (+1)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: Zhenkilashi, Noshyvollo, Comune
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Azioni**:
     *   *Multiattacco*: Due attacchi di Dao.
     *   *Dao*: +5 al tiro per colpire, 1d8+3 danni taglienti.
@@ -453,6 +617,11 @@
 *Umanoide medio (umano), legale neutrale*
 *   **Classe Armatura**: 16 (Armatura di Scaglie Selezionate)
 *   **Punti Ferita**: 52 (8d8 + 16)
+*   **Velocità**: 9 m
+*   **FOR** 16 (+3), **DES** 15 (+2), **COS** 14 (+2), **INT** 10 (+0), **SAG** 12 (+1), **CAR** 10 (+0)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Noshyvollo, Comune
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Azioni**:
     *   *Falcione*: +6 al tiro per colpire, 1d10+3 danni taglienti.
     *   *Dardo della Lucertola da Tatuaggio*: A distanza +6 al tiro per colpire (9/27 m), 1d4+3 danni perforanti; il bersaglio è marcato con inchiostro e non può beneficiare dell'invisibilità per 1 ora.
@@ -467,6 +636,11 @@
 *Umanoide medio, legale neutrale*
 *   **Classe Armatura**: 16 (Difesa senza armatura)
 *   **Punti Ferita**: 55 (10d8 + 10)
+*   **Velocità**: 13,5 m
+*   **FOR** 12 (+1), **DES** 18 (+4), **COS** 14 (+2), **INT** 12 (+1), **SAG** 18 (+4), **CAR** 12 (+1)
+*   **Sensi**: Percezione passiva 14
+*   **Linguaggi**: Comune, telepatia 9 m
+*   **Grado di Sfida**: 5 (1.800 PE)
 *   **Tratti**:
     *   *Scudo Mentale*: Resistente ai danni psichici.
 *   **Azioni**:
@@ -477,6 +651,11 @@
 *Costrutto grande, legale neutrale*
 *   **Classe Armatura**: 17 (Ar. Naturale)
 *   **Punti Ferita**: 85 (10d10 + 30)
+*   **Velocità**: 12 m
+*   **FOR** 19 (+4), **DES** 12 (+1), **COS** 18 (+4), **INT** 6 (-2), **SAG** 14 (+2), **CAR** 8 (-1)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 12
+*   **Linguaggi**: comprende il Comune ma non può parlare
+*   **Grado di Sfida**: 5 (1.800 PE)
 *   **Azioni**:
     *   *Ruggito del Giudizio*: Cono di 9 metri. TS SAG CD 15 o spaventato.
     *   *Morso*: +7 al tiro per colpire, 2d8+4 danni perforanti.
@@ -490,6 +669,11 @@
 *Umanoide medio, neutrale malvagio*
 *   **Classe Armatura**: 12 (Abiti Pregiati)
 *   **Punti Ferita**: 40 (9d8)
+*   **Velocità**: 9 m
+*   **FOR** 10 (+0), **DES** 15 (+2), **COS** 12 (+1), **INT** 16 (+3), **SAG** 14 (+2), **CAR** 18 (+4)
+*   **Sensi**: Percezione passiva 12
+*   **Linguaggi**: Comune più tre lingue qualsiasi
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Corruzione*: Azione bonus per offrire oro. TS SAG CD 14 o attacca un altro bersaglio.
 *   **Azioni**:
@@ -499,6 +683,11 @@
 *Umanoide medio, legale neutrale*
 *   **Classe Armatura**: 16 (Cotta di Maglia)
 *   **Punti Ferita**: 50 (8d8 + 14)
+*   **Velocità**: 9 m, nuotare 9 m
+*   **FOR** 16 (+3), **DES** 13 (+1), **COS** 14 (+2), **INT** 10 (+0), **SAG** 12 (+1), **CAR** 10 (+0)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Comune
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Azioni**:
     *   *Picca da Abbordaggio*: +5 al tiro per colpire, 1d10+3 danni perforanti. Portata 3 metri.
     *   *Rete*: Distanza +5 al tiro per colpire, il bersaglio è trattenuto.
@@ -512,6 +701,11 @@
 *Pianta mastodontica, neutrale*
 *   **Classe Armatura**: 18 (Corteccia)
 *   **Punti Ferita**: 300 (20d20 + 100)
+*   **Velocità**: 9 m
+*   **FOR** 27 (+8), **DES** 6 (-2), **COS** 22 (+6), **INT** 12 (+1), **SAG** 18 (+4), **CAR** 12 (+1)
+*   **Sensi**: percezione tellurica 18 m, Percezione passiva 14
+*   **Linguaggi**: Druidico, Gigante, Silvano
+*   **Grado di Sfida**: 15 (13.000 PE)
 *   **Azioni**:
     *   *Schianto*: +14 al tiro per colpire, 4d12+10 danni contundenti.
     *   *Animare Alberi*: Anima due alberi per combattere al suo fianco.
@@ -519,7 +713,12 @@
 ### **Predatore Mutato (Lande Irradiate)**
 *Mostruosità media, caotico malvagio*
 *   **Classe Armatura**: 15
-*   **Punti Ferita**: 60
+*   **Punti Ferita**: 60 (8d8 + 24)
+*   **Velocità**: 12 m
+*   **FOR** 18 (+4), **DES** 14 (+2), **COS** 16 (+3), **INT** 3 (-4), **SAG** 10 (+0), **CAR** 5 (-3)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 10
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Tratti**:
     *   *Aura di Radiazioni*: Le creature entro 1,5 metri subiscono 1d6 danni necrotici all'inizio del turno.
 *   **Azioni**:
@@ -535,6 +734,10 @@
 *   **Classe Armatura**: 19 (Pietra)
 *   **Punti Ferita**: 110 (10d10 + 50)
 *   **Velocità**: 7,5 m
+*   **FOR** 20 (+5), **DES** 8 (-1), **COS** 18 (+4), **INT** 6 (-2), **SAG** 12 (+1), **CAR** 5 (-3)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 11
+*   **Linguaggi**: comprende il Mu ma non può parlare
+*   **Grado di Sfida**: 6 (2.300 PE)
 *   **Tratti**:
     *   *Osservatore Eterno*: Non respira, non mangia, non dorme. Immune alla pietrificazione.
 *   **Azioni**:
@@ -550,6 +753,11 @@
 *Umanoide medio, legale neutrale*
 *   **Classe Armatura**: 17 (Corazza a Piastre Vril)
 *   **Punti Ferita**: 75 (10d8 + 30)
+*   **Velocità**: 9 m
+*   **FOR** 16 (+3), **DES** 14 (+2), **COS** 14 (+2), **INT** 12 (+1), **SAG** 12 (+1), **CAR** 11 (+0)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Comune, Gigante
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   **Inseguimento Magnetico**: Ha vantaggio agli attacchi contro creature che indossano armature metalliche.
 *   **Azioni**:
@@ -566,6 +774,10 @@
 *   **Classe Armatura**: 15 (Armatura Naturale)
 *   **Punti Ferita**: 160 (14d12 + 70)
 *   **Velocità**: 6 m, nuoto 24 m
+*   **FOR** 24 (+7), **DES** 12 (+1), **COS** 20 (+5), **INT** 14 (+2), **SAG** 15 (+2), **CAR** 16 (+3)
+*   **Sensi**: scurovisione 36 m, Percezione passiva 12
+*   **Linguaggi**: Acquan, Comune
+*   **Grado di Sfida**: 12 (8.400 PE)
 *   **Azioni**:
     *   **Vortice**: CD 16 FOR o viene risucchiato e trattenuto.
     *   **Schianto di Pressione**: +10 al tiro per colpire, 3d12+6 danni contundenti.
@@ -573,7 +785,12 @@
 ### **Sirena Meccanica**
 *Costrutto medio, neutrale malvagio*
 *   **Classe Armatura**: 14
-*   **Punti Ferita**: 45
+*   **Punti Ferita**: 45 (7d8 + 14)
+*   **Velocità**: 6 m, nuotare 15 m
+*   **FOR** 12 (+1), **DES** 16 (+3), **COS** 14 (+2), **INT** 10 (+0), **SAG** 12 (+1), **CAR** 18 (+4)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 11
+*   **Linguaggi**: Comune, Acquan
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   **Canto Sonar**: Le creature entro 18 metri devono superare un TS SAG CD 14 o essere confuse.
 *   **Azioni**:
@@ -589,6 +806,10 @@
 *   **Classe Armatura**: 16 (Giaco di Maglia Dorato)
 *   **Punti Ferita**: 60 (8d8 + 24)
 *   **Velocità**: 9 m, volo 18 m
+*   **FOR** 16 (+3), **DES** 16 (+3), **COS** 14 (+2), **INT** 11 (+0), **SAG** 15 (+2), **CAR** 12 (+1)
+*   **Sensi**: Percezione passiva 12
+*   **Linguaggi**: Comune, Antico Egizio
+*   **Grado di Sfida**: 4 (1.100 PE)
 *   **Azioni**:
     *   **Multiattacco**: Due attacchi di lancia o uno di becco.
     *   **Lancia del Sole**: +6 al tiro per colpire, 1d8+3 danni perforanti + 1d8 radianti.
@@ -596,7 +817,12 @@
 ### **Golem del Falcone**
 *Costrutto grande, legale neutrale*
 *   **Classe Armatura**: 18
-*   **Punti Ferita**: 110
+*   **Punti Ferita**: 110 (13d10 + 39)
+*   **Velocità**: 9 m, volare 24 m
+*   **FOR** 18 (+4), **DES** 16 (+3), **COS** 16 (+3), **INT** 3 (-4), **SAG** 14 (+2), **CAR** 1 (-5)
+*   **Sensi**: scurovisione 36 m, Percezione passiva 12
+*   **Linguaggi**: comprende le lingue del suo creatore
+*   **Grado di Sfida**: 6 (2.300 PE)
 *   **Tratti**:
     *   **Sguardo Veritiero**: Vede l'invisibile fino a 36 metri.
 *   **Azioni**:
@@ -610,8 +836,12 @@
 ### **Scout Rapido di Argentum**
 *Umanoide medio, caotico neutrale*
 *   **Classe Armatura**: 15
-*   **Punti Ferita**: 40
+*   **Punti Ferita**: 40 (9d8)
 *   **Velocità**: 18 m
+*   **FOR** 10 (+0), **DES** 18 (+4), **COS** 11 (+0), **INT** 12 (+1), **SAG** 14 (+2), **CAR** 12 (+1)
+*   **Sensi**: Percezione passiva 12
+*   **Linguaggi**: Comune
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   **Accelerazione Temporale**: Può compiere un'azione bonus extra ogni turno (Scatto, Disimpegno o Nascondersi).
 *   **Azioni**:
@@ -625,7 +855,12 @@
 ### **Clone Difettoso**
 *Umanoide medio, caotico neutrale*
 *   **Classe Armatura**: 12
-*   **Punti Ferita**: 30
+*   **Punti Ferita**: 30 (4d8 + 12)
+*   **Velocità**: 9 m
+*   **FOR** 14 (+2), **DES** 10 (+0), **COS** 16 (+3), **INT** 6 (-2), **SAG** 8 (-1), **CAR** 6 (-2)
+*   **Sensi**: Percezione passiva 9
+*   **Linguaggi**: Comune
+*   **Grado di Sfida**: 1/2 (100 PE)
 *   **Tratti**:
     *   **Instabilità Cellulare**: Quando scende a 0 HP, esplode in una nube acida (2d6 danni, raggio 3m).
 *   **Azioni**:
@@ -634,7 +869,12 @@
 ### **Simulacro d'Élite**
 *Umanoide medio, legale malvagio*
 *   **Classe Armatura**: 16
-*   **Punti Ferita**: 80
+*   **Punti Ferita**: 82 (11d8 + 33)
+*   **Velocità**: 9 m
+*   **FOR** 16 (+3), **DES** 16 (+3), **COS** 16 (+3), **INT** 14 (+2), **SAG** 12 (+1), **CAR** 14 (+2)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Comune
+*   **Grado di Sfida**: 6 (2.300 PE)
 *   **Tratti**:
     *   **Memoria Muscolare**: Può copiare un'azione di classe usata da un giocatore nel turno precedente (1/giorno).
 *   **Azioni**:
@@ -648,8 +888,12 @@
 ### **Kraken Celestiale (Gassoso)**
 *Aberrazione enorme, neutrale malvagio*
 *   **Classe Armatura**: 16
-*   **Punti Ferita**: 200
+*   **Punti Ferita**: 200 (16d12 + 96)
 *   **Velocità**: Volo 18 m (levitazione)
+*   **FOR** 23 (+6), **DES** 12 (+1), **COS** 22 (+6), **INT** 12 (+1), **SAG** 13 (+1), **CAR** 12 (+1)
+*   **Sensi**: vista cieca 36 m, Percezione passiva 11
+*   **Linguaggi**: comprende il Primordiale ma non può parlare
+*   **Grado di Sfida**: 11 (7.200 PE)
 *   **Azioni**:
     *   **Tentacolo di Ghiaccio**: +10 al tiro per colpire, 2d10+6 danni da freddo. Trattiene il bersaglio.
     *   **Soffio Congelante**: Cono di 15 metri, 8d6 danni da freddo (TS COS CD 17 dimezza).
@@ -664,6 +908,10 @@
 *   **Classe Armatura**: 20 (Basalto Antico)
 *   **Punti Ferita**: 180 (15d12 + 80)
 *   **Velocità**: 6 m
+*   **FOR** 24 (+7), **DES** 6 (-2), **COS** 22 (+6), **INT** 8 (-1), **SAG** 14 (+2), **CAR** 5 (-3)
+*   **Sensi**: vista pura 36 m, Percezione passiva 12
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 12 (8.400 PE)
 *   **Tratti**:
     *   **Immobilità Adamantina**: Se non si muove, è indistinguibile da una statua normale.
 *   **Azioni**:
@@ -678,7 +926,12 @@
 ### **Guardiano Gravitazionale della Monade**
 *Aberrazione grande, senza allineamento*
 *   **Classe Armatura**: 18
-*   **Punti Ferita**: 150
+*   **Punti Ferita**: 150 (20d10 + 40)
+*   **Velocità**: 9 m, volare 9 m (fluttuare)
+*   **FOR** 20 (+5), **DES** 10 (+0), **COS** 14 (+2), **INT** 14 (+2), **SAG** 16 (+3), **CAR** 10 (+0)
+*   **Sensi**: vista cieca 36 m, Percezione passiva 13
+*   **Linguaggi**: telepatia 18 m
+*   **Grado di Sfida**: 9 (5.000 PE)
 *   **Tratti**:
     *   **Aura di Micro-Gravità**: Le frecce e i proiettili hanno svantaggio contro il guardiano.
 *   **Azioni**:
@@ -702,6 +955,9 @@
 *   **Punti Ferita**: 52 (7d10 + 14)
 *   **Velocità**: 15 m
 *   **FOR** 18 (+4), **DES** 12 (+1), **COS** 14 (+2), **INT** 2 (-4), **SAG** 12 (+1), **CAR** 6 (-2)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Panico del Branco*: Se un altro Gewirrbeastie entro 9 metri subisce danni, questo può muoversi fino a metà della sua velocità come reazione.
 *   **Azioni**:
@@ -714,6 +970,9 @@
 *   **Punti Ferita**: 58 (9d8 + 18)
 *   **Velocità**: 9 m
 *   **FOR** 14 (+2), **DES** 14 (+2), **COS** 14 (+2), **INT** 11 (0), **SAG** 14 (+2), **CAR** 10 (0)
+*   **Sensi**: vista pura 9 m, Percezione passiva 12
+*   **Linguaggi**: Tedesco, Comune
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Vista del Polline*: Vede creature invisibili ed esseri eterei entro 9 metri. Immune alla *Confusione* del Gewirrbeastie.
     *   *Disciplina d'Ordinanza*: Vantaggio ai tiri salvezza contro la condizione spaventato finché un Granatiere alleato è entro 3 metri.
@@ -734,6 +993,9 @@
 *   **Punti Ferita**: 18 (4d6 + 4)
 *   **Velocità**: 9 m, scalare 9 m
 *   **FOR** 8 (-1), **DES** 16 (+3), **COS** 12 (+1), **INT** 10 (0), **SAG** 16 (+3), **CAR** 14 (+2)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 13
+*   **Linguaggi**: Duende (Goblin), Comune
+*   **Grado di Sfida**: 1/2 (100 PE)
 *   **Tratti**:
     *   *Sente la Partitura*: Non può essere sorpreso finché si trova ad Aten. Conosce la direzione di ogni creatura che fa rumore entro 90 metri.
     *   *Nascosto nella Musica*: Può effettuare l'azione Nascondersi come azione bonus in un'area rumorosa.
@@ -746,8 +1008,12 @@
 *   **Classe Armatura**: 12
 *   **Punti Ferita**: 45 (10d10 - 10)
 *   **Velocità**: 3 m, volare 12 m
+*   **FOR** 6 (-2), **DES** 16 (+3), **COS** 8 (-1), **INT** 1 (-5), **SAG** 12 (+1), **CAR** 4 (-3)
 *   **Resistenze ai Danni**: Contundenti, perforanti, taglienti
 *   **Vulnerabilità ai Danni**: Tuono
+*   **Sensi**: vista cieca 9 m, Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Armonizzato*: Lo sciame canta a tempo con l'ambiente. Le creature al suo interno hanno svantaggio ai tiri salvezza di Concentrazione.
 *   **Azioni**:
@@ -760,6 +1026,9 @@
 *   **Velocità**: 9 m
 *   **FOR** 20 (+5), **DES** 8 (-1), **COS** 16 (+3), **INT** 6 (-2), **SAG** 12 (+1), **CAR** 1 (-5)
 *   **Immunità ai Danni**: Tuono, veleno, psichici
+*   **Sensi**: scurovisione 36 m, Percezione passiva 11
+*   **Linguaggi**: comprende i comandi dei Custodi
+*   **Grado di Sfida**: 6 (2.300 PE)
 *   **Tratti**:
     *   *Zona di Silenzio*: Nessun suono può essere prodotto entro 6 metri dal Guardiano (come l'incantesimo *Silenzio*). È una macchina dei Custodi e riferisce tutto ciò che vede agli Osservatori.
 *   **Azioni**:
@@ -778,6 +1047,9 @@
 *   **Punti Ferita**: 65 (10d8 + 20)
 *   **Velocità**: 12 m
 *   **FOR** 17 (+3), **DES** 13 (+1), **COS** 15 (+2), **INT** 10 (0), **SAG** 13 (+1), **CAR** 12 (+1)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Vogel (Choban)
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Cranio a Cupola*: Se il cavaliere si muove di almeno 6 metri in linea retta verso un bersaglio e lo colpisce con una Testata nello stesso turno, il bersaglio deve superare un tiro salvezza su Forza CD 14 o cadere prono.
     *   *Nato tra i Monti*: Ignora il terreno difficile causato da pendii, neve o macerie.
@@ -791,6 +1063,10 @@
 *   **Classe Armatura**: 13
 *   **Punti Ferita**: 33 (6d8 + 6)
 *   **Velocità**: 9 m, nuotare 15 m
+*   **FOR** 14 (+2), **DES** 15 (+2), **COS** 12 (+1), **INT** 11 (+0), **SAG** 13 (+1), **CAR** 10 (+0)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Vogel (Balikchi)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Trattenere il Respiro*: Può trattenere il respiro per 1 ora.
     *   *Pescatore di Perle*: Vantaggio alle prove di Percezione sott'acqua.
@@ -802,7 +1078,10 @@
 *   **Classe Armatura**: 14 (Grembiule di Cuoio)
 *   **Punti Ferita**: 22 (5d6 + 5)
 *   **Velocità**: 7,5 m, scalare 7,5 m
+*   **FOR** 10 (+0), **DES** 14 (+2), **COS** 12 (+1), **INT** 13 (+1), **SAG** 13 (+1), **CAR** 9 (-1)
 *   **Sensi**: Scurovisione 36 m, percezione tellurica 9 m
+*   **Linguaggi**: Vogel (Mayara)
+*   **Grado di Sfida**: 1/2 (100 PE)
 *   **Tratti**:
     *   *Scambiato per un Cucciolo*: La prima volta che una creatura che non sia un Vogel lo vede, deve superare una prova di Saggezza (Intuizione) CD 12 o considerare il Mayara innocuo finché non attacca.
 *   **Azioni**:
@@ -815,6 +1094,9 @@
 *   **Punti Ferita**: 78 (12d8 + 24)
 *   **Velocità**: 9 m
 *   **FOR** 12 (+1), **DES** 12 (+1), **COS** 14 (+2), **INT** 15 (+2), **SAG** 18 (+4), **CAR** 14 (+2)
+*   **Sensi**: Percezione passiva 14
+*   **Linguaggi**: Vogel (tutti e cinque i dialetti)
+*   **Grado di Sfida**: 5 (1.800 PE)
 *   **Tratti**:
     *   *Vecchia Luce*: Porta con sé una reliquia dei Custodi che emette luce intensa per 9 metri. Aberrazioni e Osservatori in quella luce hanno svantaggio ai tiri per colpire.
     *   *Incantesimi*: Basati su Saggezza (CD 15). A volontà: *luce*, *guida*; 3/giorno: *cura ferite*, *luce diurna*, *protezione dal bene e dal male*; 1/giorno: *esilio*.
@@ -831,6 +1113,10 @@
 *   **Classe Armatura**: 11
 *   **Punti Ferita**: 26 (4d8 + 8)
 *   **Velocità**: 12 m
+*   **FOR** 14 (+2), **DES** 12 (+1), **COS** 14 (+2), **INT** 4 (-3), **SAG** 11 (+0), **CAR** 5 (-3)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 1/2 (100 PE)
 *   **Tratti**:
     *   *Architetto*: In 8 ore un branco di Maiali dei Labirinti innalza muri di fango pressato e fichi. Una creatura persa in un labirinto di maiali deve superare ogni ora una prova di Intelligenza (Indagare) o Saggezza (Sopravvivenza) CD 15 o restare persa.
     *   *Carica*: Se si muove di 6 metri in linea retta e colpisce con la Zanna, +2d6 danni perforanti.
@@ -842,7 +1128,11 @@
 *   **Classe Armatura**: 14 (Armatura Naturale)
 *   **Punti Ferita**: 136 (13d12 + 52)
 *   **Velocità**: 3 m
+*   **FOR** 19 (+4), **DES** 6 (-2), **COS** 18 (+4), **INT** 7 (-2), **SAG** 14 (+2), **CAR** 12 (+1)
 *   **Immunità alle Condizioni**: Accecato, assordato, sfinimento
+*   **Sensi**: vista cieca 18 m, Percezione passiva 12
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 7 (2.900 PE)
 *   **Tratti**:
     *   *Falso Aspetto*: Finché resta immobile è indistinguibile da un normale boschetto, oppure da un accampamento, una fattoria o qualunque cosa l'osservatore desideri di più vedere.
     *   *Distanza Mutevole*: Gli attacchi a distanza contro di esso oltre 9 metri hanno svantaggio.
@@ -856,6 +1146,10 @@
 *   **Classe Armatura**: 14
 *   **Punti Ferita**: 45 (7d8 + 14)
 *   **Velocità**: 12 m, scalare 9 m
+*   **FOR** 16 (+3), **DES** 16 (+3), **COS** 14 (+2), **INT** 3 (-4), **SAG** 13 (+1), **CAR** 6 (-2)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Invisibilità Naturale*: Il predatore è permanentemente *invisibile*. *Fuoco Fatato*, *Vedere l'Invisibilità* o una *Lanterna Rivelatrice* lo rivelano normalmente.
     *   *Balzo*: Se si muove di 6 metri verso una creatura e la colpisce con gli Artigli, il bersaglio deve superare un tiro salvezza su Forza CD 13 o cadere prono.
@@ -872,8 +1166,12 @@
 *   **Classe Armatura**: 13 (Armatura Naturale)
 *   **Punti Ferita**: 85 (10d10 + 30)
 *   **Velocità**: 12 m
+*   **FOR** 17 (+3), **DES** 12 (+1), **COS** 16 (+3), **INT** 4 (-3), **SAG** 12 (+1), **CAR** 5 (-3)
 *   **Resistenze ai Danni**: Veleno
 *   **Immunità alle Condizioni**: Affascinato, spaventato
+*   **Sensi**: vista cieca 9 m, scurovisione 18 m, Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 5 (1.800 PE)
 *   **Tratti**:
     *   *Corpo Alveare*: L'ospite un tempo era un animale comune. Quando scende a 0 punti ferita, ne esplode fuori uno *Sciame di Parassiti* (usate lo *Sciame di Insetti*, danni da veleno).
     *   *Fiutare la Carne*: Vista cieca 9 m contro le creature a sangue caldo.
@@ -896,6 +1194,7 @@
 *   **Immunità ai Danni**: Psichici
 *   **Sensi**: Vista pura 36 m
 *   **Grado di Sfida**: 17
+*   **Linguaggi**: tutte, telepatia 90 m
 *   **Tratti**:
     *   *Cinque Volti*: L'Uomo Qualunque ha cinque volti e dispone di cinque reazioni per round (una per volto). Non può essere sorpreso.
     *   *Ragione Collettiva*: Per ogni Holvenista entro 1,5 km consapevole della sua presenza, ottiene +1 alla CA (massimo +5).
@@ -913,6 +1212,9 @@
 *   **Punti Ferita**: 52 (7d10 + 14)
 *   **Velocità**: 9 m
 *   **FOR** 16 (+3), **DES** 6 (-2), **COS** 14 (+2), **INT** 12 (+1), **SAG** 16 (+3), **CAR** 14 (+2)
+*   **Sensi**: Percezione passiva 13
+*   **Linguaggi**: Zhuado (soprattutto linguaggio del corpo)
+*   **Grado di Sfida**: 1 (200 PE)
 *   **Tratti**:
     *   *Pacifista*: Uno Zhuado non attacca mai per primo e non ferisce mai un altro Zhuado. Può comunque spingere, afferrare e proteggere.
     *   *Legame del Tocco*: Finché tocca un'altra creatura amica, lo Zhuado e quella creatura hanno vantaggio ai tiri salvezza su Saggezza e alle prove per aiutarsi a vicenda.
@@ -939,6 +1241,9 @@
 *   **Velocità**: 9 m, nuotare 9 m
 *   **FOR** 22 (+6), **DES** 10 (0), **COS** 20 (+5), **INT** 12 (+1), **SAG** 14 (+2), **CAR** 16 (+3)
 *   **Resistenze ai Danni**: Contundenti, perforanti e taglienti da attacchi non magici
+*   **Sensi**: scurovisione 18 m, Percezione passiva 12
+*   **Linguaggi**: Rapa Nui
+*   **Grado di Sfida**: 10 (5.900 PE)
 *   **Tratti**:
     *   *Risorto dalla Pietra*: Dalla pelle grigia e massiccio, un Moaiman è un antenato pietrificato riportato in vita da un rituale. Se scende a 0 punti ferita torna di pietra; un nuovo rituale può risvegliarlo.
     *   *Terra dal Mare*: Ogni Moaiman risorto fa emergere nuova terra dal mare (in questa campagna, qualche ettaro l'anno).
@@ -952,6 +1257,10 @@
 *   **Classe Armatura**: 13
 *   **Punti Ferita**: 45 (6d10 + 12)
 *   **Velocità**: Nuotare 21 m
+*   **FOR** 16 (+3), **DES** 14 (+2), **COS** 14 (+2), **INT** 6 (-2), **SAG** 12 (+1), **CAR** 5 (-3)
+*   **Sensi**: vista cieca 18 m, Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Arrembaggio*: Può balzare fuori dall'acqua fino a 4,5 metri sul ponte di una nave come parte del movimento.
     *   *Ecolocalizzazione*: Vista cieca 18 m sott'acqua.
@@ -966,6 +1275,10 @@
 *   **Classe Armatura**: 13 (Armatura Naturale)
 *   **Punti Ferita**: 59 (7d10 + 21)
 *   **Velocità**: 6 m, nuotare 15 m
+*   **FOR** 18 (+4), **DES** 12 (+1), **COS** 16 (+3), **INT** 3 (-4), **SAG** 10 (+0), **CAR** 6 (-2)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Ferocia Xenonesiana*: Vantaggio ai tiri per colpire contro una creatura che ha qualcosa che vuole (cibo, un compagno, una spiaggia).
     *   *Guerra di Colonia*: Le foche predone viaggiano in gruppo; su una spiaggia ce ne sono sempre altre 2d6.
@@ -979,6 +1292,9 @@
 *   **Punti Ferita**: 95 (10d10 + 40)
 *   **Velocità**: 12 m
 *   **FOR** 21 (+5), **DES** 12 (+1), **COS** 18 (+4), **INT** 5 (-3), **SAG** 10 (0), **CAR** 6 (-2)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: Blemmye
+*   **Grado di Sfida**: 5 (1.800 PE)
 *   **Tratti**:
     *   *Senza Testa*: Come il Blemmye Bruta.
     *   *Nato per la Guerra*: Una varietà dalla vita breve nata dagli incroci disperati dei Bruta di Dofyroza contro i giapponesi. Immune alla condizione spaventato; vantaggio alle prove di Forza.
@@ -994,6 +1310,10 @@
 *   **Classe Armatura**: 15 (Armatura Naturale)
 *   **Punti Ferita**: 184 (16d20 + 16)
 *   **Velocità**: 12 m
+*   **FOR** 25 (+7), **DES** 8 (-1), **COS** 12 (+1), **INT** 2 (-4), **SAG** 10 (+0), **CAR** 5 (-3)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 11 (7.200 PE)
 *   **Tratti**:
     *   *Campione del Branco*: I maschi combattono battaglie furiose nella stagione degli amori; il vincitore squarcia il collo dello sconfitto con il suo corno affilato.
 *   **Azioni**:
@@ -1006,6 +1326,10 @@
 *   **Classe Armatura**: 13 (Armatura Naturale)
 *   **Punti Ferita**: 52 (7d10 + 14)
 *   **Velocità**: 6 m, nuotare 9 m
+*   **FOR** 18 (+4), **DES** 10 (+0), **COS** 14 (+2), **INT** 2 (-4), **SAG** 10 (+0), **CAR** 5 (-3)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Esca di Vermi*: Forme parassitarie simili a vermi scavate nel muso e nel dorso fanno da esca; ha vantaggio alle prove di Furtività in acqua.
     *   *Portatore del Parassita*: Una creatura morsa deve superare un tiro salvezza su Costituzione CD 13 o essere infestata (vedi l'*Ospite del Parassita Antilliano*).
@@ -1017,6 +1341,10 @@
 *   **Classe Armatura**: 12 (Armatura Naturale)
 *   **Punti Ferita**: 68 (8d10 + 24)
 *   **Velocità**: 12 m, nuotare 9 m
+*   **FOR** 20 (+5), **DES** 10 (+0), **COS** 16 (+3), **INT** 2 (-4), **SAG** 13 (+1), **CAR** 7 (-2)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Cacciatore della Nebbia*: Vantaggio alle prove di Percezione nella nebbia e in oscuramento pesante, e attacca con vantaggio le creature che sente ma non vede.
     *   *Addomesticabile*: Gli Ainu di Minamiguchi li addomesticano come compagni di caccia (Addestrare Animali CD 18 in un mese).
@@ -1031,6 +1359,10 @@
 *   **Classe Armatura**: 13 (Pelle Dipinta)
 *   **Punti Ferita**: 45 (6d8 + 18)
 *   **Velocità**: 9 m
+*   **FOR** 16 (+3), **DES** 12 (+1), **COS** 16 (+3), **INT** 9 (-1), **SAG** 14 (+2), **CAR** 9 (-1)
+*   **Sensi**: scurovisione 9 m, Percezione passiva 12
+*   **Linguaggi**: Bogb'bo
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Moscerino Benedetto*: Uno sciame di moscerini sacri segue il pastore. Una volta al giorno può avvisarlo del pericolo: il pastore non può essere sorpreso.
     *   *Guerriero Dipinto*: I guerrieri Bogb'bo si dipingono il corpo e vanno in battaglia nudi per intimidire i nemici; vantaggio alle prove di Carisma (Intimidire).
@@ -1043,6 +1375,11 @@
 *Umanoide medio (umano), legale buono*
 *   **Classe Armatura**: 18 (Armatura Completa)
 *   **Punti Ferita**: 52 (8d8 + 16)
+*   **Velocità**: 9 m
+*   **FOR** 16 (+3), **DES** 10 (+0), **COS** 14 (+2), **INT** 11 (+0), **SAG** 12 (+1), **CAR** 15 (+2)
+*   **Sensi**: Percezione passiva 11
+*   **Linguaggi**: Comune (arcaico), Camelotiano
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Antico Giuramento*: A lungo restii alle armi da fuoco degli Hy-Brasiliani, i cavalieri avaloniani combattono con la spada; vantaggio ai tiri salvezza contro la condizione spaventato.
 *   **Azioni**:
@@ -1055,6 +1392,10 @@
 *   **Classe Armatura**: 14 (Armatura Naturale)
 *   **Punti Ferita**: 105 (10d12 + 40)
 *   **Velocità**: 9 m, nuotare 12 m
+*   **FOR** 20 (+5), **DES** 10 (+0), **COS** 18 (+4), **INT** 3 (-4), **SAG** 11 (+0), **CAR** 6 (-2)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 5 (1.800 PE)
 *   **Tratti**:
     *   *Erbivoro*: Un pinguino altissimo delle giungle di epatiche; attacca solo se minacciato.
 *   **Azioni**:
@@ -1067,6 +1408,10 @@
 *   **Classe Armatura**: 14
 *   **Punti Ferita**: 27 (6d6 + 6)
 *   **Velocità**: 9 m, volare 12 m
+*   **FOR** 10 (+0), **DES** 18 (+4), **COS** 12 (+1), **INT** 4 (-3), **SAG** 12 (+1), **CAR** 6 (-2)
+*   **Sensi**: scurovisione 18 m, Percezione passiva 11
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 2 (450 PE)
 *   **Tratti**:
     *   *Cacciatore di Duendes*: Importato dalla Spagna da Atlas per dare la caccia ai Duendes fuggiti. Vantaggio agli attacchi contro le creature Piccole.
     *   *Morso Mutante*: Un umanoide morso deve superare un tiro salvezza su Costituzione CD 12; dopo tre fallimenti comincia a mutare in una forma simile a un chupacabra (lo cura *Ristorare Superiore*).
@@ -1078,7 +1423,11 @@
 *   **Classe Armatura**: 13
 *   **Punti Ferita**: 60 (8d10 + 16)
 *   **Velocità**: 9 m (forma di terra) o nuotare 18 m (forma d'acqua)
+*   **FOR** 16 (+3), **DES** 12 (+1), **COS** 14 (+2), **INT** 10 (+0), **SAG** 14 (+2), **CAR** 10 (+0)
 *   **Immunità ai Danni**: Freddo
+*   **Sensi**: scurovisione 36 m, Percezione passiva 12
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 3 (700 PE)
 *   **Tratti**:
     *   *Due Forme*: Con un'azione il Ningen passa da una pallida forma terrestre con le gambe a una forma marina con la coda di pesce. Nessuno sa cosa vogliano.
     *   *Mimetismo nel Ghiaccio*: Invisibile sul Muro di Ghiaccio finché resta immobile.
@@ -1090,5 +1439,9 @@
 *   **Classe Armatura**: 13
 *   **Punti Ferita**: 3 (1d4 + 1)
 *   **Velocità**: 9 m, scalare 9 m
+*   **FOR** 3 (-4), **DES** 16 (+3), **COS** 12 (+1), **INT** 2 (-4), **SAG** 10 (+0), **CAR** 4 (-3)
+*   **Sensi**: Percezione passiva 10
+*   **Linguaggi**: —
+*   **Grado di Sfida**: 0 (10 PE)
 *   **Azioni**:
     *   *Artiglio d'Inchiostro*: +5 al tiro per colpire, 1 danno perforante; il bersaglio resta marcato con inchiostro colorato permanente. Una razza domestica usata per tatuare in tutto l'arcipelago.

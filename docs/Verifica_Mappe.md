@@ -11,7 +11,7 @@ Legenda gravità:
 - ⚪ **Non sulla mappa**: invenzione del progetto, compatibile ma senza riscontro cartografico.
 
 > [!NOTE]
-> **Stato (11 dicembre 2026, PR #1)**: le correzioni proposte qui sono state applicate in italiano e in inglese. La Parte II è corretta (sezione 5); i capitoli 1–29, i Cancelli, il bestiario e gli oggetti sono allineati alle mappe (sezioni 2–4 e 6). I luoghi senza riscontro sono segnati **[Oltre le Mappe]** / **[Beyond the Maps]** invece di essere cancellati. La lore mancante di Map1 (sezione 7) è diventata la **Parte III, Capitoli 42–56**, con 13 nuove creature (Regioni 34–37) e 10 nuovi oggetti. Il resto di questo documento descrive lo stato **prima** delle correzioni. Restano aperte solo le schede senza caratteristiche complete della Parte I (sezione 8).
+> **Stato (11 dicembre 2026, PR #1)**: le correzioni proposte qui sono state applicate in italiano e in inglese. La Parte II è corretta (sezione 5); i capitoli 1–29, i Cancelli, il bestiario e gli oggetti sono allineati alle mappe (sezioni 2–4 e 6). I luoghi senza riscontro sono segnati **[Oltre le Mappe]** / **[Beyond the Maps]** invece di essere cancellati. La lore mancante di Map1 (sezione 7) è diventata la **Parte III, Capitoli 42–56**, con 13 nuove creature (Regioni 34–37) e 10 nuovi oggetti. Il resto di questo documento descrive lo stato **prima** delle correzioni. Anche le schede incomplete della sezione 8 sono state completate (PR #2): tutte le 83 creature hanno velocità, caratteristiche, sensi, linguaggi e Grado di Sfida.
 
 ---
 
