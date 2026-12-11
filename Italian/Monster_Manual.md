@@ -199,9 +199,9 @@
 ### **Re Scimmia di Bambù (Lemuria/Mu)**
 *Folletto medio, caotico buono*
 *   **Classe Armatura**: 16
-*   **Punti Ferita**: 39 (6d8 + 12)
+*   **Punti Ferita**: 40 (9d8)
 *   **Velocità**: 12 m, scalare 12 m
-*   **FOR** 14 (+2), **DES** 18 (+4), **COS** 14 (+2), **INT** 13 (+1), **SAG** 15 (+2), **CAR** 16 (+3)
+*   **FOR** 14 (+2), **DES** 18 (+4), **COS** 11 (+0), **INT** 13 (+1), **SAG** 15 (+2), **CAR** 16 (+3)
 *   **Sensi**: scurovisione 18 m, Percezione passiva 12
 *   **Linguaggi**: Comune, Silvano
 *   **Grado di Sfida**: 4 (1.100 PE)
@@ -249,9 +249,9 @@
 ### **Ombra del Vuoto**
 *Non-morto/aberrazione medio, caotico malvagio*
 *   **Classe Armatura**: 14
-*   **Punti Ferita**: 38 (7d8 + 7)
+*   **Punti Ferita**: 40 (9d8)
 *   **Velocità**: 12 m, volare 12 m (fluttuare)
-*   **FOR** 6 (-2), **DES** 16 (+3), **COS** 13 (+1), **INT** 10 (+0), **SAG** 12 (+1), **CAR** 14 (+2)
+*   **FOR** 6 (-2), **DES** 16 (+3), **COS** 11 (+0), **INT** 10 (+0), **SAG** 12 (+1), **CAR** 14 (+2)
 *   **Resistenze**: Danni fisici non magici.
 *   **Sensi**: scurovisione 36 m, Percezione passiva 11
 *   **Linguaggi**: comprende le lingue che conosceva in vita
@@ -817,9 +817,9 @@
 ### **Golem del Falcone**
 *Costrutto grande, legale neutrale*
 *   **Classe Armatura**: 18
-*   **Punti Ferita**: 114 (12d10 + 48)
+*   **Punti Ferita**: 110 (13d10 + 39)
 *   **Velocità**: 9 m, volare 24 m
-*   **FOR** 18 (+4), **DES** 16 (+3), **COS** 18 (+4), **INT** 3 (-4), **SAG** 14 (+2), **CAR** 1 (-5)
+*   **FOR** 18 (+4), **DES** 16 (+3), **COS** 16 (+3), **INT** 3 (-4), **SAG** 14 (+2), **CAR** 1 (-5)
 *   **Sensi**: scurovisione 36 m, Percezione passiva 12
 *   **Linguaggi**: comprende le lingue del suo creatore
 *   **Grado di Sfida**: 6 (2.300 PE)
@@ -836,9 +836,9 @@
 ### **Scout Rapido di Argentum**
 *Umanoide medio, caotico neutrale*
 *   **Classe Armatura**: 15
-*   **Punti Ferita**: 38 (7d8 + 7)
+*   **Punti Ferita**: 40 (9d8)
 *   **Velocità**: 18 m
-*   **FOR** 10 (+0), **DES** 18 (+4), **COS** 12 (+1), **INT** 12 (+1), **SAG** 14 (+2), **CAR** 12 (+1)
+*   **FOR** 10 (+0), **DES** 18 (+4), **COS** 11 (+0), **INT** 12 (+1), **SAG** 14 (+2), **CAR** 12 (+1)
 *   **Sensi**: Percezione passiva 12
 *   **Linguaggi**: Comune
 *   **Grado di Sfida**: 2 (450 PE)
@@ -855,9 +855,9 @@
 ### **Clone Difettoso**
 *Umanoide medio, caotico neutrale*
 *   **Classe Armatura**: 12
-*   **Punti Ferita**: 27 (5d8 + 5)
+*   **Punti Ferita**: 30 (4d8 + 12)
 *   **Velocità**: 9 m
-*   **FOR** 14 (+2), **DES** 10 (+0), **COS** 13 (+1), **INT** 6 (-2), **SAG** 8 (-1), **CAR** 6 (-2)
+*   **FOR** 14 (+2), **DES** 10 (+0), **COS** 16 (+3), **INT** 6 (-2), **SAG** 8 (-1), **CAR** 6 (-2)
 *   **Sensi**: Percezione passiva 9
 *   **Linguaggi**: Comune
 *   **Grado di Sfida**: 1/2 (100 PE)
@@ -888,9 +888,9 @@
 ### **Kraken Celestiale (Gassoso)**
 *Aberrazione enorme, neutrale malvagio*
 *   **Classe Armatura**: 16
-*   **Punti Ferita**: 199 (19d12 + 76)
+*   **Punti Ferita**: 200 (16d12 + 96)
 *   **Velocità**: Volo 18 m (levitazione)
-*   **FOR** 23 (+6), **DES** 12 (+1), **COS** 18 (+4), **INT** 12 (+1), **SAG** 13 (+1), **CAR** 12 (+1)
+*   **FOR** 23 (+6), **DES** 12 (+1), **COS** 22 (+6), **INT** 12 (+1), **SAG** 13 (+1), **CAR** 12 (+1)
 *   **Sensi**: vista cieca 36 m, Percezione passiva 11
 *   **Linguaggi**: comprende il Primordiale ma non può parlare
 *   **Grado di Sfida**: 11 (7.200 PE)
@@ -926,9 +926,9 @@
 ### **Guardiano Gravitazionale della Monade**
 *Aberrazione grande, senza allineamento*
 *   **Classe Armatura**: 18
-*   **Punti Ferita**: 152 (16d10 + 64)
+*   **Punti Ferita**: 150 (20d10 + 40)
 *   **Velocità**: 9 m, volare 9 m (fluttuare)
-*   **FOR** 20 (+5), **DES** 10 (+0), **COS** 18 (+4), **INT** 14 (+2), **SAG** 16 (+3), **CAR** 10 (+0)
+*   **FOR** 20 (+5), **DES** 10 (+0), **COS** 14 (+2), **INT** 14 (+2), **SAG** 16 (+3), **CAR** 10 (+0)
 *   **Sensi**: vista cieca 36 m, Percezione passiva 13
 *   **Linguaggi**: telepatia 18 m
 *   **Grado di Sfida**: 9 (5.000 PE)

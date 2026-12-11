@@ -199,9 +199,9 @@
 ### **Bamboo Monkey King (Lemuria/Mu)**
 *Medium fey, chaotic good*
 *   **Armor Class**: 16
-*   **Hit Points**: 39 (6d8 + 12)
+*   **Hit Points**: 40 (9d8)
 *   **Speed**: 40 ft., climb 40 ft.
-*   **STR** 14 (+2), **DEX** 18 (+4), **CON** 14 (+2), **INT** 13 (+1), **WIS** 15 (+2), **CHA** 16 (+3)
+*   **STR** 14 (+2), **DEX** 18 (+4), **CON** 11 (+0), **INT** 13 (+1), **WIS** 15 (+2), **CHA** 16 (+3)
 *   **Senses**: darkvision 60 ft., passive Perception 12
 *   **Languages**: Common, Sylvan
 *   **Challenge**: 4 (1,100 XP)
@@ -249,9 +249,9 @@
 ### **Void Shadow**
 *Medium undead/aberration, chaotic evil*
 *   **Armor Class**: 14
-*   **Hit Points**: 38 (7d8 + 7)
+*   **Hit Points**: 40 (9d8)
 *   **Speed**: 40 ft., fly 40 ft. (hover)
-*   **STR** 6 (-2), **DEX** 16 (+3), **CON** 13 (+1), **INT** 10 (+0), **WIS** 12 (+1), **CHA** 14 (+2)
+*   **STR** 6 (-2), **DEX** 16 (+3), **CON** 11 (+0), **INT** 10 (+0), **WIS** 12 (+1), **CHA** 14 (+2)
 *   **Resistances**: Non-magical physical damage.
 *   **Senses**: darkvision 120 ft., passive Perception 11
 *   **Languages**: understands the languages it knew in life
@@ -817,9 +817,9 @@
 ### **Falcon Golem**
 *Large construct, lawful neutral*
 *   **Armor Class**: 18
-*   **Hit Points**: 114 (12d10 + 48)
+*   **Hit Points**: 110 (13d10 + 39)
 *   **Speed**: 30 ft., fly 80 ft.
-*   **STR** 18 (+4), **DEX** 16 (+3), **CON** 18 (+4), **INT** 3 (-4), **WIS** 14 (+2), **CHA** 1 (-5)
+*   **STR** 18 (+4), **DEX** 16 (+3), **CON** 16 (+3), **INT** 3 (-4), **WIS** 14 (+2), **CHA** 1 (-5)
 *   **Senses**: darkvision 120 ft., passive Perception 12
 *   **Languages**: understands its creator's languages
 *   **Challenge**: 6 (2,300 XP)
@@ -836,9 +836,9 @@
 ### **Argentum Fast Scout**
 *Medium humanoid, chaotic neutral*
 *   **Armor Class**: 15
-*   **Hit Points**: 38 (7d8 + 7)
+*   **Hit Points**: 40 (9d8)
 *   **Speed**: 60 ft.
-*   **STR** 10 (+0), **DEX** 18 (+4), **CON** 12 (+1), **INT** 12 (+1), **WIS** 14 (+2), **CHA** 12 (+1)
+*   **STR** 10 (+0), **DEX** 18 (+4), **CON** 11 (+0), **INT** 12 (+1), **WIS** 14 (+2), **CHA** 12 (+1)
 *   **Senses**: passive Perception 12
 *   **Languages**: Common
 *   **Challenge**: 2 (450 XP)
@@ -855,9 +855,9 @@
 ### **Defective Clone**
 *Medium humanoid, chaotic neutral*
 *   **Armor Class**: 12
-*   **Hit Points**: 27 (5d8 + 5)
+*   **Hit Points**: 30 (4d8 + 12)
 *   **Speed**: 30 ft.
-*   **STR** 14 (+2), **DEX** 10 (+0), **CON** 13 (+1), **INT** 6 (-2), **WIS** 8 (-1), **CHA** 6 (-2)
+*   **STR** 14 (+2), **DEX** 10 (+0), **CON** 16 (+3), **INT** 6 (-2), **WIS** 8 (-1), **CHA** 6 (-2)
 *   **Senses**: passive Perception 9
 *   **Languages**: Common
 *   **Challenge**: 1/2 (100 XP)
@@ -888,9 +888,9 @@
 ### **Celestial Kraken (Gaseous)**
 *Huge aberration, neutral evil*
 *   **Armor Class**: 16
-*   **Hit Points**: 199 (19d12 + 76)
+*   **Hit Points**: 200 (16d12 + 96)
 *   **Speed**: Fly 60 ft. (levitation)
-*   **STR** 23 (+6), **DEX** 12 (+1), **CON** 18 (+4), **INT** 12 (+1), **WIS** 13 (+1), **CHA** 12 (+1)
+*   **STR** 23 (+6), **DEX** 12 (+1), **CON** 22 (+6), **INT** 12 (+1), **WIS** 13 (+1), **CHA** 12 (+1)
 *   **Senses**: blindsight 120 ft., passive Perception 11
 *   **Languages**: understands Primordial but can't speak
 *   **Challenge**: 11 (7,200 XP)
@@ -926,9 +926,9 @@
 ### **Gravitational Guardian of the Monad**
 *Large aberration, unaligned*
 *   **Armor Class**: 18
-*   **Hit Points**: 152 (16d10 + 64)
+*   **Hit Points**: 150 (20d10 + 40)
 *   **Speed**: 30 ft., fly 30 ft. (hover)
-*   **STR** 20 (+5), **DEX** 10 (+0), **CON** 18 (+4), **INT** 14 (+2), **WIS** 16 (+3), **CHA** 10 (+0)
+*   **STR** 20 (+5), **DEX** 10 (+0), **CON** 14 (+2), **INT** 14 (+2), **WIS** 16 (+3), **CHA** 10 (+0)
 *   **Senses**: blindsight 120 ft., passive Perception 13
 *   **Languages**: telepathy 60 ft.
 *   **Challenge**: 9 (5,000 XP)
