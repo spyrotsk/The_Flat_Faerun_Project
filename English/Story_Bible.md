@@ -7,7 +7,7 @@ The year is 1830. In 1522 the crew of Magellan's *Trinidad* saw the Antarctic Ic
 The players are members of **"The Flight of the Eagle"**, a secret international expedition aboard the experimental airship _Aetherius_. Their mission: map the Unknown World (Ignotum Mundo) and secure its resources before rival factions.
 
 > [!NOTE]
-> **How to read Part I.** Part I is the Royal Society of Aether's chronicle of the Infinite Earth. Where it matches the explorers' maps (*Map1.jpg* and *Map2.jpg*), it has been aligned with them. Chapters marked **[Beyond the Maps]** describe places that appear on no chart (the "planetary" continents, Rupes Nigra, Nibiru…): they are the Society's theories, Keeper secrets or lands even deeper than Akupara, and the DM can treat them as true, false or not yet discovered.
+> **How to read Part I.** Part I is the Royal Society of Aether's chronicle of the Infinite Earth, aligned with the explorers' maps (*Map1.jpg* and *Map2.jpg*). Where the Society used its own code-names ("Mars", "Saturn", "Ophir", "Nibiru"…), each chapter says which real place on the maps they refer to; details that come from the campaign rather than the maps are marked "in this campaign".
 
 ---
 
@@ -66,13 +66,13 @@ In the north-east of Akupara, between the Ocean of Destiny and the Frozen Wastes
     *   **The Obsidian Plains**: Fields of volcanic glass where the "Fire Walkers" live.
     *   **Mu-Gong Temples**: Ancient monkey king shrines hidden in bamboo forests.
 
-## Chapter 5: The Outer Darkness and the Keepers [Beyond the Maps]
+## Chapter 5: The Outer Darkness and the Keepers (Panoptica and the Sea of Shadows)
 **Theme**: Cosmic Horror, Lovecraftian, The Truth.
 
-Reaching the edge of the second ring, the Known World's sun fades into a distant star.
+In the far south-east of Akupara, past Horus and the Ascending Isles, the light of the Known World's sun fades over the **Sea of Shadows** and the **Abyssal Ocean**. There, on a small island, stands **Panoptica, "the Gaze of the All-Seeing Eye"**: the Royal Society's "Outer Darkness" has a place on the map after all.
 *   **Key Locations**:
-    *   **The Omega Barrier**: A dome that holds in the atmosphere.
-    *   **The Black Pyramid**: Control center for the simulation/terradome.
+    *   **Panoptica**: In this campaign, the seat of the **Black Pyramid**, the Keepers' control centre, from which they watch every ring of the world.
+    *   **The Omega Barrier**: The dome that holds in the atmosphere; seen from Panoptica it is a dark sky without stars, and it touches the sea beyond the **Tiffin Storm** (Chapter 29).
 *   **The Conflict**: The players meet the "Keepers" (Grey Aliens/Observers). They reveal that Earth is a preserve/farm.
 *   **Climax**: The players must decide: destroy the barrier to free humanity (risking atmospheric bleed) or usurp the Keepers and become Earth's new jailers.
 
@@ -81,11 +81,11 @@ Reaching the edge of the second ring, the Known World's sun fades into a distant
 
 Akupara holds the "Divine Continents", named after ancient Earth deities: **Anubis, "The Supercolony"** in the north (on the Bay of Boudin), **Amun-Ra, "Stronghold of the Nephilim"** in the east, and **Horus, "The Great Pillar of Akupara"** in the south-east (Chapter 24). **Thoth**, by contrast, is a nomad continent of Atlas (Chapter 39). Egypt's own colonies in Atlas carry the revived **Kemetic** faith of the Copts exiled after the Black Moon.
 *   **Key Locations**:
-    *   **Helios Prime (Land of Ra)** [Beyond the Maps]: A continent of perpetual sunlight and golden deserts.
+    *   **Helios Prime (Land of Ra)**: In this campaign, the inland deserts of **Amun-Ra**, under a sun that never sets.
     *   **The Anubis Supercolony**: In this campaign, a dark land where the "non-death" virus was born and where the dead move like a single hive.
     *   **The Library of Thoth**: An infinite archive containing the history of all previous timeline resets, carried on the follower islands of Thoth, or perhaps hidden in **Psychonographa, "The Phantom Library"**.
 *   **The Conflict**: Players must find the "Book of Origins" at Thoth to understand how to bypass the Omega Barrier. They are pursued by the Anubian Guard.
-*   **Sub-Regions** [Beyond the Maps]:
+*   **Sub-Regions** (in this campaign, all on Amun-Ra and the Sea of Turan):
     *   **The River Styx**: A black river that flows backward.
     *   **Giza Pyramid II**: An exact, pristine replica of the Earth one, but functioning as a power plant.
     *   **The Scorpion Desert**: Desert inhabited by giant arachnids.
@@ -98,22 +98,23 @@ Akupara holds the "Divine Continents", named after ancient Earth deities: **Anub
     *   **Cities of Castor and Pollux**: Twin colonial cities that mirror each other perfectly but exist in different time phases.
 *   **The Conflict**: The paradigm of pairs reaches people too. Players encounter their "Simulacrum" versions. To pass, they must defeat or merge with their alternate selves.
 
-## Chapter 8: The Celestial Continents (Mars, Venus, Jupiter) [Beyond the Maps]
+## Chapter 8: The Celestial Continents (Umurangi, Oikiosa and Aurora)
 **Theme**: Alien Civilizations, High Tech, War of the Worlds.
 
-The Royal Society's secret charts show lands with planet names. In this setting, "planets" are not spheres in space, but other continents across the plane.
+The Royal Society code-names some lands of Akupara after the planets, believing that "planets" are not spheres in space but continents across the plane. The explorers' charts give them their real names.
 *   **Key Locations**:
-    *   **The Red Plains of Mars**: Home to a warrior race of red-skinned humanoids (The Martians).
-    *   **The Cloud-Forests of Venus**: A psychedelic jungle inhabited by telepathic plants and "Grey Aliens" (different from the Observers).
+    *   **"Mars": Umurangi, the Lands of Red Rain**: On the Ocean of Destiny, north-east Akupara, where the rain falls blood-red. Home to a warrior race of red-skinned humanoids (the "Martians").
+    *   **"Venus": Oikiosa, the Psychic Melting Pot**: A small island of the Glacial Ocean near Eden, covered in a psychedelic jungle of telepathic plants and inhabited by "Grey Aliens" (different from the Observers).
+    *   **Aurora, Audience of the Northern Lights**: An island of the Torrential Ocean where, in this campaign, the Martians and the Keepers meet under the lights to negotiate.
 *   **The Conflict**: A war is brewing between Mars and the Keepers. Players can shift the balance, potentially gaining an army to storm the Ice Wall.
 
-## Chapter 9: The Outer Wastes and the Halls of Amenti [Beyond the Maps]
+## Chapter 9: The Outer Wastes and the Halls of Amenti (Niflheim and Hyperborea)
 **Theme**: Metaphysical, The Source, The End.
 
-The farthest ring before the Void.
+The last lands before the Void.
 *   **Key Locations**:
-    *   **Amenti**: The Halls of Judgment.
-    *   **The Summer Gate**: The real exit from the Infinite Earth simulation.
+    *   **Amenti, the Halls of Judgment**: In this campaign they are the six gates of **Niflheim, "the Land of the Six Gates"**, in the south-east of Akupara: every soul that passes is weighed at one of them.
+    *   **The Summer Gate**: The real exit from the Infinite Earth simulation is **Hyperborea**, the swirling portal set in the Walls of Asgard, beyond which lies Valhalla (Chapters 3 and 20).
 *   **Final Choice**: Leave the simulation to join the "True Reality" or stay and become the Gods of the Infinite Earth.
 
 ## Chapter 10: The Golden Empire (Amazonia, El Dorado and Paititi)
@@ -126,14 +127,14 @@ The Golden Empire of legend is scattered across three maps' worth of places.
     *   **Paititi, "Land of Empty Towers"**: An island near Pitatia whose animals build towers of giant snail shells; the natives revere them as holy (Chapter 49). In this campaign, the legend of its Fountain of Youth comes from the rejuvenating shell-buildings of the Ryukyu Kingdom on Earth.
 *   **The Conflict**: Ghosts of Conquistadors and modern treasure hunters besiege the treasures of El Dorado. Players must earn the trust of the Amazons to reach the healing waters.
 
-## Chapter 11: The Heavy Realms (Jupiter and Saturn) [Beyond the Maps]
+## Chapter 11: The Heavy Realms (Eiwass, the Carousel Ocean and the Torrential Ocean)
 **Theme**: High Gravity, Crystalline Technology, Time Dilation.
 
-Far beyond Mars, the landmasses become immense and gravity crushing.
+The Royal Society calls them "Saturn" and "Jupiter". On the map they lie in western and southern Akupara.
 *   **Key Locations**:
-    *   **The Rings of Saturn**: Physical rings of floating islands orbiting a central magnetic vortex.
-    *   **The Jovian Storm Plains**: A land of perpetual hurricanes where the "Thunder Kings" rule.
-*   **The Conflict**: Time flows slower here. A day spent exploring Saturn costs a year in the Known World. Players must weigh the value of "Graviton Tech" found here against lost time.
+    *   **"The Rings of Saturn": the Carousel Ocean**: A circular ocean around **Eiwass, "the Levitating Continent"**, and the islet of **Nuit, "Heaven's Gate"**. Rings of floating islands orbit Eiwass around a central magnetic vortex.
+    *   **"The Jovian Storm Plains": the Torrential Ocean**: Perpetual hurricanes between **New Taured ("Gone with the Wind")** and **Siwasiguo ("Home of the Flaming Emperor")**, where the "Thunder Kings" rule.
+*   **The Conflict**: Time flows slower here. A day spent exploring Eiwass costs a year in the Known World (compare the Kun Lun Sea, Chapter 47). Players must weigh the value of "Graviton Tech" found here against lost time.
 
 ## Chapter 12: Thule and the Black Sun
 **Theme**: Occult Lodges, Dark Magic, The Counter-Expedition.
@@ -152,14 +153,14 @@ The space between continents is not just empty water. Atlas has the **Hathornian
     *   **Scylla & Charybdis, Home of the Harpies**: The isles that lure navigators to ruin.
 *   **The Conflict**: The *Aetherius* might need to land for repairs or face the "Sky Whales" that breach the surface to hunt in the lower atmosphere.
 
-## Chapter 14: The Center of the World (Rupes Nigra) [Beyond the Maps]
+## Chapter 14: The Center of the World (Rupes Nigra and the Spotlight Sea)
 **Theme**: Magnetic Mystery, The Axis Mundi, Compass Failure.
 
-Every map shows an ordinary Arctic at the centre of the Earth. The Royal Society insists that this is a lie, and that the true pole hides a massive rock of black magnetite.
+Every map shows an ordinary Arctic at the centre of the Earth. The Royal Society insisted that the true pole hides a massive rock of black magnetite; the explorers found it at the opposite end of the world. In the **Frozen Wastes** of north-east Akupara lies the **Spotlight Sea**, a round sea connected to the ocean by a single channel, and at its heart the black rock.
 *   **Key Locations**:
-    *   **Rupes Nigra (The Black Rock)**: An inductive mountain 33 miles wide.
-    *   **The Maelstrom**: A gigantic drain that sucks ocean water into the Hollow Earth.
-    *   **The Polar Paradise**: A small temperate zone heated by the pole's friction.
+    *   **Rupes Nigra (The Black Rock)**: An inductive mountain 33 miles wide in the Spotlight Sea. In this campaign it is the true magnetic pole of the whole stack of globes; that is why compasses go wild on Atlas.
+    *   **The Maelstrom**: A gigantic drain in the Spotlight Sea that sucks ocean water into the Hollow Earth.
+    *   **The Polar Paradise**: A small temperate zone around the rock, heated by the pole's friction in the middle of the Frozen Wastes.
 *   **The Conflict**: Navigation is impossible here. Compasses go wild. Players must use celestial navigation or ancient star maps to avoid being sucked into the Maelstrom.
 
 ## Chapter 15: The Lost Islands (Avalon, Hy-Brasil, Thule)
@@ -219,14 +220,14 @@ Both enclaves lie on the **Montane Ring**, the mountain wall that separates Atla
     *   **Shangri-La, the Garden of the Vogelvolk**: A paradise hidden behind more than 1,000 km of mountains, a network of giant glacial lakes and fertile valleys, home of the Vogelvolk (Chapter 36). In this campaign some of its valleys stop time, and their residents are tens of thousands of years old.
 *   **The Conflict**: The "Mind War." Dark entities from the Outer Darkness (Chapter 5) seek to corrupt the psychic barrier maintained by the monks.
 
-## Chapter 19: Merchant Kingdoms (Ophir and Tarshish) [Beyond the Maps]
+## Chapter 19: Merchant Kingdoms (Ophir and Tarshish)
 **Theme**: Trade, Mercenaries, Exotic Goods.
 
-Located on the trade routes between the Inner and Outer rings.
+"Ophir" and "Tarshish" are the biblical nicknames sailors give to the two richest ports of the Second Ring.
 *   **Key Locations**:
-    *   **Ophir (The Golden Port)**: The banking capital of the Infinite Earth. Even Dwarves deposit here.
-    *   **Tarshish (The Fleet Base)**: Home of massive "Leviathan Class" merchant ships.
-*   **The Conflict**: Economic espionage. Players might be hired to smuggle "Forbidden Tech" past the Royal Society blockade.
+    *   **Ophir (The Golden Port): Port Rothschild**, on the Avalons (Chapter 53). Founded by the French branch of the Rothschilds, now headquarters of the family that owns most of the ADEIC: the banking capital of the Infinite Earth. Even Dwarves deposit here.
+    *   **Tarshish (The Fleet Base): the shipyards of the Raj of Sarawak**, the best shipbuilders of the Known World, and their colonies in Atlas (Sanguinisia, Antimonia). Home of massive "Leviathan Class" merchant ships, armoured with the hides of real Leviathans.
+*   **The Conflict**: Economic espionage. Players might be hired to smuggle "Forbidden Tech" (Scriviniortan relics, Leviathan jewels) past the Royal Society blockade.
 
 ## Chapter 20: The Borderlands (The Outermost Ring)
 **Theme**: Environmental Extremes, The Edge of Existence.
@@ -284,33 +285,34 @@ On the southern edge of Akupara, by the Sea of Monsters and the Sunken Wastes, *
 *   **The Conflict**: Horus is preparing to "bring order" to the outer rings.
 *   **Playability**: Chariot-based aerial combat, infiltration of temple-fortresses, and defense of outposts against shadow incursions.
 
-## Chapter 25: Lands of Mercury and the Hermes Market [Beyond the Maps]
+## Chapter 25: Lands of Mercury and the Hermes Market (Celeria, Expressia and Amphetamina)
 **Theme**: Speed, Trade, Chaos.
 
-The smallest and fastest ring, where time seems to flow differently due to gravitational anomalies.
+The Royal Society's "Mercury" is a string of small, fast lands of Atlas where everything seems to hurry.
 *   **Key Locations**:
-    *   **The Great Bazaar of Argentum**: A market that constantly moves following the "Light Winds."
-    *   **The Messenger Academy**: Where the world's fastest pilots train.
+    *   **Expressia, Circus of the Montane Ring**: In this campaign, home of the **Great Bazaar of Argentum**, a market that constantly moves along the Montane Ring following the "Light Winds".
+    *   **Celeria, Nature's Racetrack**: A ring-shaped island of the Ocean of Nu, home of the **Messenger Academy**, where the world's fastest pilots train.
+    *   **Amphetamina, the Stimulated Islands**: Across the Montane Ring, where (in this campaign) a local berry keeps sailors awake for days.
 *   **The Conflict**: Crime syndicates control smuggling routes, defying the Ancestral Republic's authority.
-*   **Playability**: Airship races through magnetic canyons and record-time delivery missions.
+*   **Playability**: Airship races through the canyons of the Montane Ring and record-time delivery missions.
 
-## Chapter 26: Lands of the Clones (The Keepers' Laboratories) [Beyond the Maps]
+## Chapter 26: Lands of the Clones (Heterotopia, the Isles of Defiance)
 **Theme**: Identity, Ethics, Genetic Dystopia.
 
-A failed (or too successful) experiment by the Keepers to preserve previous cycle races.
+In this campaign, the Keepers' laboratories lie on **Heterotopia, "the Isles of Defiance"**, an archipelago of the Abyssal Ocean near Mu: a failed (or too successful) experiment to preserve the races of previous cycles.
 *   **Key Locations**:
     *   **Alpha-Genesis**: A sterile city where thousands of clones live pre-programmed lives.
     *   **The Scrap Tank**: A jungle of mutations where "imperfect" clones live.
-*   **The Conflict**: A resistance movement among clones has discovered they are just "genetic livestock" and seeks help from outsiders.
+*   **The Conflict**: The isles earned their name: a resistance movement among clones has discovered they are just "genetic livestock" and seeks help from outsiders.
 *   **Playability**: Meeting doppelgängers of themselves or historical figures, deciding the fate of a synthetic species.
 
-## Chapter 27: Realms of Neptune and Uranus (The Ice Prisons) [Beyond the Maps]
+## Chapter 27: Realms of Neptune and Uranus (The Ice Prisons of the Frozen Wastes)
 **Theme**: Frozen Horror, Ancient Technology, Isolation.
 
-Located at the edges of the central sun's thermal influence, these realms are worlds of eternal ice and liquid storm.
+The Royal Society's "Neptune" and "Uranus" lie at the edge of the central sun's thermal influence: the **Frozen Wastes** and the **Glacial Ocean** of north-east Akupara.
 *   **Key Locations**:
-    *   **Vault-7 (Uranus)**: A maximum-security prison housing cosmic entities captured by the Keepers.
-    *   **The Diamond Oceans (Neptune)**: Where pressure is such that carbon crystallizes in the air.
+    *   **Vault-7 ("Uranus")**: In this campaign, a maximum-security prison beneath **Patmos**, a fortress-island on the edge of the Frozen Wastes, housing cosmic entities captured by the Keepers.
+    *   **The Diamond Oceans ("Neptune")**: The **Shin Deep Sea** off Terra Nova, where pressure is such that carbon crystallizes.
 *   **The Conflict**: Something has woken up in the vaults and is trying to manipulate the dome's climate to freeze the central world.
 *   **Playability**: Survival at extreme temperatures, air supply management, and combat against released primordial horrors.
 
@@ -324,13 +326,13 @@ The stone men are real. On Earth, the **Rapa Nuian Empire** ("Shadow of the Wave
 *   **The Conflict**: Void Cultists seek to sabotage the signals to allow outer creatures to enter the dome; the Moaimen want the signals for themselves.
 *   **Playability**: Monumental mechanical puzzle-solving, climbing giant statues, and decrypting ancient codes.
 
-## Chapter 29: Nibiru and the Gravitational Control Center [Beyond the Maps]
+## Chapter 29: Nibiru and the Gravitational Control Center (The Eye of the Tiffin Storm)
 **Theme**: Dark Fantasy, Metaphysics, The Reset.
 
-The final ring before the physical world's end. A place where light never arrives and the ground is made of dense, dark matter.
+Map2 shows one dark point at the edge of the world: the eye of the **Tiffin Storm**, the permanent hurricane over the Abyssal Ocean. Beneath it lies what the Keepers call **Nibiru**, a place where light never arrives and the ground is made of dense, dark matter.
 *   **Key Locations**:
-    *   **The Monad**: An inverted black pyramidal structure serving as the dome's "anchor."
-    *   **The Wastes of Silence**: A desert where sound does not propagate, inhabited by beings of pure thought.
+    *   **The Monad**: An inverted black pyramidal structure in the eye of the storm, serving as the dome's "anchor".
+    *   **The Wastes of Silence**: A seabed desert where sound does not propagate, inhabited by beings of pure thought.
 *   **The Conflict**: The Keepers are preparing Nibiru for the next "Great Reset." Players must decide whether to sabotage the system or become its new guardians.
 *   **Playability**: Exploration with alternate senses, zero-gravity battles, and definitive moral choices.
 

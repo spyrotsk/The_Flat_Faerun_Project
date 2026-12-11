@@ -7,7 +7,7 @@ L'anno è il 1830. Nel 1522 l'equipaggio della *Trinidad* di Magellano vide il M
 I giocatori sono membri de **"Il Volo dell'Aquila"**, una spedizione internazionale segreta a bordo dell'aeronave sperimentale _Aetherius_. La loro missione: mappare il Mondo Ignoto (Ignotum Mundo) e assicurarne le risorse prima delle fazioni rivali.
 
 > [!NOTE]
-> **Come leggere la Parte I.** La Parte I è la cronaca della Terra Infinita secondo la Royal Society of Aether. Dove coincide con le mappe degli esploratori (*Map1.jpg* e *Map2.jpg*) è stata allineata a esse. I capitoli segnati **[Oltre le Mappe]** descrivono luoghi che non compaiono su nessuna carta (i continenti "planetari", la Rupes Nigra, Nibiru…): sono teorie della Society, segreti dei Custodi o terre ancora più profonde di Akupara, e il DM può considerarli veri, falsi o non ancora scoperti.
+> **Come leggere la Parte I.** La Parte I è la cronaca della Terra Infinita secondo la Royal Society of Aether, allineata alle mappe degli esploratori (*Map1.jpg* e *Map2.jpg*). Dove la Society usava i propri nomi in codice ("Marte", "Saturno", "Ophir", "Nibiru"…), ogni capitolo dice a quale luogo reale delle mappe corrispondono; i dettagli che vengono dalla campagna e non dalle mappe sono segnati "in questa campagna".
 
 ---
 
@@ -66,26 +66,26 @@ Nel nord-est di Akupara, tra l'Oceano del Destino e le Lande Gelide, si trovano 
     *   **Le Pianure di Ossidiana**: Campi di vetro vulcanico dove vivono i "Camminatori del Fuoco".
     *   **I Templi di Mu-Gong**: Antichi santuari del re scimmia nascosti nelle foreste di bambù.
 
-## Capitolo 5: L'Oscurità Esterna e i Custodi [Oltre le Mappe]
-**Tema**: Horror Cosmico, Lovecraftiano, La Verità.
+## Capitolo 5: L'Oscurità Esterna e i Custodi (Panoptica e il Mare delle Ombre)
+**Tema**: Orrore Cosmico, Lovecraftiano, La Verità.
 
-Raggiungendo il bordo del secondo anello, il sole del Mondo Conosciuto svanisce in una stella lontana.
+Nell'estremo sud-est di Akupara, oltre Horus e le Isole Ascendenti, la luce del sole del Mondo Conosciuto si spegne sul **Mare delle Ombre** e sull'**Oceano Abissale**. Lì, su una piccola isola, sorge **Panoptica, "lo Sguardo dell'Occhio Onniveggente"**: l'"Oscurità Esterna" della Royal Society ha un posto sulla mappa, dopotutto.
 *   **Luoghi Chiave**:
-    *   **La Barriera Omega**: Una cupola che trattiene l'atmosfera.
-    *   **La Piramide Nera**: Centro di controllo della simulazione/terradome.
+    *   **Panoptica**: In questa campagna, la sede della **Piramide Nera**, il centro di controllo dei Custodi, da cui sorvegliano ogni anello del mondo.
+    *   **La Barriera Omega**: La cupola che trattiene l'atmosfera; vista da Panoptica è un cielo scuro senza stelle, e tocca il mare oltre la **Tempesta Tiffin** (Capitolo 29).
 *   **Il Conflitto**: I giocatori incontrano i "Custodi" (Alieni Grigi/Osservatori). Rivelano che la Terra è una riserva/fattoria.
-*   **Climax**: I giocatori devono decidere: distruggere la barriera per liberare l'umanità (rischiando la fuoriuscita dell'atmosfera) o usurpare i Custodi e diventare i nuovi carcerieri della Terra.
+*   **Climax**: I giocatori devono decidere: distruggere la barriera per liberare l'umanità (rischiando la dispersione dell'atmosfera) o usurpare i Custodi e diventare i nuovi carcerieri della Terra.
 
 ## Capitolo 6: Il Ciclo Egizio (Terre di Ra, Osiride, Iside, Toth)
 **Tema**: Magia Antica, Dèi tra Noi, Età dell'Oro.
 
 Akupara ospita i "Continenti Divini", che portano il nome di antiche divinità terrestri: **Anubis, "La Supercolonia"**, a nord (nella Baia di Boudin), **Amun-Ra, "Roccaforte dei Nephilim"**, a est, e **Horus, "Il Grande Pilastro di Akupara"**, a sud-est (Capitolo 24). **Thoth**, invece, è un continente nomade di Atlas (Capitolo 39). Le colonie egiziane su Atlas portano la fede **kemetica** rinata tra i copti esiliati dopo la Luna Nera.
 *   **Luoghi Chiave**:
-    *   **Helios Prime (Terra di Ra)** [Oltre le Mappe]: Un continente di luce solare perpetua e deserti dorati.
+    *   **Helios Prime (Terra di Ra)**: In questa campagna, i deserti interni di **Amun-Ra**, sotto un sole che non tramonta mai.
     *   **La Supercolonia di Anubis**: In questa campagna, una terra oscura dove è nato il virus della "non-morte" e dove i morti si muovono come un unico alveare.
     *   **La Biblioteca di Thoth**: Un archivio infinito con la storia di tutti i reset precedenti, trasportato dalle isole al seguito di Thoth, o forse nascosto a **Psychonographa, "La Biblioteca Fantasma"**.
 *   **Il Conflitto**: I giocatori devono trovare il "Libro delle Origini" a Thoth per capire come superare la Barriera Omega. Sono inseguiti dalla Guardia Anubiana.
-*   **Sotto-Regioni** [Oltre le Mappe]:
+*   **Sotto-Regioni** (in questa campagna, tutte su Amun-Ra e sul Mare di Turan):
     *   **Il Fiume Stige**: Un fiume nero che scorre all'indietro.
     *   **La Piramide di Giza II**: Una replica esatta e intatta di quella terrestre, ma funzionante come centrale energetica.
     *   **Il Deserto dello Scorpione**: Un deserto abitato da aracnidi giganti.
@@ -98,23 +98,24 @@ Akupara ospita i "Continenti Divini", che portano il nome di antiche divinità t
     *   **Le Città di Castore e Polluce**: Città coloniali gemelle che si rispecchiano perfettamente ma esistono in fasi temporali diverse.
 *   **Il Conflitto**: Il paradigma delle coppie raggiunge anche le persone. I giocatori incontrano le loro versioni "Simulacro". Per passare devono sconfiggere i propri sé alternativi o fondersi con loro.
 
-## Capitolo 8: I Continenti Celesti (Marte, Venere, Giove) [Oltre le Mappe]
+## Capitolo 8: I Continenti Celesti (Umurangi, Oikiosa e Aurora)
 **Tema**: Civiltà Aliene, Alta Tecnologia, Guerra dei Mondi.
 
-Le carte segrete della Royal Society mostrano terre con nomi di pianeti. In questa ambientazione, i "pianeti" non sono sfere nello spazio, ma altri continenti attraverso il piano.
+La Royal Society dà ad alcune terre di Akupara nomi in codice di pianeti, convinta che i "pianeti" non siano sfere nello spazio ma continenti sul piano. Le carte degli esploratori riportano i loro veri nomi.
 *   **Luoghi Chiave**:
-    *   **Le Pianure Rosse di Marte**: Dimora di una razza guerriera di umanoidi dalla pelle rossa (I Marziani).
-    *   **Le Foreste-Nuvola di Venere**: Una giungla psichedelica abitata da piante telepatiche e dagli "Alieni Grigi" (diversi dagli Osservatori).
+    *   **"Marte": Umurangi, le Terre della Pioggia Rossa**: Sull'Oceano del Destino, nel nord-est di Akupara, dove la pioggia cade rossa come il sangue. Patria di una razza guerriera di umanoidi dalla pelle rossa (i "Marziani").
+    *   **"Venere": Oikiosa, il Crogiolo Psichico**: Una piccola isola dell'Oceano Glaciale vicino a Eden, coperta da una giungla psichedelica di piante telepatiche e abitata dagli "Alieni Grigi" (diversi dagli Osservatori).
+    *   **Aurora, l'Udienza dell'Aurora Boreale**: Un'isola dell'Oceano Torrenziale dove, in questa campagna, Marziani e Custodi si incontrano sotto le luci per trattare.
 *   **Il Conflitto**: Una guerra sta fermentando tra Marte e i Custodi. I giocatori possono spostare l'equilibrio, guadagnando potenzialmente un esercito per assaltare il Muro di Ghiaccio.
 
-## Capitolo 9: Le Lande Esterne e le Sale di Amenti [Oltre le Mappe]
-**Tema**: Metafisico, La Sorgente, La Fine.
+## Capitolo 9: Le Lande Esterne e le Sale di Amenti (Niflheim e Iperborea)
+**Tema**: Metafisica, La Fonte, La Fine.
 
-L'anello più lontano prima del Vuoto.
+Le ultime terre prima del Vuoto.
 *   **Luoghi Chiave**:
-    *   **Amenti**: Le Sale del Giudizio.
-    *   **Il Cancello d'Estate**: La vera uscita dalla simulazione della Terra Infinita.
-*   **Scelta Finale**: Lasciare la simulazione per unirsi alla "Vera Realtà" o restare e diventare gli Dei della Terra Infinita.
+    *   **Amenti, le Sale del Giudizio**: In questa campagna sono le sei porte di **Niflheim, "la Terra delle Sei Porte"**, nel sud-est di Akupara: ogni anima che passa viene pesata a una di esse.
+    *   **Il Cancello d'Estate**: La vera uscita dalla simulazione della Terra Infinita è **Iperborea**, il portale vorticante incastonato nelle Mura di Asgard, oltre il quale si trova Valhalla (Capitoli 3 e 20).
+*   **Scelta Finale**: Lasciare la simulazione per unirsi alla "Vera Realtà" o restare e diventare gli Dèi della Terra Infinita.
 
 ## Capitolo 10: L'Impero d'Oro (Amazonia, El Dorado e Paititi)
 **Tema**: Matriarcato, Guerra nella Giungla, Ricchezze Inaudite.
@@ -126,14 +127,14 @@ L'Impero d'Oro della leggenda è sparso in tre luoghi ben distinti.
     *   **Paititi, "La Terra delle Torri Vuote"**: Un'isola vicino a Pitatia i cui animali costruiscono torri di gigantesche conchiglie di lumaca, che i nativi venerano (Capitolo 49). In questa campagna la leggenda della sua Fonte della Giovinezza nasce dagli edifici di conchiglie ringiovanenti del Regno delle Ryukyu, sulla Terra.
 *   **Il Conflitto**: Fantasmi di conquistadores e cacciatori di tesori moderni assediano i tesori di El Dorado. I giocatori devono guadagnarsi la fiducia delle Amazzoni per raggiungere le acque curative.
 
-## Capitolo 11: I Reami Pesanti (Giove e Saturno) [Oltre le Mappe]
+## Capitolo 11: I Reami Pesanti (Eiwass, l'Oceano Carosello e l'Oceano Torrenziale)
 **Tema**: Alta Gravità, Tecnologia Cristallina, Dilatazione Temporale.
 
-Ben oltre Marte, le masse terrestri diventano immense e la gravità schiacciante.
+La Royal Society li chiama "Saturno" e "Giove". Sulla mappa si trovano nell'ovest e nel sud di Akupara.
 *   **Luoghi Chiave**:
-    *   **Gli Anelli di Saturno**: Veri anelli fisici di isole fluttuanti che orbitano attorno a un vortice magnetico centrale.
-    *   **Le Pianure della Tempesta Gioviana**: Una terra di uragani perpetui dove governano i "Re del Tuono".
-*   **Il Conflitto**: Il tempo scorre più lentamente qui. Un giorno passato a esplorare Saturno costa un anno nel Mondo Conosciuto. I giocatori devono soppesare il valore della "Graviton Tech" trovata qui rispetto al tempo perso.
+    *   **"Gli Anelli di Saturno": l'Oceano Carosello**: Un oceano circolare attorno a **Eiwass, "il Continente Levitante"**, e all'isolotto di **Nuit, "la Porta del Cielo"**. Anelli di isole fluttuanti orbitano attorno a Eiwass intorno a un vortice magnetico centrale.
+    *   **"Le Pianure Tempestose di Giove": l'Oceano Torrenziale**: Uragani perpetui tra **New Taured ("Via col Vento")** e **Siwasiguo ("Dimora dell'Imperatore Fiammeggiante")**, dove regnano i "Re del Tuono".
+*   **Il Conflitto**: Qui il tempo scorre più lentamente. Un giorno passato a esplorare Eiwass costa un anno nel Mondo Conosciuto (confrontate il Mare di Kun Lun, Capitolo 47). I giocatori devono soppesare il valore della "Tecnologia Gravitonica" trovata qui contro il tempo perduto.
 
 ## Capitolo 12: Thule e il Sole Nero
 **Tema**: Logge Occulte, Magia Oscura, La Contro-Spedizione.
@@ -152,14 +153,14 @@ Lo spazio tra i continenti non è solo acqua vuota. Atlas ha gli **Oceani Hathor
     *   **Scilla e Cariddi, Dimora delle Arpie**: Le isole che attirano i navigatori alla rovina.
 *   **Il Conflitto**: L'*Aetherius* potrebbe dover atterrare per riparazioni o affrontare le "Balene del Cielo" che emergono per cacciare nella bassa atmosfera.
 
-## Capitolo 14: Il Centro del Mondo (Rupes Nigra) [Oltre le Mappe]
+## Capitolo 14: Il Centro del Mondo (Rupes Nigra e il Mare del Riflettore)
 **Tema**: Mistero Magnetico, L'Axis Mundi, Guasto della Bussola.
 
-Ogni mappa mostra un Artico normale al centro della Terra. La Royal Society insiste che è una menzogna, e che il vero polo nasconde una massiccia roccia di magnetite nera.
+Ogni mappa mostra un Artico normale al centro della Terra. La Royal Society sosteneva che il vero polo nascondesse una massiccia roccia di magnetite nera; gli esploratori l'hanno trovata all'altro capo del mondo. Nelle **Lande Gelide** del nord-est di Akupara si apre il **Mare del Riflettore**, un mare rotondo collegato all'oceano da un solo canale, e al suo centro c'è la roccia nera.
 *   **Luoghi Chiave**:
-    *   **Rupes Nigra (La Roccia Nera)**: Una montagna induttiva larga 33 miglia.
-    *   **Il Maelstrom**: Un gigantesco scarico che risucchia l'acqua dell'oceano nella Terra Cava.
-    *   **Il Paradiso Polare**: Una piccola zona temperata riscaldata dall'attrito del polo.
+    *   **Rupes Nigra (La Roccia Nera)**: Una montagna induttiva larga 33 miglia nel Mare del Riflettore. In questa campagna è il vero polo magnetico dell'intera pila di globi; per questo su Atlas le bussole impazziscono.
+    *   **Il Maelstrom**: Un gigantesco scarico nel Mare del Riflettore che risucchia l'acqua dell'oceano nella Terra Cava.
+    *   **Il Paradiso Polare**: Una piccola zona temperata attorno alla roccia, riscaldata dall'attrito del polo in mezzo alle Lande Gelide.
 *   **Il Conflitto**: La navigazione è impossibile qui. Le bussole impazziscono. I giocatori devono usare la navigazione celeste o antiche mappe stellari per evitare di essere risucchiati nel Maelstrom.
 
 ## Capitolo 15: Le Isole Perdute (Avalon, Hy-Brasil, Thule)
@@ -219,14 +220,14 @@ Entrambi gli enclave si trovano sull'**Anello Montano**, la muraglia di montagne
     *   **Shangri-La, il Giardino dei Vogelvolk**: Un paradiso nascosto dietro più di 1.000 km di montagne, una rete di enormi laghi glaciali e valli fertili, patria dei Vogelvolk (Capitolo 36). In questa campagna alcune sue valli fermano il tempo, e i loro abitanti hanno decine di migliaia di anni.
 *   **Il Conflitto**: La "Guerra Mentale". Entità oscure dell'Oscurità Esterna (Capitolo 5) cercano di corrompere la barriera psichica mantenuta dai monaci.
 
-## Capitolo 19: I Regni Mercantili (Ophir e Tarshish) [Oltre le Mappe]
+## Capitolo 19: I Regni Mercantili (Ophir e Tarshish)
 **Tema**: Commercio, Mercenari, Merci Esotiche.
 
-Situati sulle rotte commerciali tra gli anelli Interni ed Esterni.
+"Ophir" e "Tarshish" sono i soprannomi biblici che i marinai danno ai due porti più ricchi del Secondo Anello.
 *   **Luoghi Chiave**:
-    *   **Ophir (Il Porto d'Oro)**: La capitale bancaria della Terra Infinita. Persino i Nani depositano qui.
-    *   **Tarshish (La Base della Flotta)**: Casa delle massicce navi mercantili "Classe Leviatano".
-*   **Il Conflitto**: Spionaggio economico. I giocatori potrebbero essere assunti per contrabbandare "Tecnologia Proibita" oltre il blocco della Royal Society.
+    *   **Ophir (Il Porto d'Oro): Port Rothschild**, sulle Avalon (Capitolo 53). Fondato dal ramo francese dei Rothschild, oggi sede della famiglia che possiede gran parte dell'ADEIC: la capitale bancaria della Terra Infinita. Persino i Nani vi depositano il loro oro.
+    *   **Tarshish (La Base della Flotta): i cantieri del Raj di Sarawak**, i migliori costruttori navali del Mondo Conosciuto, e le sue colonie su Atlas (Sanguinisia, Antimonia). Patria delle enormi navi mercantili "Classe Leviatano", corazzate con la pelle di veri Leviatani.
+*   **Il Conflitto**: Spionaggio economico. I giocatori potrebbero essere assoldati per contrabbandare "Tecnologia Proibita" (reliquie di Scriviniorta, gioielli di Leviatano) oltre il blocco della Royal Society.
 
 ## Capitolo 20: Le Terre di Confine (L'Anello più Esterno)
 **Tema**: Estremi Ambientali, Il Limite dell'Esistenza.
@@ -284,35 +285,36 @@ Sul bordo meridionale di Akupara, presso il Mare dei Mostri e le Lande Sommerse,
 *   **Il Conflitto**: Horus si prepara a "portare l'ordine" negli anelli esterni.
 *   **Giocabilità**: Combattimento aereo con carri, infiltrazione di templi-fortezza e difesa di avamposti dalle incursioni d'ombra.
 
-## Capitolo 25: Terre di Mercurio e il Mercato di Hermes [Oltre le Mappe]
+## Capitolo 25: Terre di Mercurio e il Mercato di Hermes (Celeria, Expressia e Amphetamina)
 **Tema**: Velocità, Commercio, Caos.
 
-L'anello più piccolo e veloce, dove il tempo sembra scorrere diversamente a causa di anomalie gravitazionali.
+Il "Mercurio" della Royal Society è una fila di terre piccole e veloci di Atlas, dove tutto sembra avere fretta.
 *   **Luoghi Chiave**:
-    *   **Il Grande Bazar di Argentum**: Un mercato che si sposta continuamente seguendo i "Venti di Luce".
-    *   **L’Accademia dei Messaggeri**: Dove si addestrano i piloti più veloci del mondo.
-*   **Il Conflitto**: Sindacati criminali controllano le rotte di contrabbando, sfidando l'autorità della Repubblica Ancestrale.
-*   **Giocabilità**: Gare di aeronavi attraverso canyon magnetici e missioni di consegna in tempi record.
+    *   **Expressia, il Circo dell'Anello Montano**: In questa campagna, sede del **Grande Bazar di Argentum**, un mercato che si sposta di continuo lungo l'Anello Montano seguendo i "Venti di Luce".
+    *   **Celeria, l'Ippodromo della Natura**: Un'isola ad anello dell'Oceano di Nu, sede dell'**Accademia dei Messaggeri**, dove si addestrano i piloti più veloci del mondo.
+    *   **Amphetamina, le Isole Stimolate**: Oltre l'Anello Montano, dove (in questa campagna) una bacca locale tiene svegli i marinai per giorni.
+*   **Il Conflitto**: Sindacati criminali controllano le rotte del contrabbando, sfidando l'autorità della Repubblica Ancestrale.
+*   **Giocabilità**: Corse di aeronavi nei canyon dell'Anello Montano e missioni di consegna a tempo di record.
 
-## Capitolo 26: Terre dei Cloni (I Laboratori dei Custodi) [Oltre le Mappe]
+## Capitolo 26: Terre dei Cloni (Heterotopia, le Isole della Sfida)
 **Tema**: Identità, Etica, Distopia Genetica.
 
-Un esperimento fallito (o fin troppo riuscito) dei Custodi per preservare le razze dei cicli precedenti.
+In questa campagna i laboratori dei Custodi si trovano su **Heterotopia, "le Isole della Sfida"**, un arcipelago dell'Oceano Abissale vicino a Mu: un esperimento fallito (o riuscito troppo bene) per conservare le razze dei cicli precedenti.
 *   **Luoghi Chiave**:
     *   **Alpha-Genesis**: Una città sterile dove migliaia di cloni vivono vite pre-programmate.
-    *   **La Vasca di Scarto**: Una giungla di mutazioni dove vivono i cloni "imperfetti".
-*   **Il Conflitto**: Un movimento di resistenza tra i cloni ha scoperto di essere solo "bestiame genetico" e cerca l'aiuto di estranei.
-*   **Giocabilità**: Incontrare doppelgänger di se stessi o di figure storiche, decidere le sorti di una specie sintetica.
+    *   **La Vasca degli Scarti**: Una giungla di mutazioni dove vivono i cloni "imperfetti".
+*   **Il Conflitto**: Le isole si sono guadagnate il nome: un movimento di resistenza tra i cloni ha scoperto di essere solo "bestiame genetico" e cerca aiuto dall'esterno.
+*   **Giocabilità**: Incontrare i doppelgänger di sé stessi o di figure storiche, decidere il destino di una specie sintetica.
 
-## Capitolo 27: Reami di Nettuno e Urano (Le Prigioni di Ghiaccio) [Oltre le Mappe]
-**Tema**: Horror Ghiacciato, Tecnologia Ancestrale, Isolamento.
+## Capitolo 27: Reami di Nettuno e Urano (Le Prigioni di Ghiaccio delle Lande Gelide)
+**Tema**: Orrore Glaciale, Tecnologia Antica, Isolamento.
 
-Situati ai bordi dell'influenza termica del sole centrale, questi reami sono mondi di ghiaccio eterno e tempesta liquida.
+Il "Nettuno" e l'"Urano" della Royal Society si trovano al limite dell'influenza termica del sole centrale: le **Lande Gelide** e l'**Oceano Glaciale** del nord-est di Akupara.
 *   **Luoghi Chiave**:
-    *   **Cripta-7 (Urano)**: Una prigione di massima sicurezza che ospita entità cosmiche catturate dai Custodi.
-    *   **Gli Oceani di Diamante (Nettuno)**: Dove la pressione è tale da cristallizzare il carbonio in aria.
-*   **Il Conflitto**: Qualcosa si è svegliato nelle cripte e sta cercando di manipolare il clima del domo per congelare il mondo centrale.
-*   **Giocabilità**: Sopravvivenza a temperature estreme, gestione delle riserve d'aria e combattimenti contro orrori primordiali liberati.
+    *   **Vault-7 ("Urano")**: In questa campagna, una prigione di massima sicurezza sotto **Patmos**, un'isola-fortezza al limite delle Lande Gelide, che ospita entità cosmiche catturate dai Custodi.
+    *   **Gli Oceani di Diamante ("Nettuno")**: Il **Mare Profondo di Shin** al largo di Terra Nova, dove la pressione è tale che il carbonio si cristallizza.
+*   **Il Conflitto**: Qualcosa si è svegliato nelle prigioni e cerca di manipolare il clima della cupola per congelare il mondo centrale.
+*   **Giocabilità**: Sopravvivenza a temperature estreme, gestione dell'aria e combattimenti contro orrori primordiali liberati.
 
 ## Capitolo 28: I Moaimen e Mu (Le Isole Sentinella)
 **Tema**: Archeologia Gigantesca, Segnali, Comunicazione.
@@ -324,13 +326,13 @@ Gli uomini di pietra esistono. Sulla Terra, l'**Impero di Rapa Nui** ("L'Ombra d
 *   **Il Conflitto**: Cultisti del Vuoto cercano di sabotare i segnali per far entrare creature esterne nella cupola; i Moaimen vogliono i segnali per sé.
 *   **Giocabilità**: Risoluzione di enigmi meccanici monumentali, scalata di statue giganti e decrittazione di codici antichi.
 
-## Capitolo 29: Nibiru e il Centro di Controllo Gravitazionale [Oltre le Mappe]
+## Capitolo 29: Nibiru e il Centro di Controllo Gravitazionale (L'Occhio della Tempesta Tiffin)
 **Tema**: Dark Fantasy, Metafisica, Il Reset.
 
-L'anello finale prima della fine del mondo fisico. Un luogo dove la luce non arriva mai e il suolo è fatto di materia densa e scura.
+Map2 mostra un solo punto scuro al limite del mondo: l'occhio della **Tempesta Tiffin**, l'uragano permanente sull'Oceano Abissale. Sotto di esso si trova ciò che i Custodi chiamano **Nibiru**, un luogo dove la luce non arriva mai e il suolo è fatto di materia densa e oscura.
 *   **Luoghi Chiave**:
-    *   **La Monade**: Una struttura piramidale nera rovesciata che funge da "ancora" per il domo.
-    *   **Le Lande del Silenzio**: Un deserto dove il suono non si propaga, abitato da esseri di puro pensiero.
+    *   **La Monade**: Una struttura piramidale nera rovesciata nell'occhio della tempesta, che funge da "ancora" della cupola.
+    *   **Le Lande del Silenzio**: Un deserto sul fondale dove il suono non si propaga, abitato da esseri di puro pensiero.
 *   **Il Conflitto**: I Custodi stanno preparando Nibiru per il prossimo "Grande Reset". I giocatori devono decidere se sabotare il sistema o diventarne i nuovi guardiani.
 *   **Giocabilità**: Esplorazione con sensi alternativi, battaglie a gravità zero e scelte morali definitive.
 

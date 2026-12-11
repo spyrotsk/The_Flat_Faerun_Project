@@ -19,7 +19,7 @@ I giocatori fanno parte del **"Volo dell'Aquila"**, una spedizione scientifica e
 ## 📁 Struttura del Repository
 
 *   **[`/Italian`](Italian)**: Documenti principali della campagna in lingua italiana (versione originale).
-    *   [**`Story_Bible.md`**](Italian/Story_Bible.md): La guida ufficiale della campagna, con 56 capitoli in tre parti: Parte I, la cronaca della Royal Society (Capitoli 1–29, allineati alle mappe; i capitoli segnati *[Oltre le Mappe]* non compaiono su nessuna carta); Parte II, *Il Ciclo di Atlas* (Capitoli 30–41: la Luna Nera, l'Holvenismo, le potenze del 1830, Zerzura, Aten, i Vogelvolk, Pitatia, Thoth); Parte III, *Il Gazzettiere di Atlas* (Capitoli 42–56: tutte le altre terre descritte su Map1).
+    *   [**`Story_Bible.md`**](Italian/Story_Bible.md): La guida ufficiale della campagna, con 56 capitoli in tre parti: Parte I, la cronaca della Royal Society (Capitoli 1–29, allineati alle mappe; i nomi in codice della Society sono legati a luoghi reali); Parte II, *Il Ciclo di Atlas* (Capitoli 30–41: la Luna Nera, l'Holvenismo, le potenze del 1830, Zerzura, Aten, i Vogelvolk, Pitatia, Thoth); Parte III, *Il Gazzettiere di Atlas* (Capitoli 42–56: tutte le altre terre descritte su Map1).
     *   [**`Monster_Manual.md`**](Italian/Monster_Manual.md): Il bestiario con le schede statistiche in stile D&D 5e per ogni regione.
     *   [**`Oggetti_e_Materiali.md`**](Italian/Oggetti_e_Materiali.md): La guida di riferimento per oggetti speciali e materiali rari.
 *   **[`/English`](English)**: Documenti della campagna tradotti in lingua inglese.
@@ -43,7 +43,7 @@ graph TD
     B -->|Serpent's, Tiger's, Leviathan's e Sentinel's Gate| C[Atlas, il Secondo Globo: Aten, Zerzura, Pitatia, Geminia, Thoth...]
     C -->|L'Anello Montano: Shambala, Shangri-La, New Caribbea| D[Akupara: Asgard, Lemuria, Horus, Amun-Ra, Mu, Atlantide...]
     D -->|Le Lande al bordo del mondo| E[Mura di Asgard, Foresta Titanica, Lande Gelide, Vulcaniche, Sommerse, Bruciate e Irradiate]
-    E -.->|Oltre le Mappe| F[L'Oscurità Esterna, i Continenti Celesti, Nibiru]
+    E -.->|Segreti dei Custodi al bordo| F[Panoptica, il Mare del Riflettore, l'occhio della Tempesta Tiffin: Nibiru]
 ```
 
 ### 🧭 Regioni e Anelli Chiave
@@ -51,7 +51,7 @@ graph TD
 *   **Atlas**: Il secondo globo, spartito dalle potenze coloniali del 1830, dove ogni regione obbedisce a un solo "paradigma": il rumore di Aten, le allucinazioni di Zerzura, gli animali costruttori di Pitatia, le coppie di Geminia, il continente vagabondo di Thoth.
 *   **L'Anello Montano**: La muraglia di montagne tra Atlas e Akupara, patria di Shangri-La e dei Vogelvolk, e di Shambala, le Porte di Agartha.
 *   **Akupara**: Il vasto regno esterno, dove le leggi della realtà quasi non valgono: Asgard, Lemuria, Horus, Amun-Ra, Mu, Atlantide e centinaia di altre terre.
-*   **Oltre le Mappe**: Le teorie della Royal Society (Rupes Nigra, Continenti Celesti, Oscurità Esterna, Nibiru) non compaiono su nessuna carta.
+*   **I Nomi in Codice della Society**: La Royal Society chiama alcune terre "Marte", "Saturno", "Ophir" o "Nibiru"; la Parte I dice a quali luoghi reali delle mappe corrispondono (Umurangi, Eiwass, Port Rothschild, l'occhio della Tempesta Tiffin…).
 
 ---
 
