@@ -228,7 +228,7 @@
 
 ---
 
-## Regione 4: L'Oscurità Esterna
+## Regione 4: L'Oscurità Esterna (Panoptica)
 *Nota: Queste creature causano Follia alla vista.*
 
 ### **Osservatore (Custode Grigio)**
@@ -315,7 +315,7 @@
 
 ---
 
-## Regione 7: I Continenti Celesti (Marte, Venere)
+## Regione 7: I Continenti Celesti ("Marte" = Umurangi, "Venere" = Oikiosa)
 *Guerrieri Sci-Fi e Alieni.*
 
 ### **Signore della Guerra Marziano**
@@ -388,7 +388,7 @@
 
 ---
 
-## Regione 10: I Reami Pesanti (Saturno)
+## Regione 10: I Reami Pesanti ("Saturno" = Eiwass e l'Oceano Carosello)
 *Esseri di Cristallo e Gravità.*
 
 ### **Golem di Cristallo Saturniano**
@@ -662,7 +662,7 @@
 
 ---
 
-## Regione 17: Mercanti del Mare d'Oro (Ophir)
+## Regione 17: Mercanti del Mare d'Oro ("Ophir" = Port Rothschild, "Tarshish" = Sarawak)
 *Mercenari e Mercanti.*
 
 ### **Principe Mercante Ophiriano**
@@ -830,7 +830,7 @@
 
 ---
 
-## Regione 23: Terre di Mercurio
+## Regione 23: Terre di Mercurio (Expressia, Celeria)
 *Scout e specialisti della velocità.*
 
 ### **Scout Rapido di Argentum**
@@ -849,7 +849,7 @@
 
 ---
 
-## Regione 24: Terre dei Cloni
+## Regione 24: Terre dei Cloni (Heterotopia)
 *Simulacri e aberrazioni genetiche.*
 
 ### **Clone Difettoso**
@@ -882,7 +882,7 @@
 
 ---
 
-## Regione 25: Reami di Nettuno e Urano
+## Regione 25: Reami di Nettuno e Urano (le Lande Gelide)
 *Orrori del freddo estremo.*
 
 ### **Kraken Celestiale (Gassoso)**
@@ -900,7 +900,7 @@
 
 ---
 
-## Regione 26: Arcipelago Moai
+## Regione 26: Rapa Nui e Mu
 *Guardiani di pietra e meccanismi antichi.*
 
 ### **Moai Vivente (Sentinella)**
@@ -920,7 +920,7 @@
 
 ---
 
-## Regione 27: Nibiru
+## Regione 27: Nibiru (l'occhio della Tempesta Tiffin)
 *Entità gravitazionali e ombre del reset.*
 
 ### **Guardiano Gravitazionale della Monade**

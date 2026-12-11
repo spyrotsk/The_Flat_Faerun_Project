@@ -68,7 +68,7 @@ Il [**Monster Manual**](Italian/Monster_Manual.md) fornisce statistiche completa
 | **Observer (Grey Keeper)** | Aberrazione | Grigi psionici a guardia dei confini della simulazione. | Oscurità Esterna |
 | **Anubian Guard** | Umanoide | Soldati sciacallo immuni alla paura e dotati di vista dell'anima. | Continenti Egizi |
 | **Celestial Kraken** | Aberrazione | Piovra volante gassosa che congela l'aria circostante. | Regni Pesanti |
-| **Living Moai** | Costrutto | Monoliti di basalto che sparano raggi luminosi dagli occhi. | Arcipelago Moai |
+| **Living Moai** | Costrutto | Monoliti di basalto che sparano raggi luminosi dagli occhi. | Mu (Akupara) |
 
 ---
 

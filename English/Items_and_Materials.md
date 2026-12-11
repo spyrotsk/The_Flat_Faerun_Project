@@ -21,7 +21,7 @@ This reference guide details the unique materials, weaponry, armor, and wondrous
 
 ### **Basalt Magnetite (Rupes Nigra Ore)**
 *Raw mineral, rare*
-*   **Description**: A heavy, dark magnetite iron that the Royal Society claims comes from *Rupes Nigra*, the 33-mile-wide black rock it places at the North Pole (Story Bible, Chapter 14). No explorer's map shows it; the ore is real, its origin is a mystery.
+*   **Description**: A heavy, dark magnetite iron mined from *Rupes Nigra*, the 33-mile-wide black rock in the Spotlight Sea of the Frozen Wastes (Story Bible, Chapter 14), the true magnetic pole of the stacked globes.
 *   **Properties**:
     *   *Magnetic Pull*: Metal weapons forged with Basalt Magnetite have advantage on disarm checks against targets wearing metal armor or wielding metal weapons.
     *   *Navigation Jammer*: Carrying more than 5 lbs of this ore makes all non-astronomical compasses within 60 feet spin erratically and become useless.

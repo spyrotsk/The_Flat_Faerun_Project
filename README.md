@@ -68,7 +68,7 @@ The setting's [**Monster Manual**](English/Monster_Manual.md) provides fully bal
 | **Observer (Grey Keeper)** | Aberration | Psionic observers monitoring the borders of the simulation. | Outer Darkness |
 | **Anubian Guard** | Humanoid | Jackal-headed soldiers immune to fear and blessed with soul sight. | Egyptian Continents |
 | **Celestial Kraken** | Aberration | A gaseous, levitating aerial kraken exhaling freezing frost. | Heavy Realms |
-| **Living Moai** | Construct | Ancient basalt monoliths firing high-intensity radiant eye beams. | Moai Archipelago |
+| **Living Moai** | Construct | Ancient basalt monoliths firing high-intensity radiant eye beams. | Mu (Akupara) |
 
 ---
 

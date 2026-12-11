@@ -21,7 +21,7 @@ Questa guida di riferimento descrive in dettaglio i materiali, le armi, le armat
 
 ### **Magnetite Basaltica (Minerale della Rupes Nigra)**
 *Minerale grezzo, raro*
-*   **Descrizione**: Un ferro magnetico pesante e scuro che la Royal Society dice provenire dalla *Rupes Nigra*, la roccia nera larga 33 miglia che colloca al Polo Nord (Story Bible, Capitolo 14). Nessuna mappa degli esploratori la mostra; il minerale è reale, la sua origine un mistero.
+*   **Descrizione**: Un ferro magnetico pesante e scuro estratto dalla *Rupes Nigra*, la roccia nera larga 33 miglia nel Mare del Riflettore delle Lande Gelide (Story Bible, Capitolo 14), il vero polo magnetico dei globi sovrapposti.
 *   **Proprietà**:
     *   *Attrazione Magnetica*: Le armi metalliche forgiate con la Magnetite Basaltica hanno vantaggio nelle prove per disarmare contro bersagli che indossano armature metalliche o impugnano armi metalliche.
     *   *Disturbatore di Navigazione*: Trasportare più di 2,5 kg di questo minerale rende tutte le bussole non astronomiche entro un raggio di 18 metri inutilizzabili, facendole ruotare all'impazzata.

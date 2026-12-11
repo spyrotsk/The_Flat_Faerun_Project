@@ -228,7 +228,7 @@
 
 ---
 
-## Region 4: The Outer Darkness
+## Region 4: The Outer Darkness (Panoptica)
 *Note: These creatures cause Madness upon sight.*
 
 ### **Observer (Grey Keeper)**
@@ -315,7 +315,7 @@
 
 ---
 
-## Region 7: The Celestial Continents (Mars, Venus)
+## Region 7: The Celestial Continents ("Mars" = Umurangi, "Venus" = Oikiosa)
 *Sci-Fi Warriors and Aliens.*
 
 ### **Martian Warlord**
@@ -388,7 +388,7 @@
 
 ---
 
-## Region 10: The Heavy Realms (Saturn)
+## Region 10: The Heavy Realms ("Saturn" = Eiwass and the Carousel Ocean)
 *Crystal Beings and Gravity.*
 
 ### **Saturnian Crystal Golem**
@@ -662,7 +662,7 @@
 
 ---
 
-## Region 17: Golden Sea Merchants (Ophir)
+## Region 17: Golden Sea Merchants ("Ophir" = Port Rothschild, "Tarshish" = Sarawak)
 *Mercenaries and Merchants.*
 
 ### **Ophirian Merchant Prince**
@@ -830,7 +830,7 @@
 
 ---
 
-## Region 23: Lands of Mercury
+## Region 23: Lands of Mercury (Expressia, Celeria)
 *Scouts and speed specialists.*
 
 ### **Argentum Fast Scout**
@@ -849,7 +849,7 @@
 
 ---
 
-## Region 24: Lands of the Clones
+## Region 24: Lands of the Clones (Heterotopia)
 *Simulacra and genetic aberrations.*
 
 ### **Defective Clone**
@@ -882,7 +882,7 @@
 
 ---
 
-## Region 25: Realms of Neptune and Uranus
+## Region 25: Realms of Neptune and Uranus (the Frozen Wastes)
 *Extreme cold horrors.*
 
 ### **Celestial Kraken (Gaseous)**
@@ -900,7 +900,7 @@
 
 ---
 
-## Region 26: Moai Archipelago
+## Region 26: Rapa Nui and Mu
 *Stone guardians and ancient mechanisms.*
 
 ### **Living Moai (Sentinel)**
@@ -920,7 +920,7 @@
 
 ---
 
-## Region 27: Nibiru
+## Region 27: Nibiru (the eye of the Tiffin Storm)
 *Gravitational entities and reset shadows.*
 
 ### **Gravitational Guardian of the Monad**
