@@ -659,3 +659,237 @@
 *   **Actions**:
     *   **Singularity**: Creates a point of attraction. All creatures within 30 feet must succeed on a DC 16 STR save or be pulled to the center and take 4d8 crushing damage.
     *   **Dark Strike**: +9 to hit, 3d10 necrotic damage.
+
+---
+
+# Part II: Bestiary of Atlas (The Second Globe)
+*Creatures for the Atlas Cycle (Story Bible, Chapters 30–41). On Atlas, apply the **Paradigm Zones** rules of Chapter 31.*
+
+---
+
+## Region 28: Zerzura (God's Hallucination)
+*Fauna soaked in visions.*
+
+### **Gewirrbeastie**
+*Large beast, unaligned*
+*   **Armor Class**: 12 (Natural Armor)
+*   **Hit Points**: 52 (7d10 + 14)
+*   **Speed**: 50 ft.
+*   **STR** 18 (+4), **DEX** 12 (+1), **CON** 14 (+2), **INT** 2 (-4), **WIS** 12 (+1), **CHA** 6 (-2)
+*   **Traits**:
+    *   *Herd Panic*: If another Gewirrbeastie within 30 feet takes damage, this one can move up to half its speed as a reaction.
+*   **Actions**:
+    *   *Hooves*: +6 to hit, 2d6+4 bludgeoning damage.
+    *   *Visionary Mucus (Recharge 5-6)*: 15-foot cone. Each creature must succeed on a DC 13 Wisdom saving throw or be affected by *Confusion* until the end of its next turn. A creature that fails by 5 or more also sees invisible creatures for 1 minute.
+
+### **Pilzlander Grenadier (Neo-Prussian)**
+*Medium humanoid (human), lawful neutral*
+*   **Armor Class**: 15 (Breastplate)
+*   **Hit Points**: 58 (9d8 + 18)
+*   **Speed**: 30 ft.
+*   **STR** 14 (+2), **DEX** 14 (+2), **CON** 14 (+2), **INT** 11 (0), **WIS** 14 (+2), **CHA** 10 (0)
+*   **Traits**:
+    *   *Pollen-Sight*: Sees invisible creatures and ethereal beings within 30 feet. Immune to the *Confusion* of the Gewirrbeastie.
+    *   *Drill Discipline*: Advantage on saves against being frightened while an allied Grenadier is within 10 feet.
+*   **Actions**:
+    *   *Multiattack*: Two bayonet attacks, or one musket shot.
+    *   *Bayonet*: +5 to hit, 1d8+2 piercing damage.
+    *   *Zündnadel Musket*: Range 80/240 ft., +5 to hit, 2d8+2 piercing damage. Reload (1 bonus action).
+    *   *Spore Grenade (1/day)*: Thrown 60 ft., 10-foot radius. DC 13 Constitution save or *poisoned* and *Pollen-Touched* for 1 minute.
+
+---
+
+## Region 29: Aten (The Grand Orchestra)
+*Living sound and its jammers.*
+
+### **Duende of Aten**
+*Small humanoid (duende), chaotic good*
+*   **Armor Class**: 13
+*   **Hit Points**: 18 (4d6 + 4)
+*   **Speed**: 30 ft., climb 30 ft.
+*   **STR** 8 (-1), **DEX** 16 (+3), **CON** 12 (+1), **INT** 10 (0), **WIS** 16 (+3), **CHA** 14 (+2)
+*   **Traits**:
+    *   *Hears the Score*: Cannot be surprised while in Aten. Knows the direction of every creature making noise within 300 feet.
+    *   *Hide in the Music*: Can take the Hide action as a bonus action while in a noisy area.
+*   **Actions**:
+    *   *Blowgun*: Range 25/100 ft., +5 to hit, 1 piercing damage plus DC 11 Constitution save or *poisoned* (sleepy) for 1 minute.
+    *   *Counter-Melody (1/day)*: Casts *Silence* or *Thunderwave* (DC 12).
+
+### **Chorus Swarm**
+*Large swarm of Tiny beasts, unaligned*
+*   **Armor Class**: 12
+*   **Hit Points**: 45 (10d10 - 10)
+*   **Speed**: 10 ft., fly 40 ft.
+*   **Damage Resistances**: Bludgeoning, piercing, slashing
+*   **Damage Vulnerabilities**: Thunder
+*   **Traits**:
+    *   *Harmonized*: The swarm sings in time with its surroundings. Creatures inside it have disadvantage on Concentration saves.
+*   **Actions**:
+    *   *Shrieking Crescendo*: Each creature within 10 feet makes a DC 13 Constitution save, taking 4d6 thunder damage and becoming *deafened* for 1 minute on a failure, or half damage on a success.
+
+### **Damping Spire Warden**
+*Large construct, lawful neutral*
+*   **Armor Class**: 17 (Lead-Lined Plates)
+*   **Hit Points**: 119 (14d10 + 42)
+*   **Speed**: 30 ft.
+*   **STR** 20 (+5), **DEX** 8 (-1), **CON** 16 (+3), **INT** 6 (-2), **WIS** 12 (+1), **CHA** 1 (-5)
+*   **Damage Immunities**: Thunder, poison, psychic
+*   **Traits**:
+    *   *Zone of Silence*: No sound can be created within 20 feet of the Warden (as the *Silence* spell). It is a Keeper machine and reports anything it sees to the Observers.
+*   **Actions**:
+    *   *Multiattack*: Two Slams.
+    *   *Slam*: +8 to hit, 2d8+5 bludgeoning damage.
+    *   *Null Pulse (Recharge 5-6)*: 30-foot radius. DC 15 Constitution save or 6d8 force damage and the target cannot cast spells with verbal components until the end of its next turn.
+
+---
+
+## Region 30: Shangri-La (The Vogelvolk)
+*The five dinosaur-descended peoples. Use these as allies as often as foes.*
+
+### **Choban Horde Rider**
+*Medium humanoid (vogelvolk), neutral*
+*   **Armor Class**: 15 (Thick Scales, Hide)
+*   **Hit Points**: 65 (10d8 + 20)
+*   **Speed**: 40 ft.
+*   **STR** 17 (+3), **DEX** 13 (+1), **CON** 15 (+2), **INT** 10 (0), **WIS** 13 (+1), **CHA** 12 (+1)
+*   **Traits**:
+    *   *Dome Skull*: When the rider moves at least 20 feet straight toward a target and hits it with a Headbutt on the same turn, the target must succeed on a DC 14 Strength save or be knocked prone.
+    *   *Mountain-Born*: Ignores difficult terrain caused by slopes, snow or rubble.
+*   **Actions**:
+    *   *Multiattack*: One Headbutt and one Spear attack.
+    *   *Headbutt*: +5 to hit, 1d10+3 bludgeoning damage.
+    *   *Spear*: +5 to hit, 1d8+3 piercing damage, or range 20/60 ft.
+
+### **Balikchi Diver**
+*Medium humanoid (vogelvolk), neutral good*
+*   **Armor Class**: 13
+*   **Hit Points**: 33 (6d8 + 6)
+*   **Speed**: 30 ft., swim 50 ft.
+*   **Traits**:
+    *   *Hold Breath*: Can hold its breath for 1 hour.
+    *   *Pearl Diver*: Advantage on Perception checks underwater.
+*   **Actions**:
+    *   *Harpoon*: +5 to hit, 1d8+3 piercing damage. The target is grappled (escape DC 13) if Large or smaller.
+
+### **Mayara Cave-Seeker**
+*Small humanoid (vogelvolk), lawful neutral*
+*   **Armor Class**: 14 (Leather Apron)
+*   **Hit Points**: 22 (5d6 + 5)
+*   **Speed**: 25 ft., climb 25 ft.
+*   **Senses**: Darkvision 120 ft., tremorsense 30 ft.
+*   **Traits**:
+    *   *Mistaken for a Child*: The first time a creature that is not a Vogel sees it, that creature must succeed on a DC 12 Wisdom (Insight) check or treat the Mayara as harmless until it attacks.
+*   **Actions**:
+    *   *Pick*: +4 to hit, 1d6+2 piercing damage.
+    *   *Flash Stone (1/day)*: A glowing gem bursts. DC 12 Constitution save or *blinded* until the end of the target's next turn.
+
+### **Buzavchi Lightkeeper**
+*Medium humanoid (vogelvolk), lawful good*
+*   **Armor Class**: 14 (Natural Armor)
+*   **Hit Points**: 78 (12d8 + 24)
+*   **Speed**: 30 ft.
+*   **STR** 12 (+1), **DEX** 12 (+1), **CON** 14 (+2), **INT** 15 (+2), **WIS** 18 (+4), **CHA** 14 (+2)
+*   **Traits**:
+    *   *Old Light*: Carries a Keeper relic that sheds bright light 30 feet. Aberrations and Observers in that light have disadvantage on attack rolls.
+    *   *Spellcasting*: Wisdom-based (DC 15). At will: *light*, *guidance*; 3/day: *cure wounds*, *daylight*, *protection from evil and good*; 1/day: *banishment*.
+*   **Actions**:
+    *   *Torch-Staff*: +4 to hit, 1d6+1 bludgeoning plus 2d6 radiant damage.
+
+---
+
+## Region 31: Pitatia and Min and Mnevis
+*Builders and deceivers.*
+
+### **Maze-Swine**
+*Medium beast, unaligned*
+*   **Armor Class**: 11
+*   **Hit Points**: 26 (4d8 + 8)
+*   **Speed**: 40 ft.
+*   **Traits**:
+    *   *Architect*: In 8 hours a sounder of Maze-Swine raises walls of packed mud and figs. A creature lost in a swine maze must succeed on a DC 15 Intelligence (Investigation) or Wisdom (Survival) check each hour or remain lost.
+    *   *Charge*: If it moves 20 feet straight and hits with Tusk, +2d6 piercing damage.
+*   **Actions**:
+    *   *Tusk*: +4 to hit, 1d6+2 slashing damage.
+
+### **Mnevian Mimic-Grove**
+*Huge plant, neutral evil*
+*   **Armor Class**: 14 (Natural Armor)
+*   **Hit Points**: 136 (13d12 + 52)
+*   **Speed**: 10 ft.
+*   **Condition Immunities**: Blinded, deafened, exhaustion
+*   **Traits**:
+    *   *False Appearance*: While motionless it is indistinguishable from an ordinary grove of trees, or from a camp, a farmhouse, or whatever the observer most wishes to see.
+    *   *Shifting Distance*: Ranged attacks against it beyond 30 feet have disadvantage.
+*   **Actions**:
+    *   *Multiattack*: Three Vine attacks.
+    *   *Vine*: Reach 15 ft., +8 to hit, 2d8+4 bludgeoning damage, grappled (escape DC 16).
+    *   *Lure (Recharge 6)*: One creature within 60 feet that can see it makes a DC 15 Wisdom save or is *charmed* and moves toward it on its turn.
+
+### **Ysianesian Unseen Stalker**
+*Medium monstrosity, unaligned*
+*   **Armor Class**: 14
+*   **Hit Points**: 45 (7d8 + 14)
+*   **Speed**: 40 ft., climb 30 ft.
+*   **Traits**:
+    *   *Natural Invisibility*: The stalker is permanently *invisible*. *Faerie Fire*, *See Invisibility* or a *Lantern of Revealing* reveal it normally.
+    *   *Pounce*: If it moves 20 feet toward a creature and hits with Claws, the target must succeed on a DC 13 Strength save or be knocked prone.
+*   **Actions**:
+    *   *Claws*: +5 to hit, 2d6+3 slashing damage.
+
+---
+
+## Region 32: Thoth and Antillia
+*The wandering continent and the parasite that hunts it.*
+
+### **Antillian Parasite Host**
+*Large monstrosity, neutral evil*
+*   **Armor Class**: 13 (Natural Armor)
+*   **Hit Points**: 85 (10d10 + 30)
+*   **Speed**: 40 ft.
+*   **Damage Resistances**: Poison
+*   **Condition Immunities**: Charmed, frightened
+*   **Traits**:
+    *   *Hive Body*: The host was once an ordinary animal. When it drops to 0 hit points, a *Swarm of Parasites* (use *Swarm of Insects*, poison damage) bursts out.
+    *   *Sense Flesh*: Blindsight 30 ft. against warm-blooded creatures.
+*   **Actions**:
+    *   *Multiattack*: Two Lashes.
+    *   *Lash*: Reach 10 ft., +6 to hit, 2d8+3 piercing damage. On a hit the target makes a DC 14 Constitution save; on a failure it is *infested*. An infested creature takes 2d6 poison damage at the start of each long rest and cannot regain hit points from resting. *Lesser Restoration* or a DC 15 Wisdom (Medicine) check made with a healer's kit (and fire) removes the infestation.
+
+---
+
+## Region 33: Ideologies and Anomalies
+*Things that walk between the two globes.*
+
+### **The Everyman (Avatar of the Age-Spirit)**
+*Huge aberration, lawful evil*
+*   **Armor Class**: 17
+*   **Hit Points**: 230 (20d12 + 100)
+*   **Speed**: 30 ft., fly 40 ft. (hover)
+*   **STR** 20 (+5), **DEX** 12 (+1), **CON** 20 (+5), **INT** 22 (+6), **WIS** 18 (+4), **CHA** 24 (+7)
+*   **Saving Throws**: Int +11, Wis +9, Cha +12
+*   **Damage Immunities**: Psychic
+*   **Senses**: Truesight 120 ft.
+*   **Challenge**: 17
+*   **Traits**:
+    *   *Five Faces*: The Everyman has five faces and takes five reactions per round (one per face). It cannot be surprised.
+    *   *Collective Reason*: For each Holvenist within 1 mile who is aware of it, the Everyman gains +1 AC (max +5).
+    *   *Legendary Resistance (3/Day)*.
+*   **Actions**:
+    *   *Multiattack*: Two Talisman Strikes and one use of Voice of the Masses.
+    *   *Talisman Strike*: Reach 10 ft., +11 to hit, 3d10+5 force damage.
+    *   *Voice of the Masses*: One creature within 60 feet makes a DC 20 Wisdom save or is *charmed* for 1 hour and treats the Everyman's commands as its own will.
+    *   *Golden Land Vision (Recharge 5-6)*: 60-foot cone. DC 20 Wisdom save or 8d10 psychic damage and *stunned* until the end of the target's next turn; half damage on a success.
+*   **Legendary Actions (3/round)**: *Glance* (one face makes a Talisman Strike); *Recruit* (Voice of the Masses, costs 2); *Dialectic* (the Everyman swaps places with a charmed creature within 60 feet).
+
+### **Zhuado Remnant**
+*Medium aberration, neutral*
+*   **Armor Class**: 15
+*   **Hit Points**: 90 (12d8 + 36)
+*   **Speed**: 30 ft., fly 30 ft. (hover)
+*   **STR** 10 (0), **DEX** 16 (+3), **CON** 16 (+3), **INT** 20 (+5), **WIS** 18 (+4), **CHA** 12 (+1)
+*   **Traits**:
+    *   *Old Physics*: The Zhuado follows the laws of the previous cycle. It ignores Paradigm Zones, and spells that target it have a 25% chance to fail ("wrong reality").
+    *   *Telepathy*: 120 ft. Its thoughts arrive as geometry, not words; understanding them requires a DC 15 Intelligence check.
+*   **Actions**:
+    *   *Unfolding Touch*: +6 to hit, 3d8 force damage.
+    *   *Reset Echo (1/day)*: The Zhuado shows one creature within 30 feet a memory of the last reset. DC 16 Wisdom save or the target is *frightened* for 1 minute; on a success the target learns one true secret of the Keepers (DM's choice).

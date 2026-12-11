@@ -323,3 +323,172 @@ L'anello finale prima della fine del mondo fisico. Un luogo dove la luce non arr
     *   **Le Lande del Silenzio**: Un deserto dove il suono non si propaga, abitato da esseri di puro pensiero.
 *   **Il Conflitto**: I Custodi stanno preparando Nibiru per il prossimo "Grande Reset". I giocatori devono decidere se sabotare il sistema o diventarne i nuovi guardiani.
 *   **Giocabilità**: Esplorazione con sensi alternativi, battaglie a gravità zero e scelte morali definitive.
+
+---
+
+# Parte II: Il Ciclo di Atlas (Il Secondo Globo)
+**Ambientazione: 9 febbraio 1830 d.C., la notte in cui la Luna tornò bianca.**
+
+La Parte I descrive la Terra Infinita come la disegna la Royal Society of Aether: anelli concentrici visti dall'alto (*Map2.jpg*, "The World Beyond the Ice Wall"). La Parte II segue i rapporti degli esploratori che i cancelli li hanno attraversati davvero (*Map1.jpg*, "AD 1830 – The Flight of the Eagle"). Le loro carte non coincidono con quelle della Society, ed è proprio questo il punto: **visto dalla cupola, il mondo è una serie di anelli; percorso a piedi, è una pila di globi sempre più grandi.** Sono vere entrambe le cose, e chi capisce perché ha in mano la chiave della macchina dei Custodi.
+
+> [!NOTE]
+> **Canone e fonti.** I capitoli seguenti adattano la lore stampata sulla mappa del progetto (*Map1.jpg*), un'opera collaborativa di worldbuilding firmata sulla mappa da Ohawhewhe, Dishwasherpossum, Mate888, Indigo, GlarnBoudin, Tiffinstorm, Scriv, Somebody-someone, Bizarroland, Strawguy e Boredombear (pubblicata come "The World Beyond the Ice Wall" su DeviantArt). Nomi, nazioni e popoli vengono da quella mappa; gli agganci D&D, i conflitti e i collegamenti cospirativi con la Parte I sono originali di questa campagna.
+
+## Capitolo 30: L'Anno della Luna Nera (1522–1830)
+**Tema**: Storia Segreta, Presagi, La Menzogna a cui Tutti Credono.
+
+Quella che la Corona chiama "la scoperta di Byrd" è solo la versione ufficiale. La vera apertura del Muro di Ghiaccio è avvenuta tre secoli prima.
+*   **1522 – La Trinidad**: Spinta fuori rotta durante la circumnavigazione di Magellano, la *Trinidad* raggiunse il Muro di Ghiaccio. Il cielo ribolliva, il mare schiumava e **la Luna si spense**. Presi da una compulsione irresistibile, i marinai proseguirono mentre i ghiacciai crollavano. Ogni sopravvissuto descrisse la stessa visione: una **donna alta ed eterea, dalla pelle scura come un abisso e luminosa di un'energia ultraterrena**, ritta in cima al muro a occhi chiusi, che li invitava a guardare oltre. Magellano non fu più visto; Elcano riportò le navi in un mondo di tsunami e terrore.
+*   **1522–1830 – La Luna Nera**: Per tre secoli la Luna rimase un disco nero. La fede sikh si diffuse lungo l'Indo, interpretando il segno come una chiamata all'unità; l'Europa lo lesse come un invito divino alla conquista. Le terre oltre i cancelli presero il nome di **Atlas**, dalla figura della visione.
+*   **I Quattro Imperi Pionieri**: **Spagna** (conquistadores), **Brandeburgo-Prussia** (studiosi laici che usarono le scoperte per liberarsi della Polonia-Lituania), **Impero Ottomano** (coloni e minoranze autonome) e la piccola **Repubblica di Venezia** (porti e rotte invece di territori) fondarono le prime colonie del secondo anello.
+*   **9 febbraio 1830 – La Luna Bianca**: All'improvviso la Luna torna a splendere. I suoi raggi portano un messaggio che solo pochi eletti possono udire. Attorno a loro nasce una cabala di élite, gli **Illuminati**, giurati a seppellire la verità sotto la disinformazione di studiosi e uomini di fede rispettati.
+*   **Collegamento con la Parte I**: Il **Culto della Terra Rotonda** (Capitolo 1) è il volto pubblico degli Illuminati. Al "nonno di Byrd" fu permesso di "scoprire" il Cancello d'Estate nel 1830 perché il Culto aveva bisogno di una storia ufficiale e controllata prima che il messaggio lunare trapelasse.
+*   **La Donna sul Muro**: La campagna non le dà mai un nome. Le teorie dei mecenati dei giocatori: un'interfaccia dei Custodi guastatasi nel 1522; l'"Atlas" dormiente del secondo globo; oppure il vero Cancello d'Estate (Capitolo 9) che guarda l'umanità.
+*   **Gancio della Trama – Il Cifrario Lunare**: La notte del 9 febbraio 1830 un personaggio (quello con la Saggezza più alta) ode un frammento del messaggio. Da quella notte Illuminati, Holvenisti e corte neo-prussiana vogliono tutti sapere cosa ha sentito.
+
+## Capitolo 31: La Vera Forma del Mondo (Terra, Atlas, Akupara)
+**Tema**: Cosmologia, Fisica Inaffidabile, Mondi Sovrapposti.
+
+Navigatori e astronomi non accettarono mai il semplice "disco piatto". L'esplorazione rivelò che **la Terra poggia su una serie di globi sempre più grandi**: il Muro di Ghiaccio è la cucitura in cui la Terra si fonde col secondo globo, **Atlas**; l'**Anello Montano** che circonda Atlas è il punto in cui Atlas si fonde con un terzo regno ancora più vasto, chiamato preventivamente **Akupara** (dalla tartaruga cosmica del mito indù).
+*   **Le Leggi si Indeboliscono verso Sud**: Su Atlas ogni grande regione è dominata da un solo *paradigma*, a cui terra, clima e creature obbediscono per pura coincidenza: Aten è tutto suono, Min e Mnevis tutto inganno, in Geminia tutto viene a coppie, Thoth non smette mai di muoversi. La probabilità stessa si piega: le coincidenze generano altre coincidenze.
+*   **La Magia è più Forte**: Nel Mondo Conosciuto, dopo la Luna Nera, magia e spiriti sono diventati deboli e rari, e ha prevalso il razionalismo. Su Atlas visioni, proiezioni psichiche ed esseri eterei si manifestano apertamente. Quasi ogni colono ha una storia soprannaturale da raccontare, e quasi ogni società teme chi pratica le arti oscure.
+*   **Akupara**: Le regioni della mappa ad anelli della Society (Asgard, la Foresta Titanica, Mu, le Lande, Capitoli 3–29) si trovano, per gli esploratori, su Akupara. Lì, si sussurra, le leggi della realtà quasi non valgono.
+
+### Modulo di Regole: Zone di Paradigma
+Ogni grande regione di Atlas ha un **Paradigma**. Finché il gruppo vi si trova:
+1.  **Prove di Paradigma**: Una volta per riposo lungo, un personaggio che agisce *in armonia* col paradigma (canta ad Aten, inganna a Min e Mnevis, agisce in coppia in Geminia) ottiene **ispirazione**. Chi combatte apertamente il paradigma effettua la prova di caratteristica successiva con svantaggio.
+2.  **Dado della Coincidenza**: All'inizio di ogni giorno di gioco il DM tira un d20. Con 1 o 20 accade una coincidenza assurda (riappare un alleato perduto, l'aeronave di un rivale si schianta lì vicino, una porta si apre da sola). Su Akupara la coincidenza scatta con 1–2 o 19–20.
+3.  **Amplificazione Arcana**: Gli incantesimi lanciati su Atlas che evocano, divinano o contattano altri piani sono lanciati come se fossero di un livello superiore (senza spendere slot extra), una volta per riposo lungo per incantatore. Al contrario, la tecnologia *Vril* del Mondo Conosciuto si guasta con un 1 naturale.
+
+## Capitolo 32: L'Holvenismo e l'Aquila Francese
+**Tema**: Ideologia, Impero Napoleonico, Il Fantasma nello Stato.
+
+Il nome stesso della spedizione, *Il Volo dell'Aquila*, viene dalla Francia di Napoleone, e l'aquila ha un credo nascosto.
+*   **Origini**: L'Holvenismo è un culto misterico del I secolo fondato da **Holven di Alessandria**, che insegnava che la storia è mossa da tre spiriti: lo **Spirito del Mondo** (Dio, un creatore geloso che rimugina sul libero arbitrio umano), lo **Spirito dello Stato** (il Grande Uomo, in cui la scintilla divisa della "Ragione" si riunisce) e lo **Spirito dell'Epoca** (l'Uomo Qualunque, la Ragione collettiva incarnata).
+*   **Storia**: Perseguitato da tutti, nascosto nei Balcani e in Inghilterra, dietro un attentato a un Papa durante la Riforma, sterminato dai Borbone, rinato nel Culto dell'Essere Supremo di Robespierre. I suoi adepti oggi riempiono i circoli d'élite dietro la dinastia napoleonica e salutano Napoleone come il Grande Uomo che guiderà la Francia verso la **Terre d'Or**, la "Terra d'Oro" di un unico governo mondiale.
+*   **L'Uomo Qualunque (The Everyman)**: Ufficialmente una metafora, raffigurato con cinque volti, cinque corpi, ali e grandi talismani. In realtà è un'**entità eterea nascosta**, evocata per la prima volta da Holven durante una trance di psilocibina sul Nilo, che spinge i fedeli verso un Nuovo Ordine Mondiale per conto di misteriosi padroni che l'hanno piegato molto tempo fa.
+*   **Collegamento con la Parte I**: Quei "misteriosi padroni" sono i **Custodi** (Capitolo 5). L'Uomo Qualunque è uno strumento dei Custodi per guidare l'umanità dall'interno, così come il Sole Nero (Capitolo 12) è uno strumento rivale sfuggito al guinzaglio.
+*   **Situazione nel 1830**: La Francia domina l'Europa occidentale e il secondo anello. Enclavi holveniste governano colonie francesi come **Henrettia** (un porto sulle isole "karmiche" vicino a Shangri-La) e la **Nouvelle Aquitaine** (Pitatia). A **Port de L'aube** i coloni cattolici cercano di cacciare gli Holvenisti locali.
+*   **Gancio della Trama**: Il mecenate francese del gruppo riferisce in segreto a una loggia holvenista. Se il gruppo scopre l'Uomo Qualunque, deve scegliere tra smascherare la loggia (perdendo i fondi della spedizione) o usare l'attenzione dell'Uomo Qualunque contro i Custodi.
+
+## Capitolo 33: La Corsa ad Atlas (Le Potenze del 1830)
+**Tema**: Politica Coloniale, Imperi Caduti, Gioco di Fazioni.
+
+Nel 1830 i quattro imperi pionieri sono crollati o si sono trasformati, e ogni potenza del Mondo Conosciuto ha interessi oltre i cancelli.
+| Potenza | Situazione nel 1830 | Cosa vuole dal gruppo |
+| :--- | :--- | :--- |
+| **Francia (Impero Napoleonico)** | Potenza suprema in Europa e su Atlas, guidata dagli Holvenisti. | Mappe, Vril e prove della "Terra d'Oro". |
+| **Zerzurreich (Impero Neo-Prussiano)** | La corona prussiana è fuggita da Napoleone sul continente di Zerzura ed è rinata come prima grande potenza di Atlas. | Alleati contro la Francia; qualunque cosa dicesse il messaggio lunare. |
+| **Regno Unito** | Ha perso la guerra europea e si è rivolto al mondo esterno: colonie penali, corsari, coste baleniere. | Agenti rinnegabili per pirateria e sabotaggio. |
+| **Spagna e le sue colonie ribelli** | L'impero americano si è staccato e le colonie su Atlas l'hanno seguito (es. *Republica de Las Pampas*). | Mercenari per riconquistare il perduto. |
+| **Egitto (regime albanese)** | Staccatosi dagli Ottomani, domina il Mar Rosso come impero espansionista. | Accesso ai continenti "egizi" della Parte I (Capitoli 6 e 24). |
+| **Resti ottomani** | Hanno perso gran parte del nucleo; i coloni su Atlas sopravvivono come comunità libere e ciurme pirata come *Yeni Endülüs*. | Protezione, commercio, vendetta sulla Spagna. |
+| **Venezia (assorbita nell'Italia)** | La sua rete commerciale è sopravvissuta alla Repubblica in luoghi come *L'Isola Mascherata*. | Contratti di contrabbando (vedi Ophir, Capitolo 19). |
+| **Impero Sikh** | Rafforzato dalla Luna Nera, colonizza Atlas pacificamente, accettando la terra com'è (es. *New Gujarat*). | Studiosi e guaritori; testimoni, non conquistatori. |
+| **Giappone** | Samurai conquistadores si ritagliano la *New Ezo* in Xenonesia e Geminia. | Guide, interpreti, campioni di duello. |
+*   **Come Usarla**: Date a ogni fazione un tracciato di **Reputazione** da -3 a +3. A +2 la fazione offre un porto sicuro e riparazioni per l'*Aetherius*; a -2 manda i suoi agenti (usate l'*Assassino a Orologeria* o il *Mercenario Hobgoblin*).
+
+## Capitolo 34: Zerzura, l'Allucinazione di Dio
+**Tema**: Psichedelia, Monarchia in Esilio, Verità Inaffidabile.
+
+Un continente tropicale grande come l'Europa, dai boschi nebbiosi e i deserti interni polverosi alle paludi lussureggianti e alle montagne altissime. È impregnato di **allucinogeni naturali**: nel polline, nei microbi dei suoi laghi, nella carne della sua fauna.
+*   **Lo Zerzurreich**: L'**Impero Neo-Prussiano**, erede della Prussia. Quando la patria cadde in mano a Napoleone, la nobiltà prussiana guidò un esodo di massa fin qui. Con "spiriti liberati e una nuova visione del futuro", è diventato la prima vera grande potenza di Atlas.
+*   **Popoli**: Pilzlander (prussiani), Hayalperesti (turchi), Tshurta (assiri), Zarim (ebrei) e gli **Zerzero-Blemmye**, fieri cittadini zerzuriani. **Neu Nestoria**, le Isole Ombrose, è un territorio annesso dove la volta della foresta è così fitta che ci si costruiscono le case sopra.
+*   **Fauna**: Il **Gewirrbeastie**, erbivoro ungulato delle steppe che spruzza muco allucinogeno dal naso quando è minacciato.
+*   **La Verità di Zerzura**: Gli stranieri dicono che di uno zerzuriano non ci si può fidare. I locali sanno di più: la loro visione del mondo è distorta solo perché **vedono tutto ciò che è invisibile all'occhio umano**. Osservatori dei Custodi, fantasmi dei reset passati, i fili della simulazione: a Zerzura si mostrano.
+*   **Il Conflitto**: La corte prussiana vuole il "Cifrario Lunare" del gruppo (Capitolo 30). I mistici di corte credono che le allucinazioni siano un codice e che la Luna bianca abbia finalmente dato loro la chiave.
+*   **Giocabilità**: Ogni riposo lungo a Zerzura richiede un tiro salvezza su Costituzione CD 12; se fallisce, il personaggio è *Toccato dal Polline* (vedi l'oggetto *Tintura di Polline Zerzuriano*) fino al riposo lungo successivo. Ironia della sorte, un personaggio Toccato dal Polline vede le creature invisibili e gli osservatori dei Custodi entro 9 metri.
+
+## Capitolo 35: Aten, la Grande Orchestra
+**Tema**: Suono, Ricchezza, Crogiolo Coloniale.
+
+La terra più vasta e ricca mai scoperta. Ciò di cui Aten abbonda più di ogni altra cosa è il **rumore**. Dominano gli uccelli; i pipistrelli schioccano, gli sfenodonti muggiscono, i pesci sguazzano a ritmo, e con un fenomeno chiamato **armonizzazione** ogni essere vivente accorda la propria voce a quella degli altri, finché persino gli alberi che scricchiolano e le valanghe si uniscono in un'unica sinfonia continentale.
+*   **Luoghi Chiave**:
+    *   **Malinovak e Keh-Keh-I**: Empori adriatici conquistati da pirati hobgoblin; Keh-Keh-I è oggi uno stato hobgoblin pesantemente militarizzato e xenofobo.
+    *   **Repubblica Takutariki**: I popoli mirorolani del sud, che hanno resistito ai colonizzatori grazie all'abile negoziato dei loro burocrati.
+    *   **New Maurland (UK)**: Una colonia penale di zulu e spagnoli.
+    *   **Loa'awa**: Una colonia hawaiana, tappa della rotta russa verso Atlas.
+    *   **Choseungdal (Corea)**: Ha eretto statue alla Regina Pirata che sconfisse l'Impero delle Stelle Bianche.
+*   **I Duendes di Aten**: Piccolo popolo nativo, considerato "primitivo", l'unico in grado di *sentire la partitura*, lo schema nascosto sotto la sinfonia (vedi il Monster Manual).
+*   **Il Conflitto**: Qualcuno sta zittendo Aten. Intere valli sono cadute nel silenzio e la loro fauna si è estinta. Le tracce portano a una **Guglia Smorzatrice** dei Custodi: la sinfonia è in realtà un segnale portante con cui i Custodi sorvegliano Atlas, e qualcuno (gli Illuminati? spie neo-prussiane?) sta cercando di disturbarlo.
+*   **Giocabilità**: La furtività è quasi impossibile (svantaggio alle prove di Furtività quando nei dintorni c'è silenzio, vantaggio quando ci si nasconde nel rumore); le componenti verbali possono essere "accordate" con una prova di Carisma (Intrattenere) CD 13 per avere vantaggio ai tiri salvezza di concentrazione.
+
+## Capitolo 36: Shangri-La e i Vogelvolk
+**Tema**: Primo Contatto, Civiltà Non Umana, Equilibrio Fragile.
+
+Il Capitolo 18 colloca Shangri-La tra le vette più alte. Nel 1830 è anche la patria dei **Vogelvolk**, un popolo pseudo-aviano discendente da **dinosauri pachicefalosauri** che raggiunsero la sapienza sei milioni di anni fa. Senza colture da coltivare nelle loro valli non svilupparono mai l'agricoltura; si specializzarono invece, tribù per tribù, fino a dividersi in **cinque specie interdipendenti**:
+| Specie | Ruolo | Note |
+| :--- | :--- | :--- |
+| **Choban** | Nomadi delle montagne | Pastori di nodosauri addomesticati, commercianti audaci, i più propensi a dominare gli altri. |
+| **Mizrak** | Giardinieri delle valli | Hanno trasformato le loro valli lacustri in un unico immenso giardino; artigiani, scribi, governanti. |
+| **Balikchis** | Tuffatori dei laghi | Acquatici, gli unici Vogel capaci di attraversare grandi distese d'acqua; i primi a incontrare gli umani. |
+| **Mayara** | Esploratori delle caverne | Piccoli e misteriosi minatori di gemme e metalli, spesso scambiati per cuccioli delle altre specie. |
+| **Buzavchis** | Custodi della vecchia luce | Gente di frontiera schiva che riaccende la civiltà Vogel dopo ogni crollo. |
+*   **La Debolezza**: Le cinque specie dipendono dal commercio reciproco. Quando il commercio si interrompe, l'intera rete crolla. È successo molte volte, e ogni volta i Vogel sono tornati indietro di secoli.
+*   **Il Conflitto**: Gli umani sono la nuova pedina sulla scacchiera. Il porto francese di Henrettia, i Sikh e i Prussiani commerciano tutti qui. Un'orda Choban sta comprando armi da fuoco umane per imporre una "grande confederazione" sulle altre quattro specie, cosa che spezzerebbe l'equilibrio per sempre.
+*   **Collegamento con la Parte I**: I monaci del Capitolo 18 non sono umani. La barriera della "Guerra Mentale" è mantenuta dai Buzavchis, e la "vecchia luce" che custodiscono è una reliquia dei Custodi.
+
+## Capitolo 37: Pitatia, il Continente dei Costrutti
+**Tema**: La Natura come Ingegnere, Colonizzazione di Frontiera, Umiltà.
+
+I primi esploratori ottomani trovarono ponti, labirinti, fortezze, templi e strade, e passarono decenni a cercare i "Pitatiani Nativi". Non esistono. Il prussiano **Christian Hieronymus Leichhardt** risolse il mistero: le capanne di canne accanto a cui si era accampato erano state costruite dalle **anatre**. I labirinti li costruiscono i **maiali**, i templi **creature elefantine**, i ponti **discendenti degli zibetti**. Su Pitatia gli animali costruiscono.
+*   **Colonie**: *New Gujarat* (Impero Sikh), *Nouvelle Aquitaine* e *Port de L'aube* (Francia), la *Republica Putska* (marinai polacchi naufraghi e donne khoisan), gli *Erstepitaters* (comunità post-prussiane in lotta contro l'espansione scandinava di *Kongen's Kyst*), *The Great Quilombo* (una rivolta di schiavi sostenuta dalla Francia), *Nova Savoia* (gli "indesiderati" d'Italia).
+*   **Pericoli**: Labirinti dei maiali dove chi si perde muore di fame, terreno che crolla nelle fauci di un coccodrillo, lemuri ubriachi, Golok (cinocefali) che danno la caccia ai naufraghi.
+*   **La Regola di Pitatia**: Qui la natura non è qualcosa di esterno all'uomo, ma **un suo pari**. I coloni che usano strade e ponti costruiti dagli animali senza ringraziare li trovano spariti il mattino dopo.
+*   **Il Conflitto**: Gli Erstepitaters venerano un nido d'aquila gigante costruito, dicono, "dall'Aquila di Atlas". Al suo interno giace un'aeronave di classe *Aetherius* perfettamente conservata, di un ciclo precedente. Chi l'ha costruita, e chi la pilotava?
+*   **Giocabilità**: Una prova di Saggezza (Addestrare Animali) CD 14 permette di "commissionare" una struttura ai costruttori locali (un ponte in un giorno, una palizzata in tre), pagandola in cibo.
+
+## Capitolo 38: Min e Mnevis, le Terre dell'Inganno
+**Tema**: Mimetismo, Paranoia, Pirateria.
+
+Una vasta penisola che sporge dall'Anello Montano. Qui il mimetismo è il motore dell'evoluzione: gli animali sembrano piante, le piante sembrano animali, e **i camaleonti non sono nulla in confronto agli inganni in corso**. Gli esploratori giurano che il paesaggio cambia distanza e dimensioni davanti ai loro occhi.
+*   **Ysianesia, le Isole del Nascondino**: Le sue creature non sono mimetizzate: sono del tutto **invisibili**. I contadini scambiano bestie per erba, i taglialegna cercano di abbattere funghi.
+*   **Lyonesse e le Isole delle Mille Calette**: Il paradiso definitivo dei pirati, pieno di caverne nascoste.
+*   **Mosaico Coloniale**: *Nueva Minorca* (ex spagnola), *L'Isola Mascherata* (post-veneziana, 1/50 della superficie e 10 volte il PIL), *New Tortuga* (repubblica corsara britannica), *Cape Tudor* (dove, si dice, Edoardo VI non morì a quindici anni), *Bosrepubliek* (afrikaner naufraghi, appassionati di magia di palude), *Baspiskopolis di Costantino*.
+*   **Il Miracolo di Baspiskopolis**: Quando gli spagnoli attaccarono un'enclave turca, un mistico e una nube di allucinogeni fecero vedere ai soldati un angelo e li convertirono; anche i turchi lo videro e persero la fede in entrambe le religioni. Il mistico era un **Doppelganger Gemini** (Capitolo 7) al servizio degli Holvenisti.
+*   **Il Conflitto**: Una spedizione rivale è scomparsa in Ysianesia. Il gruppo deve ritrovarla mentre *qualcosa* di invisibile lo bracca, e mentre il loro stesso equipaggio comincia a sospettare che uno di loro sia stato sostituito.
+*   **Giocabilità**: Le prove di Saggezza (Percezione) per individuare creature in questa regione hanno svantaggio, a meno che il personaggio non usi *Vedere l'Invisibilità*, *Fuoco Fatato* o una *Lanterna Rivelatrice* (gli stessi strumenti del Tiger's Gate, Capitolo 2).
+
+## Capitolo 39: Thoth il Vagabondo e il Parassita Antilliano
+**Tema**: Continenti in Movimento, Pestilenza, Sapere Perduto.
+
+Il Capitolo 6 colloca la **Biblioteca di Thoth** su un continente. La mappa degli esploratori spiega perché è così difficile trovarla: **Thoth si muove**. Trentasette milioni di anni fa si staccò dal suo vicino, e da allora vaga attorno all'Anello Montano con un seguito di **isole al traino** (la mappa segna perfino "la posizione attuale di Thoth").
+*   **La Vita su Thoth**: Notoungulati simili a ippopotami, lucertole-talpa giganti, razze che non esistono altrove; migranti di colonie fallite e naufraghi di un vortice nel Triangolo delle Bermuda. Qui hanno regnato prima uno stato neo-cartaginese, poi l'evangelica Repubblica di Andolont.
+*   **Antillia**: Una terra vicina infestata dal **Parassita Antilliano**, che ha conquistato ogni forma di vita animale con cui è venuto a contatto. Lo stato pirata di *Mundaberria* mantiene ancora colonie sulle coste infestate e su *Eux Maldantes*, l'isola coperta di cadaveri.
+*   **Il Conflitto**: La Biblioteca custodisce il "Libro delle Origini" (Capitolo 6), ma la rotta di Thoth sta per incrociare Antillia. Se il parassita raggiunge la Biblioteca, l'archivio di tutti i reset passati diventa un ospite.
+*   **Giocabilità**: Calcolare la posizione di Thoth richiede tre prove riuscite di Intelligenza (Natura o Veicoli - Aria) CD 15 con una carta astronomica; ogni fallimento costa una settimana.
+
+## Capitolo 40: Popoli di Atlas
+**Tema**: Intelligenza Non Umana, La Natura dell'Anima.
+
+Trovare umani oltre i cancelli sconvolse gli esploratori; trovare menti *non umane* scosse le fedi e le scienze del Vecchio Mondo. Alcune culture accettarono le nuove razze come pari; altre no.
+*   **I Vogelvolk**: vedi Capitolo 36.
+*   **I Blemmye**: Senza testa, con il volto sul petto; mostruosi d'aspetto ma pacifici (Regione 13 del Monster Manual). In Xenonesia un tempo vivevano in un grande cerchio di armonia con gli umani, finché gli "uomini con la testa" non furono cacciati dopo un periodo di oppressione. Il "Blemmye Barbaro" è una rara e temuta eccezione: *non si sarebbe mai dovuti arrivare a questo*.
+*   **I Duendes di Aten**: Piccoli, giocosi e bollati come "primitivi" dai coloni, sentono la partitura nascosta della Grande Orchestra.
+*   **Gli Zhuado**: I più alieni di tutti. I resoconti degli esploratori li descrivono solo come "veramente alieni". In questa campagna gli Zhuado sono gli **ultimi sopravvissuti del reset precedente**, esseri le cui menti funzionano ancora con la fisica del vecchio ciclo. I Custodi danno loro la caccia; gli Illuminati vogliono interrogarli.
+*   **I Golok**: Cacciatori cinocefali di Pitatia (Regione 13, *Cinocefalo*).
+*   **Gli Hobgoblin di Keh-Keh-I**: Uno stato pirata militarizzato di Aten (Regione 14, *Mercenario Hobgoblin*).
+
+## Capitolo 41: Oltre l'Anello Montano (Gazzettiere di Akupara)
+**Tema**: L'Ignoto oltre l'Ignoto.
+
+La mappa ad anelli della Society (*Map2.jpg*) nomina terre che nessun esploratore del 1830 ha raggiunto. Usatele come voci, agganci lontani o punti di partenza per una Parte III.
+*   **Azania, il Regno del Prete Gianni**: Il leggendario re cristiano delle lettere medievali, vivo e regnante oltre l'Oceano Mazuico.
+*   **Iram delle Colonne**: La città perduta delle Lande Bruciate, sepolta a metà nel vetro.
+*   **Glarnia, il Mondo Perduto**: Un altopiano di fossili viventi, nell'Oceano Torrenziale.
+*   **Le Skycaverns, Labirinto dei Glidelings**: Caverne fluttuanti sotto la Foresta Titanica, patria di un popolo planatore (parenti dei *Pte-Roi*, Capitolo 17?).
+*   **Umurangi, Terre della Pioggia Rossa**: La pioggia è rosso sangue, e i raccolti che bagna crescono rapidi e affamati.
+*   **Amun-Ra, Roccaforte dei Nephilim**: Giganti che si dicono discendenti dei figli del cielo, sulla "Costa Comatosa".
+*   **Mu, Impero degli Uomini di Pietra**: Vedi il *Guerriero di Pietra di Mu*.
+*   **Polybius, l'Oasi degli Psiconauti** e **Weldrhom, il Destino Manifesto**: Terre dell'Oceano Circoscritto dove le menti viaggiano senza corpo.
+*   **La Tempesta Tiffin**: Un uragano permanente sull'Oceano Abissale, forse l'occhio del Maelstrom (Capitolo 14) visto dal basso.
+*   **Teslanesia** e **le Isole Ascendenti**: Arcipelaghi che crepitano di elettricità naturale e pietre fluttuanti.
+
+## Arco Narrativo: "La Luna Bianca" (Livelli 5–12)
+Un arco opzionale per collegare la Parte I (il viaggio dell'*Aetherius*) alla Parte II.
+1.  **Il Messaggio (Liv 5)**: La notte del 9 febbraio 1830, alla Stazione Zero (Capitolo 2), un personaggio ode il Cifrario Lunare. Gli assassini a orologeria del Culto della Terra Rotonda attaccano prima dell'alba.
+2.  **Il Porto di Henrettia (Liv 6)**: L'*Aetherius* viene sequestrata dai francesi. Agenti holvenisti offrono la libertà in cambio del Cifrario. Primi segni dell'Uomo Qualunque.
+3.  **L'Allucinazione di Dio (Liv 7–8)**: A Zerzura i mistici prussiani decifrano parte del Cifrario: è un insieme di coordinate *su Thoth*, che si muove.
+4.  **Le Valli Silenziose (Liv 9)**: Ad Aten il gruppo scopre la Guglia Smorzatrice e capisce che i Custodi ascoltano attraverso la sinfonia. Zittire la Guglia nasconde l'*Aetherius* ai Custodi, ma uccide una valle.
+5.  **La Biblioteca Vagabonda (Liv 10–11)**: Il gruppo raggiunge Thoth in tempo per salvare la Biblioteca dal Parassita Antilliano e legge il significato del Cifrario: **"Il Muro è stato aperto dall'esterno."**
+6.  **La Donna sul Muro (Liv 12)**: Tornati al Muro di Ghiaccio, la donna scura del 1522 riappare. Offre una scelta: chiudere i cancelli per altri tre secoli (e la Luna torna nera), oppure aprire l'Anello Montano e lasciare che Atlas si fonda con Akupara. Proseguite con i Capitoli 5, 9 e 29.

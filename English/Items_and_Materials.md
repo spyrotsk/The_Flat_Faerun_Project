@@ -138,3 +138,63 @@ The razor-sharp blizzard winds and the invisible **Phantasmal Rime-Tooth Specter
     *   *Gem of Seeing* or *Lantern of Revealing*: Instantly reveals the invisible phantasmal specters, stripping them of their Gale Camouflage.
     *   *Ring of Warmth* or *Ring of Free Action*: Protects explorers from the extreme freezing gales and movement penalties within the canyon.
 *   **Official Spells**: *Control Winds* (5th level) or *Gust of Wind* (2nd level) can calm the canyon winds. Spells like *See Invisibility* or *Faerie Fire* expose the specters.
+
+---
+
+## 🌕 Treasures of Atlas (Part II)
+*Items for the Atlas Cycle (Story Bible, Chapters 30–41).*
+
+### **Black Moon Shard**
+*Raw mineral, very rare*
+*   **Description**: A sliver of matte black glass that fell on the Ice Wall in 1522, the night the Moon went dark. It absorbs light around it.
+*   **Properties**:
+    *   *Lightless*: While unwrapped, nonmagical light within 10 feet is suppressed.
+    *   *Gate Echo*: Holding the shard within 1 mile of any of the four Ice Wall gates grants advantage on the checks to bypass it (Story Bible, Chapter 2).
+
+### **Zerzuran Pollen Tincture**
+*Potion, uncommon*
+*   **Description**: A purple distillate of Zerzuran pollen, mushrooms and Gewirrbeastie mucus, sold in Neo-Prussian apothecaries.
+*   **Properties**:
+    *   *Pollen-Touched*: For 1 hour after drinking you can see invisible creatures and the Ethereal Plane within 30 feet, but you have disadvantage on Wisdom (Insight) checks and on saves against being charmed.
+    *   *Habit*: Each additional dose within 7 days requires a DC 13 Constitution save; on a failure you gain one level of Exhaustion.
+
+### **Atenic Tuning Fork**
+*Wondrous item, rare (requires attunement by a bard, cleric or wizard)*
+*   **Description**: A forked bone of a bellowing sphenodont, carved by the Duendes of Aten.
+*   **Properties**:
+    *   *Harmonize*: While attuned, you have advantage on Constitution saves to maintain concentration.
+    *   *Find the Score (3 charges, regains 1d3 at dawn)*: Spend 1 charge to cast *Locate Creature*, or 2 charges to cast *Shatter* at 3rd level.
+
+### **Vogelvolk Trade-Knot**
+*Wondrous item, uncommon*
+*   **Description**: A cord knotted in the five colours of the Choban, Mizrak, Balikchis, Mayara and Buzavchis, proof that its bearer has traded honestly with all five peoples.
+*   **Properties**:
+    *   *Welcome Guest*: Advantage on Charisma checks with Vogelvolk. Any Vogelvolk community will offer food and shelter for one night.
+    *   *Broken Trust*: If the bearer attacks a Vogel unprovoked, the knot unravels and the bearer has disadvantage on Charisma checks with all Vogelvolk for a year.
+
+### **Holvenist Talisman of the Everyman**
+*Wondrous item, rare (requires attunement)*
+*   **Description**: A gold medallion bearing five faces, worn by the inner circle of Napoleonic Holvenism.
+*   **Properties**:
+    *   *State-Spirit*: Once per long rest, when an ally within 30 feet fails a saving throw, you can use your reaction to let them reroll it.
+    *   *Curse (hidden)*: The Everyman sees through the talisman. Once per week the DM may ask a question about the bearer's plans, and the bearer must answer truthfully in their sleep. A *Remove Curse* breaks the link, and makes the Holvenists hostile.
+
+### **Moonlight Cipher Lens**
+*Wondrous item, legendary (requires attunement)*
+*   **Description**: A brass and quartz lens built by the Illuminati to catch the message hidden in the moonlight of 9 February 1830.
+*   **Properties**:
+    *   *Read the Moon*: On a night with a visible Moon, you can spend 10 minutes to cast *Commune* without material components. The answers come from an unknown source, not from your god.
+    *   *Hunted*: While you are attuned, the Round Earth Cult and the Illuminati always know which city or region you are in.
+
+### **Leichhardt's Field Notebook**
+*Wondrous item, uncommon*
+*   **Description**: A copy of the Prussian naturalist's notes on the builder-animals of Pitatia.
+*   **Properties**:
+    *   *Commission*: Advantage on the Wisdom (Animal Handling) check to commission a structure from Pitatian builder-animals (Story Bible, Chapter 37).
+    *   *Maze Lore*: Advantage on checks to escape a Maze-Swine labyrinth.
+
+### **Antillian Brand**
+*Adventuring gear, common*
+*   **Description**: An iron brand with a Vril filament, standard issue for Mundaberrian pirates on Antillia.
+*   **Properties**:
+    *   *Burn the Parasite*: As an action, heat the brand (1 Vril charge or a fire) and press it to an infested creature: it takes 1d6 fire damage and gains advantage on its next save against the *Antillian Parasite* infestation.

@@ -138,3 +138,63 @@ I venti gelidi e gli invisibili **Spettri delle Brine dai Denti a Sciabola** ric
     *   *Gemma del Vedere* o *Lanterna Rivelatrice*: Rivela istantaneamente gli spettri invisibili all'interno della tempesta, rimuovendo il loro tratto speciale Camuffamento da Burrasca.
     *   *Anello del Calore* o *Anello di Movimento Libero*: Protegge i personaggi dal freddo estremo del canyon e dalle penalità di movimento dovute alle forti raffiche.
 *   **Incantesimi Ufficiali**: *Controllo dei Venti* (5° livello) o *Folata di Vento* (2° livello) calmano temporaneamente le burrasche. Incantesimi come *Vedere l'Invisibilità* o *Fuoco Fatato* rivelano gli spettri.
+
+---
+
+## 🌕 Tesori di Atlas (Parte II)
+*Oggetti per il Ciclo di Atlas (Story Bible, Capitoli 30–41).*
+
+### **Scheggia della Luna Nera**
+*Minerale grezzo, molto raro*
+*   **Descrizione**: Una scheggia di vetro nero opaco caduta sul Muro di Ghiaccio nel 1522, la notte in cui la Luna si spense. Assorbe la luce attorno a sé.
+*   **Proprietà**:
+    *   *Senza Luce*: Finché è scoperta, la luce non magica entro 3 metri viene soppressa.
+    *   *Eco del Cancello*: Tenere la scheggia entro 1,5 km da uno dei quattro cancelli del Muro di Ghiaccio concede vantaggio alle prove per superarlo (Story Bible, Capitolo 2).
+
+### **Tintura di Polline Zerzuriano**
+*Pozione, non comune*
+*   **Descrizione**: Un distillato viola di polline zerzuriano, funghi e muco di Gewirrbeastie, venduto nelle farmacie neo-prussiane.
+*   **Proprietà**:
+    *   *Toccato dal Polline*: Per 1 ora dopo averla bevuta vedi le creature invisibili e il Piano Etereo entro 9 metri, ma hai svantaggio alle prove di Saggezza (Intuizione) e ai tiri salvezza contro la condizione affascinato.
+    *   *Assuefazione*: Ogni dose aggiuntiva entro 7 giorni richiede un tiro salvezza su Costituzione CD 13; se fallisce, ottieni un livello di Sfinimento.
+
+### **Diapason Atenico**
+*Oggetto meraviglioso, raro (richiede sintonia da parte di un bardo, chierico o mago)*
+*   **Descrizione**: Un osso biforcuto di sfenodonte muggente, intagliato dai Duendes di Aten.
+*   **Proprietà**:
+    *   *Armonizzare*: Finché sei in sintonia, hai vantaggio ai tiri salvezza su Costituzione per mantenere la concentrazione.
+    *   *Trovare la Partitura (3 cariche, ne recupera 1d3 all'alba)*: Spendi 1 carica per lanciare *Localizzare Creatura*, o 2 cariche per lanciare *Frantumare* al 3° livello.
+
+### **Nodo di Scambio Vogelvolk**
+*Oggetto meraviglioso, non comune*
+*   **Descrizione**: Una corda annodata nei cinque colori di Choban, Mizrak, Balikchis, Mayara e Buzavchis, prova che chi la porta ha commerciato onestamente con tutti e cinque i popoli.
+*   **Proprietà**:
+    *   *Ospite Gradito*: Vantaggio alle prove di Carisma con i Vogelvolk. Qualunque comunità Vogelvolk offrirà cibo e riparo per una notte.
+    *   *Fiducia Tradita*: Se chi lo porta attacca un Vogel senza provocazione, il nodo si scioglie e il portatore ha svantaggio alle prove di Carisma con tutti i Vogelvolk per un anno.
+
+### **Talismano Holvenista dell'Uomo Qualunque**
+*Oggetto meraviglioso, raro (richiede sintonia)*
+*   **Descrizione**: Un medaglione d'oro con cinque volti, portato dalla cerchia interna dell'Holvenismo napoleonico.
+*   **Proprietà**:
+    *   *Spirito dello Stato*: Una volta per riposo lungo, quando un alleato entro 9 metri fallisce un tiro salvezza, puoi usare la tua reazione per fargli ripetere il tiro.
+    *   *Maledizione (nascosta)*: L'Uomo Qualunque vede attraverso il talismano. Una volta a settimana il DM può fare una domanda sui piani del portatore, che deve rispondere sinceramente nel sonno. *Rimuovi Maledizione* spezza il legame, e rende ostili gli Holvenisti.
+
+### **Lente del Cifrario Lunare**
+*Oggetto meraviglioso, leggendario (richiede sintonia)*
+*   **Descrizione**: Una lente di ottone e quarzo costruita dagli Illuminati per catturare il messaggio nascosto nella luce lunare del 9 febbraio 1830.
+*   **Proprietà**:
+    *   *Leggere la Luna*: In una notte con la Luna visibile, puoi spendere 10 minuti per lanciare *Comunione* senza componenti materiali. Le risposte arrivano da una fonte sconosciuta, non dal tuo dio.
+    *   *Braccato*: Finché sei in sintonia, il Culto della Terra Rotonda e gli Illuminati sanno sempre in quale città o regione ti trovi.
+
+### **Taccuino da Campo di Leichhardt**
+*Oggetto meraviglioso, non comune*
+*   **Descrizione**: Una copia degli appunti del naturalista prussiano sugli animali costruttori di Pitatia.
+*   **Proprietà**:
+    *   *Commissione*: Vantaggio alla prova di Saggezza (Addestrare Animali) per commissionare una struttura agli animali costruttori di Pitatia (Story Bible, Capitolo 37).
+    *   *Sapere dei Labirinti*: Vantaggio alle prove per uscire da un labirinto dei Maiali dei Labirinti.
+
+### **Marchio Antilliano**
+*Equipaggiamento, comune*
+*   **Descrizione**: Un marchio di ferro con un filamento di Vril, dotazione standard dei pirati mundaberriani su Antillia.
+*   **Proprietà**:
+    *   *Bruciare il Parassita*: Come azione, scalda il marchio (1 carica di Vril o un fuoco) e premilo su una creatura infestata: subisce 1d6 danni da fuoco e ottiene vantaggio al suo prossimo tiro salvezza contro l'infestazione del *Parassita Antilliano*.

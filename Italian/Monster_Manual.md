@@ -660,3 +660,237 @@
     *   **Singolarità**: Crea un punto di attrazione. Tutte le creature entro 9 metri devono superare un TS FOR CD 16 o essere trascinate al centro e subire 4d8 danni da schiacciamento.
     *   **Colpo Oscuro**: +9 al tiro per colpire, 3d10 danni necrotici.
 
+
+---
+
+# Parte II: Bestiario di Atlas (Il Secondo Globo)
+*Creature per il Ciclo di Atlas (Story Bible, Capitoli 30–41). Su Atlas applicate le regole delle **Zone di Paradigma** del Capitolo 31.*
+
+---
+
+## Regione 28: Zerzura (L'Allucinazione di Dio)
+*Fauna impregnata di visioni.*
+
+### **Gewirrbeastie**
+*Bestia grande, senza allineamento*
+*   **Classe Armatura**: 12 (Armatura Naturale)
+*   **Punti Ferita**: 52 (7d10 + 14)
+*   **Velocità**: 15 m
+*   **FOR** 18 (+4), **DES** 12 (+1), **COS** 14 (+2), **INT** 2 (-4), **SAG** 12 (+1), **CAR** 6 (-2)
+*   **Tratti**:
+    *   *Panico del Branco*: Se un altro Gewirrbeastie entro 9 metri subisce danni, questo può muoversi fino a metà della sua velocità come reazione.
+*   **Azioni**:
+    *   *Zoccoli*: +6 al tiro per colpire, 2d6+4 danni contundenti.
+    *   *Muco Visionario (Ricarica 5-6)*: Cono di 4,5 metri. Ogni creatura deve superare un tiro salvezza su Saggezza CD 13 o subire gli effetti di *Confusione* fino alla fine del suo turno successivo. Una creatura che fallisce di 5 o più vede anche le creature invisibili per 1 minuto.
+
+### **Granatiere Pilzlander (Neo-Prussiano)**
+*Umanoide medio (umano), legale neutrale*
+*   **Classe Armatura**: 15 (Corazza)
+*   **Punti Ferita**: 58 (9d8 + 18)
+*   **Velocità**: 9 m
+*   **FOR** 14 (+2), **DES** 14 (+2), **COS** 14 (+2), **INT** 11 (0), **SAG** 14 (+2), **CAR** 10 (0)
+*   **Tratti**:
+    *   *Vista del Polline*: Vede creature invisibili ed esseri eterei entro 9 metri. Immune alla *Confusione* del Gewirrbeastie.
+    *   *Disciplina d'Ordinanza*: Vantaggio ai tiri salvezza contro la condizione spaventato finché un Granatiere alleato è entro 3 metri.
+*   **Azioni**:
+    *   *Multiattacco*: Due attacchi di baionetta, oppure un colpo di moschetto.
+    *   *Baionetta*: +5 al tiro per colpire, 1d8+2 danni perforanti.
+    *   *Moschetto Zündnadel*: Gittata 24/72 m, +5 al tiro per colpire, 2d8+2 danni perforanti. Ricarica (1 azione bonus).
+    *   *Granata di Spore (1/giorno)*: Lanciata fino a 18 m, raggio 3 m. Tiro salvezza su Costituzione CD 13 o *avvelenato* e *Toccato dal Polline* per 1 minuto.
+
+---
+
+## Regione 29: Aten (La Grande Orchestra)
+*Suono vivente e chi lo disturba.*
+
+### **Duende di Aten**
+*Umanoide piccolo (duende), caotico buono*
+*   **Classe Armatura**: 13
+*   **Punti Ferita**: 18 (4d6 + 4)
+*   **Velocità**: 9 m, scalare 9 m
+*   **FOR** 8 (-1), **DES** 16 (+3), **COS** 12 (+1), **INT** 10 (0), **SAG** 16 (+3), **CAR** 14 (+2)
+*   **Tratti**:
+    *   *Sente la Partitura*: Non può essere sorpreso finché si trova ad Aten. Conosce la direzione di ogni creatura che fa rumore entro 90 metri.
+    *   *Nascosto nella Musica*: Può effettuare l'azione Nascondersi come azione bonus in un'area rumorosa.
+*   **Azioni**:
+    *   *Cerbottana*: Gittata 7,5/30 m, +5 al tiro per colpire, 1 danno perforante più tiro salvezza su Costituzione CD 11 o *avvelenato* (assonnato) per 1 minuto.
+    *   *Contro-Melodia (1/giorno)*: Lancia *Silenzio* o *Onda Tonante* (CD 12).
+
+### **Sciame Corale**
+*Sciame grande di bestie minuscole, senza allineamento*
+*   **Classe Armatura**: 12
+*   **Punti Ferita**: 45 (10d10 - 10)
+*   **Velocità**: 3 m, volare 12 m
+*   **Resistenze ai Danni**: Contundenti, perforanti, taglienti
+*   **Vulnerabilità ai Danni**: Tuono
+*   **Tratti**:
+    *   *Armonizzato*: Lo sciame canta a tempo con l'ambiente. Le creature al suo interno hanno svantaggio ai tiri salvezza di Concentrazione.
+*   **Azioni**:
+    *   *Crescendo Stridente*: Ogni creatura entro 3 metri effettua un tiro salvezza su Costituzione CD 13; se fallisce subisce 4d6 danni da tuono ed è *assordata* per 1 minuto, se riesce subisce la metà dei danni.
+
+### **Guardiano della Guglia Smorzatrice**
+*Costrutto grande, legale neutrale*
+*   **Classe Armatura**: 17 (Piastre Foderate di Piombo)
+*   **Punti Ferita**: 119 (14d10 + 42)
+*   **Velocità**: 9 m
+*   **FOR** 20 (+5), **DES** 8 (-1), **COS** 16 (+3), **INT** 6 (-2), **SAG** 12 (+1), **CAR** 1 (-5)
+*   **Immunità ai Danni**: Tuono, veleno, psichici
+*   **Tratti**:
+    *   *Zona di Silenzio*: Nessun suono può essere prodotto entro 6 metri dal Guardiano (come l'incantesimo *Silenzio*). È una macchina dei Custodi e riferisce tutto ciò che vede agli Osservatori.
+*   **Azioni**:
+    *   *Multiattacco*: Due Schianti.
+    *   *Schianto*: +8 al tiro per colpire, 2d8+5 danni contundenti.
+    *   *Impulso Nullo (Ricarica 5-6)*: Raggio di 9 metri. Tiro salvezza su Costituzione CD 15 o 6d8 danni da forza e il bersaglio non può lanciare incantesimi con componenti verbali fino alla fine del suo turno successivo.
+
+---
+
+## Regione 30: Shangri-La (I Vogelvolk)
+*I cinque popoli discendenti dai dinosauri. Usateli come alleati almeno quanto come nemici.*
+
+### **Cavaliere dell'Orda Choban**
+*Umanoide medio (vogelvolk), neutrale*
+*   **Classe Armatura**: 15 (Scaglie Spesse, Pelle)
+*   **Punti Ferita**: 65 (10d8 + 20)
+*   **Velocità**: 12 m
+*   **FOR** 17 (+3), **DES** 13 (+1), **COS** 15 (+2), **INT** 10 (0), **SAG** 13 (+1), **CAR** 12 (+1)
+*   **Tratti**:
+    *   *Cranio a Cupola*: Se il cavaliere si muove di almeno 6 metri in linea retta verso un bersaglio e lo colpisce con una Testata nello stesso turno, il bersaglio deve superare un tiro salvezza su Forza CD 14 o cadere prono.
+    *   *Nato tra i Monti*: Ignora il terreno difficile causato da pendii, neve o macerie.
+*   **Azioni**:
+    *   *Multiattacco*: Una Testata e un attacco di Lancia.
+    *   *Testata*: +5 al tiro per colpire, 1d10+3 danni contundenti.
+    *   *Lancia*: +5 al tiro per colpire, 1d8+3 danni perforanti, oppure gittata 6/18 m.
+
+### **Tuffatore Balikchi**
+*Umanoide medio (vogelvolk), neutrale buono*
+*   **Classe Armatura**: 13
+*   **Punti Ferita**: 33 (6d8 + 6)
+*   **Velocità**: 9 m, nuotare 15 m
+*   **Tratti**:
+    *   *Trattenere il Respiro*: Può trattenere il respiro per 1 ora.
+    *   *Pescatore di Perle*: Vantaggio alle prove di Percezione sott'acqua.
+*   **Azioni**:
+    *   *Arpione*: +5 al tiro per colpire, 1d8+3 danni perforanti. Il bersaglio è afferrato (CD 13 per sfuggire) se di taglia Grande o inferiore.
+
+### **Cercatore delle Caverne Mayara**
+*Umanoide piccolo (vogelvolk), legale neutrale*
+*   **Classe Armatura**: 14 (Grembiule di Cuoio)
+*   **Punti Ferita**: 22 (5d6 + 5)
+*   **Velocità**: 7,5 m, scalare 7,5 m
+*   **Sensi**: Scurovisione 36 m, percezione tellurica 9 m
+*   **Tratti**:
+    *   *Scambiato per un Cucciolo*: La prima volta che una creatura che non sia un Vogel lo vede, deve superare una prova di Saggezza (Intuizione) CD 12 o considerare il Mayara innocuo finché non attacca.
+*   **Azioni**:
+    *   *Piccone*: +4 al tiro per colpire, 1d6+2 danni perforanti.
+    *   *Pietra Lampo (1/giorno)*: Una gemma luminosa esplode. Tiro salvezza su Costituzione CD 12 o *accecato* fino alla fine del turno successivo del bersaglio.
+
+### **Custode della Luce Buzavchi**
+*Umanoide medio (vogelvolk), legale buono*
+*   **Classe Armatura**: 14 (Armatura Naturale)
+*   **Punti Ferita**: 78 (12d8 + 24)
+*   **Velocità**: 9 m
+*   **FOR** 12 (+1), **DES** 12 (+1), **COS** 14 (+2), **INT** 15 (+2), **SAG** 18 (+4), **CAR** 14 (+2)
+*   **Tratti**:
+    *   *Vecchia Luce*: Porta con sé una reliquia dei Custodi che emette luce intensa per 9 metri. Aberrazioni e Osservatori in quella luce hanno svantaggio ai tiri per colpire.
+    *   *Incantesimi*: Basati su Saggezza (CD 15). A volontà: *luce*, *guida*; 3/giorno: *cura ferite*, *luce diurna*, *protezione dal bene e dal male*; 1/giorno: *esilio*.
+*   **Azioni**:
+    *   *Bastone-Torcia*: +4 al tiro per colpire, 1d6+1 danni contundenti più 2d6 danni radiosi.
+
+---
+
+## Regione 31: Pitatia e Min e Mnevis
+*Costruttori e ingannatori.*
+
+### **Maiale dei Labirinti**
+*Bestia media, senza allineamento*
+*   **Classe Armatura**: 11
+*   **Punti Ferita**: 26 (4d8 + 8)
+*   **Velocità**: 12 m
+*   **Tratti**:
+    *   *Architetto*: In 8 ore un branco di Maiali dei Labirinti innalza muri di fango pressato e fichi. Una creatura persa in un labirinto di maiali deve superare ogni ora una prova di Intelligenza (Indagare) o Saggezza (Sopravvivenza) CD 15 o restare persa.
+    *   *Carica*: Se si muove di 6 metri in linea retta e colpisce con la Zanna, +2d6 danni perforanti.
+*   **Azioni**:
+    *   *Zanna*: +4 al tiro per colpire, 1d6+2 danni taglienti.
+
+### **Bosco-Mimo Mneviano**
+*Vegetale enorme, neutrale malvagio*
+*   **Classe Armatura**: 14 (Armatura Naturale)
+*   **Punti Ferita**: 136 (13d12 + 52)
+*   **Velocità**: 3 m
+*   **Immunità alle Condizioni**: Accecato, assordato, sfinimento
+*   **Tratti**:
+    *   *Falso Aspetto*: Finché resta immobile è indistinguibile da un normale boschetto, oppure da un accampamento, una fattoria o qualunque cosa l'osservatore desideri di più vedere.
+    *   *Distanza Mutevole*: Gli attacchi a distanza contro di esso oltre 9 metri hanno svantaggio.
+*   **Azioni**:
+    *   *Multiattacco*: Tre attacchi di Liana.
+    *   *Liana*: Portata 4,5 m, +8 al tiro per colpire, 2d8+4 danni contundenti, afferrato (CD 16 per sfuggire).
+    *   *Richiamo (Ricarica 6)*: Una creatura entro 18 metri che può vederlo effettua un tiro salvezza su Saggezza CD 15 o è *affascinata* e si muove verso di esso nel suo turno.
+
+### **Predatore Invisibile di Ysianesia**
+*Mostruosità media, senza allineamento*
+*   **Classe Armatura**: 14
+*   **Punti Ferita**: 45 (7d8 + 14)
+*   **Velocità**: 12 m, scalare 9 m
+*   **Tratti**:
+    *   *Invisibilità Naturale*: Il predatore è permanentemente *invisibile*. *Fuoco Fatato*, *Vedere l'Invisibilità* o una *Lanterna Rivelatrice* lo rivelano normalmente.
+    *   *Balzo*: Se si muove di 6 metri verso una creatura e la colpisce con gli Artigli, il bersaglio deve superare un tiro salvezza su Forza CD 13 o cadere prono.
+*   **Azioni**:
+    *   *Artigli*: +5 al tiro per colpire, 2d6+3 danni taglienti.
+
+---
+
+## Regione 32: Thoth e Antillia
+*Il continente vagabondo e il parassita che lo bracca.*
+
+### **Ospite del Parassita Antilliano**
+*Mostruosità grande, neutrale malvagia*
+*   **Classe Armatura**: 13 (Armatura Naturale)
+*   **Punti Ferita**: 85 (10d10 + 30)
+*   **Velocità**: 12 m
+*   **Resistenze ai Danni**: Veleno
+*   **Immunità alle Condizioni**: Affascinato, spaventato
+*   **Tratti**:
+    *   *Corpo Alveare*: L'ospite un tempo era un animale comune. Quando scende a 0 punti ferita, ne esplode fuori uno *Sciame di Parassiti* (usate lo *Sciame di Insetti*, danni da veleno).
+    *   *Fiutare la Carne*: Vista cieca 9 m contro le creature a sangue caldo.
+*   **Azioni**:
+    *   *Multiattacco*: Due Sferzate.
+    *   *Sferzata*: Portata 3 m, +6 al tiro per colpire, 2d8+3 danni perforanti. Se colpisce, il bersaglio effettua un tiro salvezza su Costituzione CD 14; se fallisce è *infestato*. Una creatura infestata subisce 2d6 danni da veleno all'inizio di ogni riposo lungo e non recupera punti ferita riposando. *Ristorare Inferiore* o una prova di Saggezza (Medicina) CD 15 con un kit da guaritore (e del fuoco) rimuove l'infestazione.
+
+---
+
+## Regione 33: Ideologie e Anomalie
+*Cose che camminano tra i due globi.*
+
+### **L'Uomo Qualunque (Avatar dello Spirito dell'Epoca)**
+*Aberrazione enorme, legale malvagia*
+*   **Classe Armatura**: 17
+*   **Punti Ferita**: 230 (20d12 + 100)
+*   **Velocità**: 9 m, volare 12 m (fluttuare)
+*   **FOR** 20 (+5), **DES** 12 (+1), **COS** 20 (+5), **INT** 22 (+6), **SAG** 18 (+4), **CAR** 24 (+7)
+*   **Tiri Salvezza**: Int +11, Sag +9, Car +12
+*   **Immunità ai Danni**: Psichici
+*   **Sensi**: Vista pura 36 m
+*   **Grado di Sfida**: 17
+*   **Tratti**:
+    *   *Cinque Volti*: L'Uomo Qualunque ha cinque volti e dispone di cinque reazioni per round (una per volto). Non può essere sorpreso.
+    *   *Ragione Collettiva*: Per ogni Holvenista entro 1,5 km consapevole della sua presenza, ottiene +1 alla CA (massimo +5).
+    *   *Resistenza Leggendaria (3/giorno)*.
+*   **Azioni**:
+    *   *Multiattacco*: Due Colpi di Talismano e un uso di Voce delle Masse.
+    *   *Colpo di Talismano*: Portata 3 m, +11 al tiro per colpire, 3d10+5 danni da forza.
+    *   *Voce delle Masse*: Una creatura entro 18 metri effettua un tiro salvezza su Saggezza CD 20 o è *affascinata* per 1 ora e tratta i comandi dell'Uomo Qualunque come la propria volontà.
+    *   *Visione della Terra d'Oro (Ricarica 5-6)*: Cono di 18 metri. Tiro salvezza su Saggezza CD 20 o 8d10 danni psichici e *stordito* fino alla fine del turno successivo del bersaglio; metà danni se lo supera.
+*   **Azioni Leggendarie (3/round)**: *Sguardo* (un volto effettua un Colpo di Talismano); *Arruolare* (Voce delle Masse, costa 2); *Dialettica* (l'Uomo Qualunque scambia posizione con una creatura affascinata entro 18 metri).
+
+### **Residuo Zhuado**
+*Aberrazione media, neutrale*
+*   **Classe Armatura**: 15
+*   **Punti Ferita**: 90 (12d8 + 36)
+*   **Velocità**: 9 m, volare 9 m (fluttuare)
+*   **FOR** 10 (0), **DES** 16 (+3), **COS** 16 (+3), **INT** 20 (+5), **SAG** 18 (+4), **CAR** 12 (+1)
+*   **Tratti**:
+    *   *Vecchia Fisica*: Lo Zhuado segue le leggi del ciclo precedente. Ignora le Zone di Paradigma, e gli incantesimi che lo bersagliano hanno il 25% di probabilità di fallire ("realtà sbagliata").
+    *   *Telepatia*: 36 m. I suoi pensieri arrivano come geometria, non come parole; per comprenderli serve una prova di Intelligenza CD 15.
+*   **Azioni**:
+    *   *Tocco Dispiegante*: +6 al tiro per colpire, 3d8 danni da forza.
+    *   *Eco del Reset (1/giorno)*: Lo Zhuado mostra a una creatura entro 9 metri un ricordo dell'ultimo reset. Tiro salvezza su Saggezza CD 16 o il bersaglio è *spaventato* per 1 minuto; se lo supera, apprende un vero segreto dei Custodi (a scelta del DM).

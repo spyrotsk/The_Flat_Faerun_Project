@@ -18,15 +18,18 @@ I giocatori fanno parte del **"Volo dell'Aquila"**, una spedizione scientifica e
 
 ## 📁 Struttura del Repository
 
-*   **[`/Italian`](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/Italian)**: Documenti principali della campagna in lingua italiana (versione originale).
-    *   [**`Story_Bible.md`**](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/Italian/Story_Bible.md): La guida ufficiale della campagna, con 29 capitoli colmi di lore, fazioni, regioni e spunti narrativi.
-    *   [**`Monster_Manual.md`**](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/Italian/Monster_Manual.md): Il bestiario con le schede statistiche in stile D&D 5e per ogni regione.
-    *   [**`Oggetti_e_Materiali.md`**](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/Italian/Oggetti_e_Materiali.md): La guida di riferimento per oggetti speciali e materiali rari.
-*   **[`/English`](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/English)**: Documenti della campagna tradotti in lingua inglese.
-    *   [**`Story_Bible.md`**](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/English/Story_Bible.md): La Story Bible in lingua inglese.
-    *   [**`Monster_Manual.md`**](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/English/Monster_Manual.md): Il Monster Manual in lingua inglese.
-    *   [**`Items_and_Materials.md`**](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/English/Items_and_Materials.md): La guida di riferimento per oggetti e materiali in inglese.
-*   **`Map1.jpg` / `Map2.jpg`**: Mappe cartografiche ad alta risoluzione che illustrano i cerchi concentrici della Terra Infinita.
+*   **[`/Italian`](Italian)**: Documenti principali della campagna in lingua italiana (versione originale).
+    *   [**`Story_Bible.md`**](Italian/Story_Bible.md): La guida ufficiale della campagna, con 41 capitoli di lore: Parte I (gli anelli, Capitoli 1–29) e Parte II, *Il Ciclo di Atlas* (Capitoli 30–41, la mappa degli esploratori del 1830: la Luna Nera, l'Holvenismo, Zerzura, Aten, i Vogelvolk, Pitatia e altro).
+    *   [**`Monster_Manual.md`**](Italian/Monster_Manual.md): Il bestiario con le schede statistiche in stile D&D 5e per ogni regione.
+    *   [**`Oggetti_e_Materiali.md`**](Italian/Oggetti_e_Materiali.md): La guida di riferimento per oggetti speciali e materiali rari.
+*   **[`/English`](English)**: Documenti della campagna tradotti in lingua inglese.
+    *   [**`Story_Bible.md`**](English/Story_Bible.md): La Story Bible in lingua inglese.
+    *   [**`Monster_Manual.md`**](English/Monster_Manual.md): Il Monster Manual in lingua inglese.
+    *   [**`Items_and_Materials.md`**](English/Items_and_Materials.md): La guida di riferimento per oggetti e materiali in inglese.
+*   **`Map1.jpg` / `Map2.jpg`**: Mappe ad alta risoluzione. `Map1.jpg` ("AD 1830 – The Flight of the Eagle") è la mappa di Atlas degli esploratori, usata dalla Parte II; `Map2.jpg` ("The World Beyond the Ice Wall") è la mappa ad anelli usata dalla Parte I.
+
+> [!NOTE]
+> **Crediti delle mappe**: entrambe le mappe provengono dal progetto collaborativo di worldbuilding "The World Beyond the Ice Wall" (DeviantArt, Ohawhewhe e coautori: Dishwasherpossum, Mate888, Indigo, GlarnBoudin, Tiffinstorm, Scriv, Somebody-someone, Bizarroland, Strawguy, Boredombear). La Parte II adatta la lore stampata su `Map1.jpg`.
 
 ---
 
@@ -54,7 +57,7 @@ graph TD
 
 ## 👾 Anteprima del Bestiario
 
-Il [**Monster Manual**](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/Italian/Monster_Manual.md) fornisce statistiche completamente bilanciate per la 5a edizione di D&D. Ecco una breve anteprima dei mostri inclusi:
+Il [**Monster Manual**](Italian/Monster_Manual.md) fornisce statistiche completamente bilanciate per la 5a edizione di D&D. Ecco una breve anteprima dei mostri inclusi:
 
 | Mostro | Tipo | Sfida e Comportamento | Regione |
 | :--- | :--- | :--- | :--- |
@@ -85,8 +88,8 @@ Il [**Monster Manual**](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/I
 
 Questo progetto è interamente localizzato sia in lingua italiana che in lingua inglese:
 
-*   **🇮🇹 Versione Italiana**: Puoi trovare tutta la documentazione di gioco originale all'interno della cartella [`/Italian`](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/Italian).
-*   **🇬🇧 English Version**: All campaign documents are translated and available in the [`/English`](file:///c:/Users/ericpapais/source/repos/DeD_Complotti/English) directory.
+*   **🇮🇹 Versione Italiana**: Puoi trovare tutta la documentazione di gioco originale all'interno della cartella [`/Italian`](Italian).
+*   **🇬🇧 English Version**: All campaign documents are translated and available in the [`/English`](English) directory.
 
 ---
 
