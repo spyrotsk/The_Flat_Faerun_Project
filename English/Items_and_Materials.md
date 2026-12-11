@@ -145,7 +145,7 @@ Hot springs, active volcanoes and the **Tigre del Glaciar**, which waits buried 
 *Items for the Atlas Cycle (Story Bible, Chapters 30–41).*
 
 ### **Black Moon Shard**
-*Raw mineral, very rare*
+*Raw mineral, rare*
 *   **Description**: A sliver of matte black glass that fell on the Ice Wall in 1522, the night the Moon went dark. It absorbs light around it.
 *   **Properties**:
     *   *Lightless*: While unwrapped, nonmagical light within 10 feet is suppressed.
@@ -263,3 +263,17 @@ Hot springs, active volcanoes and the **Tigre del Glaciar**, which waits buried 
 *Wondrous item, uncommon (requires attunement)*
 *   **Description**: A small cage of bone holding one of the sacred, extravagantly coloured midges of the Bogb'bo Neanderthals (Story Bible, Chapter 53).
 *   **Properties**: You cannot be surprised while the midge is alive. Bogb'bo regard you as a pilgrim (advantage on Charisma checks with them); Camelotians regard you as a heretic.
+---
+
+## ⚖️ Treasure by Level (5–12)
+
+Rarities follow the *Dungeon Master's Guide* (uncommon from level 1, rare from level 5, very rare from level 11, legendary from level 17). Items that break that rule are **quest items**: they are tied to a chapter and their power comes with a cost.
+
+| Level | Item | Rarity | Notes |
+| :--- | :--- | :--- | :--- |
+| 5–6 | Zerzuran Pollen Tincture, Vogelvolk Trade-Knot, Leichhardt's Field Notebook, Antillian Brand, Shedskin Paper and Tattoo-Lizard Ink, Thothian Dream Grass, Serpent-Skin Boots, Blessed Midge Reliquary | Common–Uncommon | Utility; safe at any level. |
+| 5–8 | Black Moon Shard, Atenic Tuning Fork, Holvenist Talisman, Ogigian Nectar, Scriviniortan Relic, Dazhboga Crystal | Rare | One or two per party by level 8. The Talisman carries a curse. |
+| 9–12 | Leviathan's Jewel, Ryukyu Shell | Very rare | The Jewel is a dangerous power source, the Shell has no combat use: both are fine before level 11. |
+| Quest | **Moonlight Cipher Lens** (Chapter 30, levels 5–12) | Legendary | Central to the White Moon arc; balanced by *Hunted* (the Illuminati always know where the bearer is). |
+| Quest | **Excalibur** (Chapter 53, level 12 climax) | Legendary | Give it only at the end of the arc or in a later campaign; only a worthy bearer can attune. |
+| Any | Part I items (Vril, Induction Saber, Solar Spear…) | As listed | Unchanged. |
