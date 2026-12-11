@@ -4,15 +4,15 @@
 [![Genere Steampunk](https://img.shields.io/badge/Genere-Steampunk%20%7C%20Fantasy%20%7C%20Cosmico%20Horror-orange.svg?style=for-the-badge)](https://it.wikipedia.org/wiki/Steampunk)
 [![Lingue En/It](https://img.shields.io/badge/Lingue-English%20%7C%20Italiano-blue.svg?style=for-the-badge)](#-supporto-multilingua--multilingual-support)
 
-Benvenuti nel **The Flat Faerûn Project**, un'ambientazione cospiratoria, steampunk e fantasy per **D&D 5e**. Ambientata in un **1830 d.C.** alternativo, questa campagna esplora le infinite possibilità di una Terra Piatta ed Espansa divisa in cerchi concentrici, governata da divinità antiche, cospirazioni industriali e osservatori cosmici.
+Benvenuti nel **The Flat Faerûn Project**, un'ambientazione cospiratoria, steampunk e fantasy per **D&D 5e**. Ambientata in un **1830 d.C.** alternativo, questa campagna esplora una Terra Infinita fatta di globi sovrapposti (Terra, Atlas e Akupara), che visti dall'alto sembrano anelli concentrici, con imperi coloniali, popoli non umani, cospirazioni a orologeria e osservatori cosmici.
 
 ---
 
 ## 📖 Introduzione: La Grande Spedizione
 
-L'anno è il 1830 d.C. Le guerre napoleoniche non si sono concluse con un sussulto, ma con una rivelazione. Un cartografo segreto della Corona ha scoperto che la Terra non finisce ai poli. Il ghiaccio è solo una barriera: un **"Summer Gate"** (Passaggio d'Estate) verso vasti continenti abitabili oltre l'orizzonte conosciuto.
+Nel 1522 l'equipaggio della *Trinidad* di Magellano vide il Muro di Ghiaccio antartico aprirsi in un cancello, e per tre secoli la Luna rimase nera nel cielo. Il **9 febbraio 1830** torna bianca. A quel punto Napoleone è stato assassinato, la Francia domina l'Europa sotto una reggenza holvenista, la corona prussiana è fuggita sul continente di Zerzura e tutte le potenze del Mondo Conosciuto fanno a gara per spartirsi **Atlas**, il secondo globo oltre il Muro. La versione ufficiale della Corona è che un cartografo segreto abbia "scoperto" solo ora il Cancello d'Estate.
 
-I giocatori fanno parte del **"Volo dell'Aquila"**, una spedizione scientifica e militare segreta a bordo dell'aeronave sperimentale a vapore *Aetherius*. La loro missione: superare il Circolo Polare Antartico attraversando uno dei quattro leggendari passaggi del Muro di Ghiaccio—**"The Sentinel's Gate"**, **"The Serpent's Gate"**, **"The Leviathan's Gate"** o **"The Tiger's Gate"**—mappare il Mondo Sconosciuto (*Ignotum Mundo*) e rivendicare le sue risorse esotiche prima delle fazioni rivali o del misterioso **"Culto della Terra Tonda"**, pronto a tutto pur di mantenere l'umanità all'oscuro della verità.
+I giocatori fanno parte del **"Volo dell'Aquila"**, una spedizione internazionale segreta a bordo dell'aeronave sperimentale a vapore *Aetherius*. La loro missione: superare il Muro di Ghiaccio attraverso uno dei suoi quattro cancelli (il **Sentinel's**, il **Serpent's**, il **Leviathan's** o il **Tiger's Gate**, ognuno un ecosistema vivente con il suo popolo), mappare il Mondo Sconosciuto (*Ignotum Mundo*) e assicurarne le risorse prima che imperi rivali, Holvenisti o il **Culto della Terra Rotonda** (volto pubblico degli Illuminati) possano fermarli.
 
 ---
 
@@ -20,8 +20,8 @@ I giocatori fanno parte del **"Volo dell'Aquila"**, una spedizione scientifica e
 
 *   **[`/Italian`](Italian)**: Documenti principali della campagna in lingua italiana (versione originale).
     *   [**`Story_Bible.md`**](Italian/Story_Bible.md): La guida ufficiale della campagna, con 56 capitoli in tre parti: Parte I, la cronaca della Royal Society (Capitoli 1–29, allineati alle mappe; i nomi in codice della Society sono legati a luoghi reali); Parte II, *Il Ciclo di Atlas* (Capitoli 30–41: la Luna Nera, l'Holvenismo, le potenze del 1830, Zerzura, Aten, i Vogelvolk, Pitatia, Thoth); Parte III, *Il Gazzettiere di Atlas* (Capitoli 42–56: tutte le altre terre descritte su Map1).
-    *   [**`Monster_Manual.md`**](Italian/Monster_Manual.md): Il bestiario con le schede statistiche in stile D&D 5e per ogni regione.
-    *   [**`Oggetti_e_Materiali.md`**](Italian/Oggetti_e_Materiali.md): La guida di riferimento per oggetti speciali e materiali rari.
+    *   [**`Monster_Manual.md`**](Italian/Monster_Manual.md): 83 schede complete per D&D 5e (caratteristiche, sensi, linguaggi e Grado di Sfida verificato con il metodo della Guida del DM), più un'appendice di incontri per i livelli 5–12.
+    *   [**`Oggetti_e_Materiali.md`**](Italian/Oggetti_e_Materiali.md): Equipaggiamento steampunk, Vril e altri materiali, oggetti magici di Atlas, una guida D&D 5e per superare i quattro cancelli e una tabella dei tesori per livello.
 *   **[`/English`](English)**: Documenti della campagna tradotti in lingua inglese.
     *   [**`Story_Bible.md`**](English/Story_Bible.md): La Story Bible in lingua inglese.
     *   [**`Monster_Manual.md`**](English/Monster_Manual.md): Il Monster Manual in lingua inglese.
@@ -57,10 +57,22 @@ graph TD
 
 ## 👾 Anteprima del Bestiario
 
-Il [**Monster Manual**](Italian/Monster_Manual.md) fornisce statistiche completamente bilanciate per la 5a edizione di D&D. Ecco una breve anteprima dei mostri inclusi:
+Il [**Monster Manual**](Italian/Monster_Manual.md) contiene 83 schede complete, dal Mondo Conosciuto al bordo di Akupara. Una breve anteprima:
 
-| Mostro | Tipo | Sfida e Comportamento | Regione |
-| :--- | :--- | :--- | :--- |
+| Mostro | Tipo | GS | Comportamento | Regione |
+| :--- | :--- | :--- | :--- | :--- |
+| **Assassino a Orologeria** | Costrutto | 3 | Rapidi assassini d'ottone che si autodistruggono quando vengono sconfitti. | Mondo Conosciuto |
+| **Sentinella** | Bestia | 4 | Pinguini di 2,5 metri che sorvegliano gli stagni in perfetta coordinazione. | Sentinel's Gate |
+| **Tigre del Glaciar** | Bestia | 6 | Sparassodonti simili a felini che si seppelliscono nel ghiaccio e resistono ai proiettili. | Tiger's Gate |
+| **Leviatano** | Bestia | 11 | Balene corazzate con interi ecosistemi sul corpo e un "gioiello" luminoso esplosivo. | Leviathan's Gate |
+| **Gewirrbeaste** | Bestia | 2 | Erbivoro delle steppe che spruzza muco allucinogeno. | Zerzura (Atlas) |
+| **Cavaliere dell'Orda Choban** | Umanoide | 3 | Nomadi Vogelvolk dal cranio a cupola delle montagne. | Shangri-La |
+| **Blemmye Barbaro** | Umanoide | 5 | Guerrieri senza testa nati da incroci disperati contro i giapponesi. | Xenonesia |
+| **Ospite del Parassita Antilliano** | Mostruosità | 3 | Un animale guidato dall'interno dal parassita che infesta tutta Antillia. | Antillia |
+| **Moaiman** | Umanoide | 10 | Antenati pietrificati di Rapa Nui, risorti per restaurare Mu. | Rapa Nui |
+| **L'Uomo Qualunque** | Aberrazione | 13 | L'Avatar dai cinque volti dello Spirito dell'Epoca, burattino dei Custodi. | Francia holvenista |
+
+--- | :--- | :--- | :--- |
 | **Clockwork Assassin** | Costrutto | Assassini a molla e vapore della Società della Terra Tonda. | Mondo Conosciuto |
 | **Terror Mammoth** | Bestia | Mammut mastodontico che schiaccia gli avversari sotto le zampe. | Asgard (Akupara) |
 | **Ancestor Giant (Tall Whites)** | Gigante | Nobili giganti con poteri solari e aure psioniche. | Asgard (Akupara) |
@@ -78,9 +90,14 @@ Il [**Monster Manual**](Italian/Monster_Manual.md) fornisce statistiche completa
 > **Design Modulare:** I Dungeon Master possono condurre questa ambientazione come un'unica grande campagna di esplorazione (livelli 1-20), oppure estrarre singoli anelli o capitoli per usarli come semipiani esotici in qualsiasi altra ambientazione casalinga.
 
 ### 🎭 Temi Cardine
-1.  **Esplorazione e Sopravvivenza**: Gestione delle scorte, dell'integrità dello scafo e del riscaldamento dell'*Aetherius*. Poiché le bussole tradizionali falliscono oltre la barriera di ghiaccio, i giocatori dovranno affidarsi alla navigazione astronomica.
-2.  **Tecnologia Steampunk Vril**: Contrabbandare e raffinare il "Vril", un minerale radioattivo proveniente dagli anelli esterni usato per caricare armi a induzione, scudi gravitazionali e motori di aeronavi.
-3.  **Cospirazioni e Complotti**: La guerra fredda sotterranea tra la *Royal Society of Aether*, il *Culto della Terra Tonda* e i misteriosi *Custodi* alieni che gestiscono i confini fisici del mondo.
+1.  **Esplorazione e Sopravvivenza**: Gestione delle scorte, dell'integrità dello scafo e del riscaldamento dell'*Aetherius*. Oltre il Muro di Ghiaccio le bussole impazziscono, quindi i giocatori devono affidarsi a antiche carte stellari e alla navigazione celeste.
+2.  **Zone di Paradigma**: Ogni regione di Atlas obbedisce a una sua legge (il rumore di Aten, le allucinazioni di Zerzura, le coppie di Geminia); il Capitolo 31 della Story Bible la trasforma in regole.
+3.  **Intrighi Coloniali**: Francia, lo Zerzurreich neo-prussiano, Gran Bretagna, ADEIC, Impero Golok e una dozzina di altre potenze si contendono Atlas; il Capitolo 33 dà a ognuna un tracciato di reputazione.
+4.  **Tecnologia Steampunk Vril**: Contrabbandare e raffinare il "Vril", un misterioso minerale radioattivo usato per caricare sciabole elettriche, scudi gravitazionali e aeronavi avanzate.
+5.  **Cospirazioni Cosmiche**: Una guerra fredda nell'ombra tra la *Royal Society of Aether*, il *Culto della Terra Rotonda* degli Illuminati, gli Holvenisti e i *Custodi* cosmici che gestiscono la simulazione.
+
+### 🌕 Arco Narrativo: "La Luna Bianca" (Livelli 5–12)
+I Capitoli 30–41 della Story Bible si chiudono con un arco in sei tappe, dalla Stazione Zero alla Donna sul Muro. L'[appendice del Monster Manual](Italian/Monster_Manual.md) raggruppa tutte le creature per Grado di Sfida per i livelli 5–12, e la [guida agli oggetti](Italian/Oggetti_e_Materiali.md) si chiude con una tabella dei tesori per livello.
 
 ---
 

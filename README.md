@@ -4,15 +4,15 @@
 [![Genre Steampunk](https://img.shields.io/badge/Genre-Steampunk%20%7C%20Fantasy%20%7C%20Cosmic%20Horror-orange.svg?style=for-the-badge)](https://en.wikipedia.org/wiki/Steampunk)
 [![Languages En/It](https://img.shields.io/badge/Languages-English%20%7C%20Italiano-blue.svg?style=for-the-badge)](README_IT.md)
 
-Welcome to **The Flat Faerûn Project**, a conspiratorial, steampunk, and high-fantasy campaign setting for **D&D 5e**. Set in an alternate **1830 AD**, this world explores the boundless possibilities of an Infinite Earth composed of vast concentric rings, ancient gods, clockwork conspiracies, and cosmic observers.
+Welcome to **The Flat Faerûn Project**, a conspiratorial, steampunk, and high-fantasy campaign setting for **D&D 5e**. Set in an alternate **1830 AD**, this world explores an Infinite Earth of stacked globes (Earth, Atlas and Akupara) seen from above as concentric rings, with colonial empires, non-human peoples, clockwork conspiracies and cosmic observers.
 
 ---
 
 ## 📖 Introduction: The Great Expedition
 
-The year is 1830. The Napoleonic Wars did not end with a whimper, but with a revelation. A secret cartographer for the Crown discovered that the Earth does not end at the poles. The ice is merely a barrier—a **"Summer Gate"** to vast habitable continents beyond the known horizon.
+In 1522 the crew of Magellan's *Trinidad* saw the Antarctic Ice Wall open into a gate, and for three centuries the Moon hung black in the sky. On **9 February 1830** it turns white again. By then Napoleon has been assassinated, France rules Europe under a Holvenist regency, the Prussian crown has fled to the continent of Zerzura, and every power of the Known World is racing to carve up **Atlas**, the second globe beyond the Wall. The Crown's official story is that a secret cartographer has only now "discovered" the Summer Gate.
 
-In this campaign, players embark as members of **"The Flight of the Eagle"**, a secret international expedition aboard the experimental steam-airship *Aetherius*. Their mission: cross the Antarctic Ice Wall through one of its four perilous passages—**"The Sentinel's Gate"**, **"The Serpent's Gate"**, **"The Leviathan's Gate"**, or **"The Tiger's Gate"**—map the Unknown World (*Ignotum Mundo*), and secure its mystical resources before rival factions or the enigmatic **"Round Earth Cult"** can sabotage the journey.
+In this campaign, players embark as members of **"The Flight of the Eagle"**, a secret international expedition aboard the experimental steam-airship *Aetherius*. Their mission: cross the Ice Wall through one of its four gates (**the Sentinel's**, **the Serpent's**, **the Leviathan's** or **the Tiger's Gate**, each a living ecosystem with its own people), map the Unknown World (*Ignotum Mundo*), and secure its resources before rival empires, the Holvenists or the **Round Earth Cult** (the public face of the Illuminati) can stop them.
 
 ---
 
@@ -20,8 +20,8 @@ In this campaign, players embark as members of **"The Flight of the Eagle"**, a 
 
 *   **[`/English`](English)**: Primary campaign documents in English.
     *   [**`Story_Bible.md`**](English/Story_Bible.md): The campaign setting guide, detailing 56 chapters in three parts: Part I, the Royal Society's chronicle (Chapters 1–29, aligned with the maps; the Society's code-names are tied to real places); Part II, *The Atlas Cycle* (Chapters 30–41: the Black Moon, Holvenism, the powers of 1830, Zerzura, Aten, the Vogelvolk, Pitatia, Thoth); Part III, *The Atlas Gazetteer* (Chapters 42–56: every other land described on Map1).
-    *   [**`Monster_Manual.md`**](English/Monster_Manual.md): Custom bestiary featuring ready-to-use D&D 5e stat blocks for every region.
-    *   [**`Items_and_Materials.md`**](English/Items_and_Materials.md): Reference guide for special steampunk gear, metals, and magic items.
+    *   [**`Monster_Manual.md`**](English/Monster_Manual.md): 83 complete D&D 5e stat blocks (abilities, senses, languages and Challenge Rating checked with the DMG method), plus an appendix of encounters for levels 5–12.
+    *   [**`Items_and_Materials.md`**](English/Items_and_Materials.md): Steampunk gear, Vril and other materials, magic items of Atlas, a D&D 5e guide to crossing the four gates and a treasure-by-level table.
 *   **[`/Italian`](Italian)**: Original campaign documents in Italian.
     *   [**`Story_Bible.md`**](Italian/Story_Bible.md): La guida ufficiale della campagna in italiano.
     *   [**`Monster_Manual.md`**](Italian/Monster_Manual.md): Il bestiario completo con schede statistiche in italiano.
@@ -57,10 +57,22 @@ graph TD
 
 ## 👾 Custom Bestiary Highlights
 
-The setting's [**Monster Manual**](English/Monster_Manual.md) provides fully balanced creature statistics custom-made for the campaign. Here is a brief preview:
+The setting's [**Monster Manual**](English/Monster_Manual.md) has 83 complete stat blocks, from the Known World to the edge of Akupara. A brief preview:
 
-| Monster | Type | Challenge & Behavior | Region |
-| :--- | :--- | :--- | :--- |
+| Monster | Type | CR | Behavior | Region |
+| :--- | :--- | :--- | :--- | :--- |
+| **Clockwork Assassin** | Construct | 3 | Swift brass killers that self-destruct upon defeat. | Known World |
+| **Sentinel** | Beast | 4 | 2.5-metre penguins that guard their ponds in perfect coordination. | Sentinel's Gate |
+| **Tigre del Glaciar** | Beast | 6 | Cat-like sparassodonts that bury themselves in ice and shrug off bullets. | Tiger's Gate |
+| **Leviathan** | Beast | 11 | Armoured whales carrying whole ecosystems and an explosive glowing "jewel". | Leviathan's Gate |
+| **Gewirrbeaste** | Beast | 2 | Steppe herbivore that sprays hallucinogenic mucus. | Zerzura (Atlas) |
+| **Choban Horde Rider** | Humanoid | 3 | Dome-skulled Vogelvolk nomads of the mountains. | Shangri-La |
+| **Barbaric Blemmye** | Humanoid | 5 | Headless warriors bred in desperation against the Japanese. | Xenonesia |
+| **Antillian Parasite Host** | Monstrosity | 3 | An animal steered from within by the parasite that infests all of Antillia. | Antillia |
+| **Moaiman** | Humanoid | 10 | Petrified ancestors of Rapa Nui, risen to restore Mu. | Rapa Nui |
+| **The Everyman** | Aberration | 13 | The five-faced Avatar of the Age-Spirit, puppet of the Keepers. | Holvenist France |
+
+--- | :--- | :--- | :--- |
 | **Clockwork Assassin** | Construct | Swift brass killers that self-destruct upon defeat. | Known World |
 | **Terror Mammoth** | Beast | Gargantuan megafauna that tramples targets in their path. | Asgard (Akupara) |
 | **Ancestor Giant (Tall Whites)** | Giant | Noble guardians who wield psychic auras and solar spears. | Asgard (Akupara) |
@@ -78,9 +90,14 @@ The setting's [**Monster Manual**](English/Monster_Manual.md) provides fully bal
 > **Modular Design:** Dungeon Masters can run this setting as a grand 1-to-20 level exploration campaign, or pick individual rings/chapters to serve as exotic demiplanes in any homebrew D&D setting.
 
 ### 🎭 Core Themes
-1.  **Exploration & Survival**: Manage your crew's resources, ship integrity, and temperature controls aboard the *Aetherius*. Since traditional compasses fail beyond the Ice Wall, players must rely on ancient star charts and celestial navigation.
-2.  **Steampunk Vril Tech**: Smuggle and refine "Vril", a mysterious radioactive mineral from the outer rings used to power electric sabers, gravity shields, and advanced airships.
-3.  **Cosmic Conspiracies**: Engage in a shadowy cold war between the *Royal Society of Aether*, the *Round Earth Cult* (who kill to keep the flat plane a secret), and the cosmic *Keepers* who manage the simulation.
+1.  **Exploration & Survival**: Manage your crew's resources, ship integrity, and temperature controls aboard the *Aetherius*. Compasses go wild beyond the Ice Wall, so players must rely on ancient star charts and celestial navigation.
+2.  **Paradigm Zones**: Every region of Atlas obeys a single law of its own (the noise of Aten, the hallucinations of Zerzura, the pairs of Geminia); Story Bible, Chapter 31, turns it into rules.
+3.  **Colonial Intrigue**: France, the Neo-Prussian Zerzurreich, Britain, the ADEIC, the Golok Empire and a dozen other powers race for Atlas; Chapter 33 gives each a reputation track.
+4.  **Steampunk Vril Tech**: Smuggle and refine "Vril", a mysterious radioactive mineral used to power electric sabers, gravity shields, and advanced airships.
+5.  **Cosmic Conspiracies**: A shadowy cold war between the *Royal Society of Aether*, the Illuminati's *Round Earth Cult*, the Holvenists and the cosmic *Keepers* who manage the simulation.
+
+### 🌕 Campaign Arc: "The White Moon" (Levels 5–12)
+Story Bible, Chapters 30–41, ends with a six-step arc from Station Zero to the Woman on the Wall. The [Monster Manual appendix](English/Monster_Manual.md) groups every creature by Challenge Rating for levels 5–12, and the [items guide](English/Items_and_Materials.md) closes with a treasure-by-level table.
 
 ---
 
