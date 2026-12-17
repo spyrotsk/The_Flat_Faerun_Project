@@ -1,0 +1,106 @@
+001-clockwork-assassin	Clockwork Assassin	Assassino a Orologeria	*Medium construct, lawful evil*
+002-vril-mutated-thug	Vril-Mutated Thug	Sgherro Mutato dal Vril	*Medium humanoid, chaotic neutral*
+003-terror-mammoth	Terror Mammoth	Mammut del Terrore	*Gargantuan beast, unaligned*
+004-ancestor-giant	Ancestor Giant (The Tall Whites)	Gigante Antenato (Gli Alti Bianchi)	*Large giant, lawful neutral*
+005-storm-dragon	Storm Dragon (Asgardia/Valhalla)	Drago della Tempesta (Asgardia/Valhalla)	*Huge dragon, chaotic neutral*
+006-sentinel	Sentinel (Giant Penguin of the Sentinel's Gate)	Sentinella (Pinguino Gigante del Sentinel's Gate)	*Large beast, unaligned*
+007-frost-worm-queen	Frost Worm Queen (Serpent's Gate)	Regina dei Vermi dei Ghiacci (Serpent's Gate)	*Gargantuan monstrosity, unaligned*
+008-leviathan	Leviathan (Leviathan's Gate)	Leviatano (Leviathan's Gate)	*Gargantuan beast, unaligned*
+009-tigre-del-glaciar	Tigre del Glaciar (Tiger's Gate)	Tigre del Glaciar (Tiger's Gate)	*Large beast, unaligned*
+010-saurian-warrior	Saurian Warrior	Guerriero Sauriano	*Medium humanoid (lizardfolk), lawful evil*
+011-apex-raptor	Apex Raptor	Apex Raptor	*Large beast, unaligned*
+012-giant-scorpion	Giant Scorpion (Scorpion Desert)	Scorpione Gigante (Deserto dello Scorpione)	*Large beast, unaligned*
+013-bamboo-monkey-king	Bamboo Monkey King (Lemuria/Mu)	Re Scimmia di Bambù (Lemuria/Mu)	*Medium fey, chaotic good*
+014-atlantean-battle-mage	Atlantean Battle Mage	Mago da Battaglia Atlantideo	*Medium humanoid, neutral*
+015-observer	Observer (Grey Keeper)	Osservatore (Custode Grigio)	*Small aberration, lawful evil*
+016-void-shadow	Void Shadow	Ombra del Vuoto	*Medium undead/aberration, chaotic evil*
+017-anubian-guard	Anubian Guard (Jackal)	Guardia Anubiana (Sciacallo)	*Medium humanoid, lawful neutral*
+018-sun-phoenix	Sun Phoenix	Fenice del Sole	*Large elemental, neutral good*
+019-gemini-doppelganger	Gemini Doppelganger	Doppelganger Gemini	*Medium monstrosity, chaotic neutral*
+020-martian-warlord	Martian Warlord	Signore della Guerra Marziano	*Medium humanoid, lawful evil*
+021-venusian-carnivorous-plant	Venusian Carnivorous Plant	Pianta Carnivora Venusiana	*Gargantuan plant, unaligned*
+022-sasquatch-yeti	Sasquatch / Yeti	Sasquatch / Yeti	*Large giant, chaotic good*
+023-amazon-queen-s-guard	Amazon Queen's Guard	Guardia della Regina Amazzone	*Medium humanoid, lawful neutral*
+024-saturnian-crystal-golem	Saturnian Crystal Golem	Golem di Cristallo Saturniano	*Large construct, lawful neutral*
+025-black-sun-occultist	Black Sun Occultist (Neuenschwabenland)	Occultista del Sole Nero (Neuenschwabenland)	*Medium humanoid (human), chaotic evil*
+026-abyssal-kraken	Abyssal Kraken	Kraken Abissale	*Gargantuan monstrosity, chaotic evil*
+027-sky-whale	Sky Whale	Balena del Cielo	*Gargantuan beast, unaligned*
+028-blemmye-bruta	Blemmye Bruta (Xenonesia)	Blemmye Bruta (Xenonesia)	*Large humanoid (blemmye), lawful neutral*
+029-panotti	Panotti (Ear Men)	Panotti (Uomini orecchie)	*Small humanoid, chaotic neutral*
+030-cynocephalus-of-the-pescadores	Cynocephalus of the Pescadores (Pitatia)	Cinocefalo dei Pescadores (Pitatia)	*Medium beast, unaligned*
+031-leprechaun-hoarder	Leprechaun Hoarder	Leprecauno Accumulatore	*Small humanoid (duende), chaotic neutral*
+032-orc-brownie-bird-rider	Orc-Brownie Bird-Rider	Orc-Brownie Cavaliere d'Uccelli	*Medium humanoid (duende), neutral*
+033-gnome-miner-tinkerer	Gnome Miner-Tinkerer	Gnomo Minatore-Inventore	*Small humanoid (duende), neutral*
+034-hobgoblin-mercenary	Hobgoblin Mercenary	Mercenario Hobgoblin	*Medium humanoid, lawful evil*
+035-noshyvollo-lizard-breeder	Noshyvollo Lizard-Breeder	Allevatore di Lucertole Noshyvollo	*Medium humanoid (human), neutral good*
+036-zhenkilashi-corsair	Zhenkilashi Corsair	Corsaro Zhenkilashi	*Medium humanoid (human), chaotic neutral*
+037-tigaraglan-lizard-guard	Tigaraglan Lizard Guard	Guardia delle Lucertole di Tigaragla	*Medium humanoid (human), lawful neutral*
+038-astral-monk	Astral Monk	Monaco Astrale	*Medium humanoid, lawful neutral*
+039-temple-foo-dog-statue	Temple Foo-Dog Statue	Statua Foo-Dog del Tempio	*Large construct, lawful neutral*
+040-ophirian-merchant-prince	Ophirian Merchant Prince	Principe Mercante Ophiriano	*Medium humanoid, neutral evil*
+041-tarshish-mariner	Tarshish Mariner	Marinaio di Tarshish	*Medium humanoid, lawful neutral*
+042-titanic-treant	Titanic Treant	Treant Titanico	*Gargantuan plant, neutral*
+043-mutated-predator	Mutated Predator (Irradiated Wastes)	Predatore Mutato (Lande Irradiate)	*Medium monstrosity, chaotic evil*
+044-mu-stone-warrior	Mu Stone Warrior	Guerriero di Pietra di Mu	*Large construct, neutral*
+045-boreal-guard-soldier	Boreal Guard Soldier	Soldato della Guardia Boreale	*Medium humanoid, lawful neutral*
+046-atlantean-water-titan	Atlantean Water Titan	Titano Idrico di Atlantide	*Huge elemental, neutral*
+047-mechanical-siren	Mechanical Siren	Sirena Meccanica	*Medium construct, neutral evil*
+048-horus-winged-guard	Horus Winged Guard	Guardia Alata di Horus	*Medium humanoid, lawful good*
+049-falcon-golem	Falcon Golem	Golem del Falcone	*Large construct, lawful neutral*
+050-argentum-fast-scout	Argentum Fast Scout	Scout Rapido di Argentum	*Medium humanoid, chaotic neutral*
+051-defective-clone	Defective Clone	Clone Difettoso	*Medium humanoid, chaotic neutral*
+052-elite-simulacrum	Elite Simulacrum	Simulacro d'Élite	*Medium humanoid, lawful evil*
+053-celestial-kraken	Celestial Kraken (Gaseous)	Kraken Celestiale (Gassoso)	*Huge aberration, neutral evil*
+054-living-moai	Living Moai (Sentinel)	Moai Vivente (Sentinella)	*Huge construct, lawful neutral*
+055-gravitational-guardian-of-the-monad	Gravitational Guardian of the Monad	Guardiano Gravitazionale della Monade	*Large aberration, unaligned*
+056-round-earth-cultist	Round Earth Cultist	Cultista della Terra Rotonda	*Medium humanoid (human), lawful evil*
+057-smog-wretch	Smog Wretch	Disgraziato dello Smog	*Medium humanoid (human), neutral*
+058-menagerie-keeper	Menagerie Keeper	Guardiano del Serraglio	*Medium humanoid (any), neutral*
+059-wendigo	Wendigo (Station Zero)	Wendigo (Stazione Zero)	*Medium monstrosity, chaotic evil*
+060-the-first-wendigo	The First Wendigo	Il Primo Wendigo	*Large monstrosity, chaotic evil*
+061-gewirrbeastie	Gewirrbeastie	Gewirrbeastie	*Large beast, unaligned*
+062-pilzlander-grenadier	Pilzlander Grenadier (Neo-Prussian)	Granatiere Pilzlander (Neo-Prussiano)	*Medium humanoid (human), lawful neutral*
+063-goblin-corsair-of-aten	Goblin Corsair of Aten (Duende Scout)	Corsaro Goblin di Aten (Esploratore Duende)	*Small humanoid (duende), chaotic neutral*
+064-chorus-swarm	Chorus Swarm	Sciame Corale	*Large swarm of Tiny beasts, unaligned*
+065-damping-spire-warden	Damping Spire Warden	Guardiano della Guglia Smorzatrice	*Large construct, lawful neutral*
+066-choban-horde-rider	Choban Horde Rider	Cavaliere dell'Orda Choban	*Medium humanoid (vogelvolk), neutral*
+067-balikchi-diver	Balikchi Diver	Tuffatore Balikchi	*Medium humanoid (vogelvolk), neutral good*
+068-mayara-cave-seeker	Mayara Cave-Seeker	Cercatore delle Caverne Mayara	*Small humanoid (vogelvolk), lawful neutral*
+069-buzavchi-lightkeeper	Buzavchi Lightkeeper	Custode della Luce Buzavchi	*Medium humanoid (vogelvolk), lawful good*
+070-maze-swine	Maze-Swine	Maiale dei Labirinti	*Medium beast, unaligned*
+071-mnevian-mimic-grove	Mnevian Mimic-Grove	Bosco-Mimo Mneviano	*Huge plant, neutral evil*
+072-ysianesian-unseen-stalker	Ysianesian Unseen Stalker	Predatore Invisibile di Ysianesia	*Medium monstrosity, unaligned*
+073-antillian-parasite-host	Antillian Parasite Host	Ospite del Parassita Antilliano	*Large monstrosity, neutral evil*
+074-the-everyman	The Everyman (Avatar of the Age-Spirit)	L'Uomo Qualunque (Avatar dello Spirito dell'Epoca)	*Huge aberration, lawful evil*
+075-zhuado	Zhuado (Geminia)	Zhuado (Geminia)	*Large monstrosity, lawful good*
+076-moaiman	Moaiman (Rapa Nuian Warlord)	Moaiman (Signore della Guerra di Rapa Nui)	*Large humanoid (moaiman), lawful evil*
+077-rapa-nuian-attack-dolphin	Rapa Nuian Attack Dolphin	Delfino d'Attacco di Rapa Nui	*Large beast, unaligned*
+078-xenonesian-raider-seal	Xenonesian Raider Seal (Alpha Male)	Foca Predone Xenonesiana (Maschio Alfa)	*Large beast, unaligned*
+079-barbaric-blemmye	Barbaric Blemmye	Blemmye Barbaro	*Large humanoid (blemmye), chaotic evil*
+080-supremosaurus	Supremosaurus (Apisia)	Supremosauro (Apisia)	*Gargantuan beast, unaligned*
+081-gyungechus	Gyungechus (Antillia)	Gyungechus (Antillia)	*Large beast, unaligned*
+082-thulean-grey-bear	Thulean Grey Bear	Orso Grigio di Thule	*Large beast, unaligned*
+083-bogb-bo-midge-herder	Bogb'bo Midge-Herder (Avalons)	Pastore di Moscerini Bogb'bo (Avalon)	*Medium humanoid (neanderthal), neutral*
+084-avalonian-knight	Avalonian Knight	Cavaliere Avaloniano	*Medium humanoid (human), lawful good*
+085-eizvelugi	Eizvelugi (Arthornia)	Eizvelugi (Arthornia)	*Huge beast, unaligned*
+086-chupacabra	Chupacabra	Chupacabra	*Small monstrosity, chaotic evil*
+087-ningen	Ningen (Terra Form / Aqua Form)	Ningen (Forma di Terra / Forma d'Acqua)	*Large aberration, unaligned*
+088-tattoo-lizard	Tattoo Lizard (Quiriva & Cibola)	Lucertola da Tatuaggio (Quiriva & Cibola)	*Tiny beast, unaligned*
+089-illuminati-lunar-hierophant	Illuminati Lunar Hierophant	Ierofante Lunare degli Illuminati	*Medium humanoid (human), lawful evil*
+090-psychonaut-of-polybius	Psychonaut of Polybius	Psiconauta di Polybius	*Medium humanoid (any), chaotic neutral*
+091-graviton-sentinel	Graviton Sentinel (Eiwass)	Sentinella Gravitonica (Eiwass)	*Large construct, unaligned*
+092-glarnian-tyrant	Glarnian Tyrant	Tiranno di Glarnia	*Gargantuan beast, unaligned*
+093-thunder-king-of-siwasiguo	Thunder King of Siwasiguo	Re del Tuono di Siwasiguo	*Huge giant (thunder king), chaotic neutral*
+094-teslanesian-coil-elemental	Teslanesian Coil Elemental	Elementale a Bobina di Teslanesia	*Huge elemental, neutral*
+095-hawk-admiral-of-edfu-prime	Hawk Admiral of Edfu Prime	Ammiraglio Falco di Edfu Prime	*Large humanoid (horian), lawful neutral*
+096-nephilim-warrior	Nephilim Warrior	Guerriero Nephilim	*Huge giant (nephilim), lawful neutral*
+097-nephilim-king-of-amun-ra	Nephilim King of Amun-Ra	Re dei Nephilim di Amun-Ra	*Gargantuan giant (nephilim), lawful evil*
+098-jade-dragon-of-xia	Jade Dragon of Xia	Drago di Giada di Xia	*Gargantuan dragon, lawful neutral*
+099-niflheim-gate-judge	Niflheim Gate-Judge	Giudice della Porta di Niflheim	*Large celestial, lawful neutral*
+100-avatar-of-the-black-sun	Avatar of the Black Sun	Avatar del Sole Nero	*Large aberration, neutral evil*
+101-keeper-warden	Keeper Warden	Sorvegliante dei Custodi	*Medium aberration (keeper), lawful neutral*
+102-keeper-overseer	Keeper Overseer	Soprintendente dei Custodi	*Medium aberration (keeper), lawful neutral*
+103-eye-of-panoptica	Eye of Panoptica	Occhio di Panoptica	*Gargantuan construct, lawful neutral*
+104-silent-thought	Silent Thought	Pensiero Silente	*Large aberration, neutral*
+105-ancient-storm-dragon-of-valhalla	Ancient Storm Dragon of Valhalla	Antico Drago della Tempesta del Valhalla	*Gargantuan dragon, chaotic neutral*
+106-the-woman-on-the-wall	The Woman on the Wall	La Donna sul Muro	*Large aberration (nature unknown), unaligned*
